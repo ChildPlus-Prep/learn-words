@@ -1,6 +1,6 @@
 import { GitHubRepo } from "./github.js";
 import { resizeImage, imageExt, startRecording, audioExt } from "./media.js";
-import { el, picture, slugify, LEVELS, LATER, levelValue } from "./ui.js";
+import { el, picture, slugify, LEVELS, LATER, levelValue, untilValue, levelIndex, INDEFINITE } from "./ui.js";
 
 const $ = (id) => document.getElementById(id);
 const STORE_KEY = "learnWordsAdmin";
@@ -142,6 +142,23 @@ function renderManageList() {
           el("strong", {}, cat.name),
           el("span", { class: "hint" }, `${cat.items.length} picture${cat.items.length === 1 ? "" : "s"}`),
           el(
+            "span",
+            { class: "cat-range", title: "Which classes show this category" },
+            "Category shows:",
+            levelSelect(levelValue(cat), {
+              class: "level",
+              "aria-label": `First class for the ${cat.name} category`,
+              onchange: (e) => setCategoryRange(cat, e.target.value, cat.until),
+            }),
+            cat.level === LATER.id
+              ? null
+              : untilSelect(levelValue(cat), untilValue(cat), {
+                  class: "level",
+                  "aria-label": `Last class for the ${cat.name} category`,
+                  onchange: (e) => setCategoryRange(cat, cat.level || LEVELS[0].id, e.target.value),
+                })
+          ),
+          el(
             "label",
             { class: "file-btn" },
             cat.cover ? "Change picture" : "Add picture",
@@ -167,6 +184,14 @@ function renderManageList() {
                 "aria-label": `Class for ${item.name}`,
                 onchange: (e) => setItemLevel(cat, item, e.target.value),
               }),
+              item.level === LATER.id
+                ? null
+                : untilSelect(levelValue(item), untilValue(item), {
+                    class: "level",
+                    title: "Shows up to",
+                    "aria-label": `Last class for ${item.name}`,
+                    onchange: (e) => setItemUntil(cat, item, e.target.value),
+                  }),
               item.sound
                 ? el("button", { class: "icon", type: "button", title: "Play", onclick: () => new Audio(item.sound).play().catch(() => {}) }, "▶")
                 : null,
@@ -180,16 +205,52 @@ function renderManageList() {
   );
 }
 
-// Class menu: "Pre-school+", "K1+", … the last class without "+", then "Saved for later (hidden)".
+// "From" class menu: every class, then "Saved for later (hidden)".
 function levelSelect(selectedId, attrs = {}) {
   const select = el(
     "select",
     attrs,
-    LEVELS.map((l, i) => el("option", { value: l.id }, i === LEVELS.length - 1 ? l.name : `${l.name}+`)),
+    LEVELS.map((l) => el("option", { value: l.id }, l.name)),
     el("option", { value: LATER.id }, `${LATER.name} (hidden)`)
   );
   select.value = selectedId;
   return select;
+}
+
+// The <option>s for the "up to" menu: "Indefinite" (every class above), then the
+// classes from `fromId` onward ("to K2", …). Earlier classes aren't offered.
+function untilOptions(fromId) {
+  const start = levelIndex(fromId);
+  return [
+    el("option", { value: INDEFINITE.id }, INDEFINITE.name),
+    ...LEVELS.slice(start).map((l) => el("option", { value: l.id }, `to ${l.name}`)),
+  ];
+}
+
+function untilSelect(fromId, selectedId, attrs = {}) {
+  const select = el("select", attrs, untilOptions(fromId));
+  select.value = selectedId;
+  return select;
+}
+
+// A class at or after the "from" class, otherwise Indefinite.
+function cleanUntil(level, until) {
+  return untilValue({ level, until });
+}
+
+// Sets the level/until fields on a word or category (both are always saved).
+function applyRange(item, level, until) {
+  item.level = level;
+  item.until = cleanUntil(level, until);
+}
+
+function rangeText(item) {
+  if (item.level === LATER.id) return `"${item.name}" is saved for later (hidden from the site) ✓`;
+  const from = LEVELS[levelIndex(item.level)].name;
+  const u = untilValue(item);
+  if (u === INDEFINITE.id) return `"${item.name}" now shows from ${from} up ✓`;
+  if (u === item.level) return `"${item.name}" now shows only in ${from} ✓`;
+  return `"${item.name}" now shows from ${from} to ${LEVELS[levelIndex(u)].name} ✓`;
 }
 
 // ---------- categories ----------
@@ -199,6 +260,8 @@ async function addCategory(e) {
   const name = $("catName").value.trim();
   const emoji = $("catEmoji").value.trim();
   const id = slugify(name);
+  const level = $("catLevel").value || LEVELS[0].id;
+  const until = cleanUntil(level, $("catUntil").value);
   if (!id) return setStatus("categoryStatus", "Use letters or numbers in the name.", "error");
 
   const cover = catImage ? coverPath(id, catImage) : null;
@@ -209,13 +272,15 @@ async function addCategory(e) {
       `Add category: ${name}`,
       (cat) => {
         if (cat.categories.some((c) => c.id === id)) throw new Error(`"${name}" already exists.`);
-        cat.categories.push({ id, name, ...(emoji ? { emoji } : {}), ...(cover ? { cover } : {}), items: [] });
+        cat.categories.push({ id, name, ...(emoji ? { emoji } : {}), ...(cover ? { cover } : {}), level, until, items: [] });
         return { uploads };
       },
       status
     );
     catalog = result.catalog;
     $("categoryForm").reset();
+    $("catLevel").value = LEVELS[0].id;
+    refreshUntil($("catLevel"), $("catUntil"), INDEFINITE.id);
     catImage = null;
     $("catImagePreview").replaceChildren();
     $("catImageInfo").textContent = "";
@@ -360,17 +425,57 @@ async function setItemLevel(cat, item, levelId) {
       (data) => {
         const found = data.categories.find((c) => c.id === cat.id)?.items.find((i) => i.id === item.id);
         if (!found) throw new Error("That picture was deleted. Refresh the page.");
-        found.level = level.id;
+        // keep the "until" class if it still makes sense, otherwise drop it
+        applyRange(found, level.id, found.until);
       },
       status
     );
     catalog = result.catalog;
     renderAll();
-    setStatus(
-      "itemStatus",
-      level === LATER ? `"${item.name}" is saved for later (hidden from the site) ✓` : `"${item.name}" now shows from ${level.name} up ✓`,
-      "ok"
+    const saved = catalog.categories.find((c) => c.id === cat.id)?.items.find((i) => i.id === item.id);
+    setStatus("itemStatus", rangeText(saved || { ...item, level: level.id }), "ok");
+  });
+  renderManageList(); // puts the menu back if the save failed
+}
+
+async function setCategoryRange(cat, levelId, untilId) {
+  const level = [...LEVELS, LATER].find((l) => l.id === levelId);
+  if (!level || busy) return renderManageList();
+  await run("categoryStatus", async (status) => {
+    const result = await gh.commit(
+      `Category ${cat.name}: change classes`,
+      (data) => {
+        const found = data.categories.find((c) => c.id === cat.id);
+        if (!found) throw new Error("That category was deleted. Refresh the page.");
+        applyRange(found, level.id, untilId);
+      },
+      status
     );
+    catalog = result.catalog;
+    renderAll();
+    const saved = catalog.categories.find((c) => c.id === cat.id);
+    if (saved) setStatus("categoryStatus", rangeText(saved).replace(/^"/, 'The "').replace('" ', '" category '), "ok");
+  });
+  renderManageList(); // puts the menu back if the save failed
+}
+
+async function setItemUntil(cat, item, untilId) {
+  if (busy) return renderManageList();
+  const until = cleanUntil(item.level, untilId);
+  await run("itemStatus", async (status) => {
+    const result = await gh.commit(
+      until !== INDEFINITE.id ? `Show "${item.name}" up to ${LEVELS[levelIndex(until)].name}` : `Show "${item.name}" in every class above`,
+      (data) => {
+        const found = data.categories.find((c) => c.id === cat.id)?.items.find((i) => i.id === item.id);
+        if (!found) throw new Error("That picture was deleted. Refresh the page.");
+        applyRange(found, found.level || LEVELS[0].id, until);
+      },
+      status
+    );
+    catalog = result.catalog;
+    renderAll();
+    const saved = catalog.categories.find((c) => c.id === cat.id)?.items.find((i) => i.id === item.id);
+    if (saved) setStatus("itemStatus", rangeText(saved), "ok");
   });
   renderManageList(); // puts the menu back if the save failed
 }
@@ -434,6 +539,7 @@ async function addItem(e) {
   const name = $("itemName").value.trim();
   const emoji = $("itemEmoji").value.trim();
   const level = $("itemLevel").value || LEVELS[0].id;
+  const until = cleanUntil(level, $("itemUntil").value);
   const id = slugify(name);
   if (!catId) return setStatus("itemStatus", "Pick a category.", "error");
   if (!id) return setStatus("itemStatus", "Use letters or numbers in the word.", "error");
@@ -466,6 +572,7 @@ async function addItem(e) {
           ...(emoji ? { emoji } : {}),
           ...(soundPath ? { sound: soundPath } : {}),
           level,
+          until,
         });
         return { uploads };
       },
@@ -490,6 +597,7 @@ function startEdit(cat, item) {
   $("itemName").value = item.name;
   $("itemEmoji").value = item.emoji || "";
   $("itemLevel").value = levelValue(item);
+  refreshUntil($("itemLevel"), $("itemUntil"), untilValue(item));
   $("itemFormTitle").textContent = `Edit "${item.name}" in ${cat.name}`;
   $("editHint").hidden = false;
   $("saveItemBtn").textContent = "Save changes";
@@ -515,6 +623,7 @@ async function saveEdit() {
   const name = $("itemName").value.trim();
   const emoji = $("itemEmoji").value.trim();
   const level = $("itemLevel").value || LEVELS[0].id;
+  const until = cleanUntil(level, $("itemUntil").value);
   if (!slugify(name)) return setStatus("itemStatus", "Use letters or numbers in the word.", "error");
 
   const uploads = [];
@@ -540,7 +649,7 @@ async function saveEdit() {
         const old = mediaPaths(found);
         // rebuild in the usual field order
         // keep any other fields we don't edit here
-        const { id: _i, name: _n, image: _im, emoji: _e, sound: _s, level: _l, ...extra } = found;
+        const { id: _i, name: _n, image: _im, emoji: _e, sound: _s, level: _l, until: _u, ...extra } = found;
         const updated = {
           ...extra,
           id: found.id,
@@ -549,6 +658,7 @@ async function saveEdit() {
           ...(emoji ? { emoji } : {}),
           ...(soundPath ? { sound: soundPath } : {}),
           level,
+          until,
         };
         cat.items[cat.items.indexOf(found)] = updated;
         const keep = new Set(mediaPaths(updated));
@@ -572,6 +682,7 @@ async function addTable(e) {
   e.preventDefault();
   const n = Number($("tableNumber").value);
   const level = $("tableLevel").value || LEVELS[0].id;
+  const until = cleanUntil(level, $("tableUntil").value);
   if (!Number.isInteger(n) || n < 1 || n > 20) return setStatus("tableStatus", "Pick a whole number from 1 to 20.", "error");
   const id = `table-${n}`;
   const name = `${n} Times Table`;
@@ -589,7 +700,7 @@ async function addTable(e) {
         if (cat.items.some((i) => i.id === id)) throw new Error(`The ${name} is already there.`);
         // "table" makes the site show the times-table page instead of a picture card.
         // Recorded voices for each row can be added later without changing this.
-        cat.items.push({ id, name, emoji: `×${n}`, table: n, level });
+        cat.items.push({ id, name, emoji: `×${n}`, table: n, level, until });
         cat.items.sort((a, b) => (a.table ?? 99) - (b.table ?? 99));
       },
       status
@@ -628,9 +739,11 @@ async function deleteItem(cat, item) {
 function resetItemForm() {
   const keepCategory = $("itemCategory").value;
   const keepLevel = $("itemLevel").value;
+  const keepUntil = $("itemUntil").value;
   $("itemForm").reset();
   $("itemCategory").value = keepCategory;
   $("itemLevel").value = keepLevel;
+  refreshUntil($("itemLevel"), $("itemUntil"), keepUntil);
   resizedImage = null;
   $("imagePreview").replaceChildren();
   $("imageInfo").textContent = "";
@@ -668,10 +781,25 @@ $("tableForm").addEventListener("submit", addTable);
 $("itemImage").addEventListener("change", onImagePicked);
 $("catImage").addEventListener("change", onCatImagePicked);
 $("itemLevel").replaceChildren(...levelSelect(LEVELS[0].id).children);
+// Refills an "up to" menu so it only offers classes from the chosen "from" class on.
+function refreshUntil(fromSelect, untilSelectEl, keep) {
+  const from = fromSelect.value;
+  untilSelectEl.replaceChildren(...untilOptions(from === LATER.id ? LEVELS[0].id : from));
+  untilSelectEl.value = cleanUntil(from, keep);
+  untilSelectEl.disabled = from === LATER.id;
+}
 $("levelOrder").textContent = LEVELS.map((l) => l.name).join(" → ");
 $("tableLevel").replaceChildren(...levelSelect(LEVELS[LEVELS.length - 1].id).children);
 $("tableLevel").value = LEVELS.find((l) => l.id === "g1")?.id || LEVELS[LEVELS.length - 1].id;
 $("itemLevel").value = LEVELS[0].id;
+refreshUntil($("itemLevel"), $("itemUntil"), INDEFINITE.id);
+refreshUntil($("tableLevel"), $("tableUntil"), INDEFINITE.id);
+$("catLevel").replaceChildren(...levelSelect(LEVELS[0].id).children);
+$("catLevel").value = LEVELS[0].id;
+refreshUntil($("catLevel"), $("catUntil"), INDEFINITE.id);
+$("catLevel").addEventListener("change", () => refreshUntil($("catLevel"), $("catUntil"), $("catUntil").value));
+$("itemLevel").addEventListener("change", () => refreshUntil($("itemLevel"), $("itemUntil"), $("itemUntil").value));
+$("tableLevel").addEventListener("change", () => refreshUntil($("tableLevel"), $("tableUntil"), $("tableUntil").value));
 $("itemSound").addEventListener("change", onSoundPicked);
 $("recordBtn").addEventListener("click", toggleRecording);
 

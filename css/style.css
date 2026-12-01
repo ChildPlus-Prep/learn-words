@@ -482,6 +482,7 @@ body.busy .admin button, body.busy button { pointer-events: none; opacity: 0.6; 
 .manage-cat { border-top: 1px solid #eee; padding: 12px 0; }
 .manage-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
 .manage-head strong { font-size: 1.05rem; }
+.cat-range { display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 0.9rem; color: #555; }
 .manage-head .danger { margin-left: auto; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 .chip {

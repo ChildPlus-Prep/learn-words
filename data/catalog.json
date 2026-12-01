@@ -4,36 +4,43 @@
       "id": "birds",
       "name": "Birds",
       "emoji": "🐦",
+      "level": "preschool",
+      "until": "indefinite",
       "items": [
         {
           "id": "parrot",
           "name": "Parrot",
           "emoji": "🦜",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "owl",
           "name": "Owl",
           "emoji": "🦉",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "duck",
           "name": "Duck",
           "emoji": "🦆",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "eagle",
           "name": "Eagle",
           "emoji": "🦅",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "peacock",
           "name": "Peacock",
           "emoji": "🦚",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         }
       ]
     },
@@ -41,224 +48,259 @@
       "id": "animals",
       "name": "Animals",
       "emoji": "🦁",
+      "level": "preschool",
+      "until": "indefinite",
       "items": [
         {
           "id": "lion",
           "name": "Lion",
           "emoji": "🦁",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "elephant",
           "name": "Elephant",
           "emoji": "🐘",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "dog",
           "name": "Dog",
           "emoji": "🐶",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "cat",
           "name": "Cat",
           "emoji": "🐱",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "monkey",
           "name": "Monkey",
           "emoji": "🐵",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         }
       ]
     },
     {
       "id": "alphabets",
       "name": "Alphabets",
+      "level": "preschool",
+      "until": "indefinite",
       "items": [
         {
           "id": "a",
           "name": "A",
           "emoji": "A",
           "sound": "media/alphabets/a.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "b",
           "name": "B",
           "emoji": "B",
           "sound": "media/alphabets/b.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "c",
           "name": "C",
           "emoji": "C",
           "sound": "media/alphabets/c.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "d",
           "name": "D",
           "emoji": "D",
           "sound": "media/alphabets/d.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "e",
           "name": "E",
           "emoji": "E",
           "sound": "media/alphabets/e.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "f",
           "name": "F",
           "emoji": "F",
           "sound": "media/alphabets/f.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "g",
           "name": "G",
           "emoji": "G",
           "sound": "media/alphabets/g.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "h",
           "name": "H",
           "emoji": "H",
           "sound": "media/alphabets/h.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "i",
           "name": "I",
           "emoji": "I",
           "sound": "media/alphabets/i.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "j",
           "name": "J",
           "emoji": "J",
           "sound": "media/alphabets/j.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "k",
           "name": "K",
           "emoji": "K",
           "sound": "media/alphabets/k.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "l",
           "name": "L",
           "emoji": "L",
           "sound": "media/alphabets/l.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "m",
           "name": "M",
           "emoji": "M",
           "sound": "media/alphabets/m.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "n",
           "name": "N",
           "emoji": "N",
           "sound": "media/alphabets/n.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "o",
           "name": "O",
           "emoji": "O",
           "sound": "media/alphabets/o.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "p",
           "name": "P",
           "emoji": "P",
           "sound": "media/alphabets/p.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "q",
           "name": "Q",
           "emoji": "Q",
           "sound": "media/alphabets/q.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "r",
           "name": "R",
           "emoji": "R",
           "sound": "media/alphabets/r.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "s",
           "name": "S",
           "emoji": "S",
           "sound": "media/alphabets/s.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "t",
           "name": "T",
           "emoji": "T",
           "sound": "media/alphabets/t.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "u",
           "name": "U",
           "emoji": "U",
           "sound": "media/alphabets/u.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "v",
           "name": "V",
           "emoji": "V",
           "sound": "media/alphabets/v.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "w",
           "name": "W",
           "emoji": "W",
           "sound": "media/alphabets/w.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "x",
           "name": "X",
           "emoji": "X",
           "sound": "media/alphabets/x.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "y",
           "name": "Y",
           "emoji": "Y",
           "sound": "media/alphabets/y.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "z",
           "name": "Z",
           "emoji": "Z",
           "sound": "media/alphabets/z.wav",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         }
       ]
     },
@@ -266,36 +308,43 @@
       "id": "fruits",
       "name": "Fruits",
       "emoji": "🍎",
+      "level": "preschool",
+      "until": "indefinite",
       "items": [
         {
           "id": "apple",
           "name": "Apple",
           "emoji": "🍎",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "banana",
           "name": "Banana",
           "emoji": "🍌",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "grapes",
           "name": "Grapes",
           "emoji": "🍇",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "mango",
           "name": "Mango",
           "emoji": "🥭",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "strawberry",
           "name": "Strawberry",
           "emoji": "🍓",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         }
       ]
     },
@@ -303,36 +352,43 @@
       "id": "vegetables",
       "name": "Vegetables",
       "emoji": "🥕",
+      "level": "preschool",
+      "until": "indefinite",
       "items": [
         {
           "id": "carrot",
           "name": "Carrot",
           "emoji": "🥕",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "tomato",
           "name": "Tomato",
           "emoji": "🍅",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "potato",
           "name": "Potato",
           "emoji": "🥔",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "corn",
           "name": "Corn",
           "emoji": "🌽",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "broccoli",
           "name": "Broccoli",
           "emoji": "🥦",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         }
       ]
     },
@@ -340,36 +396,43 @@
       "id": "vehicles",
       "name": "Vehicles",
       "emoji": "🚗",
+      "level": "preschool",
+      "until": "indefinite",
       "items": [
         {
           "id": "car",
           "name": "Car",
           "emoji": "🚗",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "bus",
           "name": "Bus",
           "emoji": "🚌",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "train",
           "name": "Train",
           "emoji": "🚂",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "airplane",
           "name": "Airplane",
           "emoji": "✈️",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "bicycle",
           "name": "Bicycle",
           "emoji": "🚲",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         }
       ]
     },
@@ -377,72 +440,84 @@
       "id": "colors",
       "name": "Colors",
       "emoji": "🎨",
+      "level": "preschool",
+      "until": "indefinite",
       "items": [
         {
           "id": "red",
           "name": "Red",
           "image": "media/colors/red.svg",
           "emoji": "🔴",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "blue",
           "name": "Blue",
           "image": "media/colors/blue.svg",
           "emoji": "🔵",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "green",
           "name": "Green",
           "image": "media/colors/green.svg",
           "emoji": "🟢",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "yellow",
           "name": "Yellow",
           "image": "media/colors/yellow.svg",
           "emoji": "🟡",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "orange",
           "name": "Orange",
           "image": "media/colors/orange.svg",
           "emoji": "🟠",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "purple",
           "name": "Purple",
           "image": "media/colors/purple.svg",
           "emoji": "🟣",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "gray",
           "name": "Gray",
           "image": "media/colors/gray.svg",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "pink",
           "name": "Pink",
           "image": "media/colors/pink.svg",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "brown",
           "name": "Brown",
           "image": "media/colors/brown.svg",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "black",
           "name": "Black",
           "image": "media/colors/black.svg",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         }
       ]
     },
@@ -450,606 +525,708 @@
       "id": "numbers",
       "name": "Numbers",
       "emoji": "🔢",
+      "level": "preschool",
+      "until": "indefinite",
       "items": [
         {
           "id": "one",
           "name": "One",
           "emoji": "1",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "two",
           "name": "Two",
           "emoji": "2",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "three",
           "name": "Three",
           "emoji": "3",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "four",
           "name": "Four",
           "emoji": "4",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "five",
           "name": "Five",
           "emoji": "5",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "six",
           "name": "Six",
           "emoji": "6",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "seven",
           "name": "Seven",
           "emoji": "7",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "eight",
           "name": "Eight",
           "emoji": "8",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "nine",
           "name": "Nine",
           "emoji": "9",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "ten",
           "name": "Ten",
           "emoji": "10",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "eleven",
           "name": "Eleven",
           "emoji": "11",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "twelve",
           "name": "Twelve",
           "emoji": "12",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "thirteen",
           "name": "Thirteen",
           "emoji": "13",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "fourteen",
           "name": "Fourteen",
           "emoji": "14",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "fifteen",
           "name": "Fifteen",
           "emoji": "15",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "sixteen",
           "name": "Sixteen",
           "emoji": "16",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "seventeen",
           "name": "Seventeen",
           "emoji": "17",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "eighteen",
           "name": "Eighteen",
           "emoji": "18",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "nineteen",
           "name": "Nineteen",
           "emoji": "19",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "twenty",
           "name": "Twenty",
           "emoji": "20",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "twenty-one",
           "name": "Twenty-one",
           "emoji": "21",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "twenty-two",
           "name": "Twenty-two",
           "emoji": "22",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "twenty-three",
           "name": "Twenty-three",
           "emoji": "23",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "twenty-four",
           "name": "Twenty-four",
           "emoji": "24",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "twenty-five",
           "name": "Twenty-five",
           "emoji": "25",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "twenty-six",
           "name": "Twenty-six",
           "emoji": "26",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "twenty-seven",
           "name": "Twenty-seven",
           "emoji": "27",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "twenty-eight",
           "name": "Twenty-eight",
           "emoji": "28",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "twenty-nine",
           "name": "Twenty-nine",
           "emoji": "29",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "thirty",
           "name": "Thirty",
           "emoji": "30",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "thirty-one",
           "name": "Thirty-one",
           "emoji": "31",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "thirty-two",
           "name": "Thirty-two",
           "emoji": "32",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "thirty-three",
           "name": "Thirty-three",
           "emoji": "33",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "thirty-four",
           "name": "Thirty-four",
           "emoji": "34",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "thirty-five",
           "name": "Thirty-five",
           "emoji": "35",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "thirty-six",
           "name": "Thirty-six",
           "emoji": "36",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "thirty-seven",
           "name": "Thirty-seven",
           "emoji": "37",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "thirty-eight",
           "name": "Thirty-eight",
           "emoji": "38",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "thirty-nine",
           "name": "Thirty-nine",
           "emoji": "39",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "forty",
           "name": "Forty",
           "emoji": "40",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "forty-one",
           "name": "Forty-one",
           "emoji": "41",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "forty-two",
           "name": "Forty-two",
           "emoji": "42",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "forty-three",
           "name": "Forty-three",
           "emoji": "43",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "forty-four",
           "name": "Forty-four",
           "emoji": "44",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "forty-five",
           "name": "Forty-five",
           "emoji": "45",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "forty-six",
           "name": "Forty-six",
           "emoji": "46",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "forty-seven",
           "name": "Forty-seven",
           "emoji": "47",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "forty-eight",
           "name": "Forty-eight",
           "emoji": "48",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "forty-nine",
           "name": "Forty-nine",
           "emoji": "49",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "fifty",
           "name": "Fifty",
           "emoji": "50",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "fifty-one",
           "name": "Fifty-one",
           "emoji": "51",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "fifty-two",
           "name": "Fifty-two",
           "emoji": "52",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "fifty-three",
           "name": "Fifty-three",
           "emoji": "53",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "fifty-four",
           "name": "Fifty-four",
           "emoji": "54",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "fifty-five",
           "name": "Fifty-five",
           "emoji": "55",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "fifty-six",
           "name": "Fifty-six",
           "emoji": "56",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "fifty-seven",
           "name": "Fifty-seven",
           "emoji": "57",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "fifty-eight",
           "name": "Fifty-eight",
           "emoji": "58",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "fifty-nine",
           "name": "Fifty-nine",
           "emoji": "59",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "sixty",
           "name": "Sixty",
           "emoji": "60",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "sixty-one",
           "name": "Sixty-one",
           "emoji": "61",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "sixty-two",
           "name": "Sixty-two",
           "emoji": "62",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "sixty-three",
           "name": "Sixty-three",
           "emoji": "63",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "sixty-four",
           "name": "Sixty-four",
           "emoji": "64",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "sixty-five",
           "name": "Sixty-five",
           "emoji": "65",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "sixty-six",
           "name": "Sixty-six",
           "emoji": "66",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "sixty-seven",
           "name": "Sixty-seven",
           "emoji": "67",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "sixty-eight",
           "name": "Sixty-eight",
           "emoji": "68",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "sixty-nine",
           "name": "Sixty-nine",
           "emoji": "69",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "seventy",
           "name": "Seventy",
           "emoji": "70",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "seventy-one",
           "name": "Seventy-one",
           "emoji": "71",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "seventy-two",
           "name": "Seventy-two",
           "emoji": "72",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "seventy-three",
           "name": "Seventy-three",
           "emoji": "73",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "seventy-four",
           "name": "Seventy-four",
           "emoji": "74",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "seventy-five",
           "name": "Seventy-five",
           "emoji": "75",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "seventy-six",
           "name": "Seventy-six",
           "emoji": "76",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "seventy-seven",
           "name": "Seventy-seven",
           "emoji": "77",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "seventy-eight",
           "name": "Seventy-eight",
           "emoji": "78",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "seventy-nine",
           "name": "Seventy-nine",
           "emoji": "79",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "eighty",
           "name": "Eighty",
           "emoji": "80",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "eighty-one",
           "name": "Eighty-one",
           "emoji": "81",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "eighty-two",
           "name": "Eighty-two",
           "emoji": "82",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "eighty-three",
           "name": "Eighty-three",
           "emoji": "83",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "eighty-four",
           "name": "Eighty-four",
           "emoji": "84",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "eighty-five",
           "name": "Eighty-five",
           "emoji": "85",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "eighty-six",
           "name": "Eighty-six",
           "emoji": "86",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "eighty-seven",
           "name": "Eighty-seven",
           "emoji": "87",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "eighty-eight",
           "name": "Eighty-eight",
           "emoji": "88",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "eighty-nine",
           "name": "Eighty-nine",
           "emoji": "89",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "ninety",
           "name": "Ninety",
           "emoji": "90",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "ninety-one",
           "name": "Ninety-one",
           "emoji": "91",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "ninety-two",
           "name": "Ninety-two",
           "emoji": "92",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "ninety-three",
           "name": "Ninety-three",
           "emoji": "93",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "ninety-four",
           "name": "Ninety-four",
           "emoji": "94",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "ninety-five",
           "name": "Ninety-five",
           "emoji": "95",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "ninety-six",
           "name": "Ninety-six",
           "emoji": "96",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "ninety-seven",
           "name": "Ninety-seven",
           "emoji": "97",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "ninety-eight",
           "name": "Ninety-eight",
           "emoji": "98",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "ninety-nine",
           "name": "Ninety-nine",
           "emoji": "99",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "one-hundred",
           "name": "One hundred",
           "emoji": "100",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         }
       ]
     },
@@ -1058,126 +1235,148 @@
       "name": "Number Names",
       "emoji": "🔤",
       "spell": true,
+      "level": "preschool",
+      "until": "indefinite",
       "items": [
         {
           "id": "one",
           "name": "One",
           "emoji": "1",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "two",
           "name": "Two",
           "emoji": "2",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "three",
           "name": "Three",
           "emoji": "3",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "four",
           "name": "Four",
           "emoji": "4",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "five",
           "name": "Five",
           "emoji": "5",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "six",
           "name": "Six",
           "emoji": "6",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "seven",
           "name": "Seven",
           "emoji": "7",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "eight",
           "name": "Eight",
           "emoji": "8",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "nine",
           "name": "Nine",
           "emoji": "9",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "ten",
           "name": "Ten",
           "emoji": "10",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "eleven",
           "name": "Eleven",
           "emoji": "11",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "twelve",
           "name": "Twelve",
           "emoji": "12",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "thirteen",
           "name": "Thirteen",
           "emoji": "13",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "fourteen",
           "name": "Fourteen",
           "emoji": "14",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "fifteen",
           "name": "Fifteen",
           "emoji": "15",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "sixteen",
           "name": "Sixteen",
           "emoji": "16",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "seventeen",
           "name": "Seventeen",
           "emoji": "17",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "eighteen",
           "name": "Eighteen",
           "emoji": "18",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "nineteen",
           "name": "Nineteen",
           "emoji": "19",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "twenty",
           "name": "Twenty",
           "emoji": "20",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         }
       ]
     },
@@ -1185,48 +1384,57 @@
       "id": "days",
       "name": "Days of the Week",
       "emoji": "📅",
+      "level": "preschool",
+      "until": "indefinite",
       "items": [
         {
           "id": "sunday",
           "name": "Sunday",
           "emoji": "Sunday",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "monday",
           "name": "Monday",
           "emoji": "Monday",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "tuesday",
           "name": "Tuesday",
           "emoji": "Tuesday",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "wednesday",
           "name": "Wednesday",
           "emoji": "Wednesday",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "thursday",
           "name": "Thursday",
           "emoji": "Thursday",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "friday",
           "name": "Friday",
           "emoji": "Friday",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "saturday",
           "name": "Saturday",
           "emoji": "Saturday",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         }
       ]
     },
@@ -1234,78 +1442,92 @@
       "id": "months",
       "name": "Months of the Year",
       "emoji": "🗓️",
+      "level": "preschool",
+      "until": "indefinite",
       "items": [
         {
           "id": "january",
           "name": "January",
           "emoji": "January",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "february",
           "name": "February",
           "emoji": "February",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "march",
           "name": "March",
           "emoji": "March",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "april",
           "name": "April",
           "emoji": "April",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "may",
           "name": "May",
           "emoji": "May",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "june",
           "name": "June",
           "emoji": "June",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "july",
           "name": "July",
           "emoji": "July",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "august",
           "name": "August",
           "emoji": "August",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "september",
           "name": "September",
           "emoji": "September",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "october",
           "name": "October",
           "emoji": "October",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "november",
           "name": "November",
           "emoji": "November",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "december",
           "name": "December",
           "emoji": "December",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         }
       ]
     },
@@ -1313,59 +1535,69 @@
       "id": "shapes",
       "name": "Shapes",
       "emoji": "🔷",
+      "level": "preschool",
+      "until": "indefinite",
       "items": [
         {
           "id": "circle",
           "name": "Circle",
           "image": "media/shapes/circle.svg",
           "emoji": "⚪",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "square",
           "name": "Square",
           "image": "media/shapes/square.svg",
           "emoji": "🟥",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "triangle",
           "name": "Triangle",
           "image": "media/shapes/triangle.svg",
           "emoji": "🔺",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "rectangle",
           "name": "Rectangle",
           "image": "media/shapes/rectangle.svg",
-          "level": "preschool"
+          "level": "preschool",
+          "until": "indefinite"
         },
         {
           "id": "oval",
           "name": "Oval",
           "image": "media/shapes/oval.svg",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "heart",
           "name": "Heart",
           "image": "media/shapes/heart.svg",
           "emoji": "❤️",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "star",
           "name": "Star",
           "image": "media/shapes/star.svg",
           "emoji": "⭐",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "diamond",
           "name": "Diamond",
           "image": "media/shapes/diamond.svg",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         }
       ]
     },
@@ -1373,124 +1605,145 @@
       "id": "body-parts",
       "name": "Body Parts",
       "emoji": "🖐️",
+      "cover": "media/body-parts/cover-mwtsc6si.webp",
+      "level": "preschool",
+      "until": "indefinite",
       "items": [
         {
           "id": "head",
           "name": "Head",
           "image": "media/body-parts/head-mwtrlefb.webp",
           "emoji": "🙂",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "eye",
           "name": "Eye",
           "image": "media/body-parts/eye-mwtrndks.webp",
           "emoji": "👁️",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "nose",
           "name": "Nose",
           "image": "media/body-parts/nose-mwtrpzgf.webp",
           "emoji": "👃",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "ear",
           "name": "Ear",
           "image": "media/body-parts/ear-mwtrstm7.webp",
           "emoji": "👂",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "mouth",
           "name": "Mouth",
           "image": "media/body-parts/mouth-mwtrt9nj.webp",
           "emoji": "👄",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "hand",
           "name": "Hand",
           "image": "media/body-parts/hand-mwtrwaim.webp",
           "emoji": "✋",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "foot",
           "name": "Foot",
           "image": "media/body-parts/foot-mwts5576.webp",
           "emoji": "🦶",
-          "level": "k1"
+          "level": "k1",
+          "until": "indefinite"
         },
         {
           "id": "fingers",
           "name": "Fingers",
           "image": "media/body-parts/fingers-mwv6vwm0.jpg",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "toes",
           "name": "Toes",
           "image": "media/body-parts/toes-mwv6vwm0.jpg",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         }
-      ],
-      "cover": "media/body-parts/cover-mwtsc6si.webp"
+      ]
     },
     {
       "id": "family",
       "name": "Family",
       "emoji": "👨‍👩‍👧‍👦",
       "cover": "media/family/cover-mx4wj9wh.jpg",
+      "level": "preschool",
+      "until": "indefinite",
       "items": [
         {
           "id": "grandfather",
           "name": "Grandfather",
           "image": "media/family/grandfather-mx4wj9wh.jpg",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "grandmother",
           "name": "Grandmother",
           "image": "media/family/grandmother-mx4wj9wh.jpg",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "father",
           "name": "Father",
           "image": "media/family/father-mx4wj9wh.jpg",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "mother",
           "name": "Mother",
           "image": "media/family/mother-mx4wj9wh.jpg",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "brother",
           "name": "Brother",
           "image": "media/family/brother-mx4wj9wh.jpg",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "sister",
           "name": "Sister",
           "image": "media/family/sister-mx4wj9wh.jpg",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "uncle",
           "name": "Uncle",
           "image": "media/family/uncle-mx4wj9wh.jpg",
-          "level": "g2"
+          "level": "g2",
+          "until": "indefinite"
         },
         {
           "id": "aunt",
           "name": "Aunt",
           "image": "media/family/aunt-mx4wj9wh.jpg",
-          "level": "g2"
+          "level": "g2",
+          "until": "indefinite"
         }
       ]
     },
@@ -1498,234 +1751,274 @@
       "id": "sight-words",
       "name": "Sight Words",
       "emoji": "👀",
+      "level": "preschool",
+      "until": "indefinite",
       "items": [
         {
           "id": "i",
           "name": "i",
           "emoji": "i",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "am",
           "name": "am",
           "emoji": "am",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "at",
           "name": "at",
           "emoji": "at",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "an",
           "name": "an",
           "emoji": "an",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "in",
           "name": "in",
           "emoji": "in",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "it",
           "name": "it",
           "emoji": "it",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "is",
           "name": "is",
           "emoji": "is",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "on",
           "name": "on",
           "emoji": "on",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "up",
           "name": "up",
           "emoji": "up",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "me",
           "name": "me",
           "emoji": "me",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "my",
           "name": "my",
           "emoji": "my",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "go",
           "name": "go",
           "emoji": "go",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "no",
           "name": "no",
           "emoji": "no",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "so",
           "name": "so",
           "emoji": "so",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "do",
           "name": "do",
           "emoji": "do",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "can",
           "name": "can",
           "emoji": "can",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "yes",
           "name": "yes",
           "emoji": "yes",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "not",
           "name": "not",
           "emoji": "not",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "he",
           "name": "he",
           "emoji": "he",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "she",
           "name": "she",
           "emoji": "she",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "we",
           "name": "we",
           "emoji": "we",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "are",
           "name": "are",
           "emoji": "are",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "you",
           "name": "you",
           "emoji": "you",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "and",
           "name": "and",
           "emoji": "and",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "see",
           "name": "see",
           "emoji": "see",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "was",
           "name": "was",
           "emoji": "was",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "has",
           "name": "has",
           "emoji": "has",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "have",
           "name": "have",
           "emoji": "have",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "this",
           "name": "this",
           "emoji": "this",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "that",
           "name": "that",
           "emoji": "that",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "here",
           "name": "here",
           "emoji": "here",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "come",
           "name": "come",
           "emoji": "come",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "look",
           "name": "look",
           "emoji": "look",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "like",
           "name": "like",
           "emoji": "like",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "they",
           "name": "they",
           "emoji": "they",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "said",
           "name": "said",
           "emoji": "said",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "what",
           "name": "what",
           "emoji": "what",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         },
         {
           "id": "with",
           "name": "with",
           "emoji": "with",
-          "level": "k3"
+          "level": "k3",
+          "until": "indefinite"
         }
       ]
     },
@@ -1733,48 +2026,56 @@
       "id": "multiplication",
       "name": "Multiplication Tables",
       "emoji": "✖️",
+      "level": "preschool",
+      "until": "indefinite",
       "items": [
         {
           "id": "table-2",
           "name": "2 Times Table",
           "emoji": "×2",
           "table": 2,
-          "level": "g1"
+          "level": "g1",
+          "until": "indefinite"
         },
         {
           "id": "table-3",
           "name": "3 Times Table",
           "emoji": "×3",
           "table": 3,
-          "level": "g2"
+          "level": "g2",
+          "until": "indefinite"
         },
         {
           "id": "table-4",
           "name": "4 Times Table",
           "emoji": "×4",
           "table": 4,
-          "level": "g3"
+          "level": "g3",
+          "until": "indefinite"
         },
         {
           "id": "table-5",
           "name": "5 Times Table",
           "emoji": "×5",
           "table": 5,
-          "level": "g3"
+          "level": "g3",
+          "until": "indefinite"
         },
         {
           "id": "table-6",
           "name": "6 Times Table",
           "emoji": "×6",
           "table": 6,
-          "level": "g4"
+          "level": "g4",
+          "until": "indefinite"
         },
         {
           "id": "table-7",
           "name": "7 Times Table",
           "emoji": "×7",
           "table": 7,
-          "level": "g4"
+          "level": "g4",
+          "until": "indefinite"
         }
       ]
     },
@@ -1782,36 +2083,43 @@
       "id": "sea-animals",
       "name": "Sea Animals",
       "emoji": "🐠",
+      "level": "preschool",
+      "until": "indefinite",
       "items": [
         {
           "id": "fish",
           "name": "Fish",
           "emoji": "🐟",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "whale",
           "name": "Whale",
           "emoji": "🐳",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "octopus",
           "name": "Octopus",
           "emoji": "🐙",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "crab",
           "name": "Crab",
           "emoji": "🦀",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "dolphin",
           "name": "Dolphin",
           "emoji": "🐬",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         }
       ]
     },
@@ -1819,36 +2127,43 @@
       "id": "insects",
       "name": "Insects",
       "emoji": "🐞",
+      "level": "preschool",
+      "until": "indefinite",
       "items": [
         {
           "id": "butterfly",
           "name": "Butterfly",
           "emoji": "🦋",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "bee",
           "name": "Bee",
           "emoji": "🐝",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "ladybug",
           "name": "Ladybug",
           "emoji": "🐞",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "ant",
           "name": "Ant",
           "emoji": "🐜",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "snail",
           "name": "Snail",
           "emoji": "🐌",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         }
       ]
     },
@@ -1856,60 +2171,71 @@
       "id": "weather",
       "name": "Weather",
       "emoji": "🌦️",
+      "level": "preschool",
+      "until": "indefinite",
       "items": [
         {
           "id": "sunny",
           "name": "Sunny",
           "image": "media/weather/sunny.svg",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "rainy",
           "name": "Rainy",
           "image": "media/weather/rainy.svg",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "windy",
           "name": "Windy",
           "image": "media/weather/windy.svg",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "cloudy",
           "name": "Cloudy",
           "image": "media/weather/cloudy.svg",
-          "level": "k2"
+          "level": "k2",
+          "until": "indefinite"
         },
         {
           "id": "sun",
           "name": "Sun",
           "emoji": "☀️",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "cloud",
           "name": "Cloud",
           "emoji": "☁️",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "rain",
           "name": "Rain",
           "emoji": "🌧️",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "snow",
           "name": "Snow",
           "emoji": "❄️",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         },
         {
           "id": "rainbow",
           "name": "Rainbow",
           "emoji": "🌈",
-          "level": "later"
+          "level": "later",
+          "until": "indefinite"
         }
       ]
     }

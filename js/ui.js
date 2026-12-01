@@ -41,7 +41,7 @@ export function slugify(text) {
 }
 
 // The classes, in order. An item tagged with a class shows in that class
-// and every class after it. Items with no class count as Pre-school (shown everywhere).
+// and every class after it, unless it has an "until" class: then it stops after that class. Items with no class count as Pre-school (shown everywhere).
 // To add a class (e.g. Grade 2), add a line at the end: the kids' site and the
 // admin page both pick it up. Never change an existing id: words are saved with it.
 export const LEVELS = [
@@ -68,8 +68,20 @@ export function levelValue(item) {
   return item.level === LATER.id ? LATER.id : LEVELS[levelIndex(item.level)].id;
 }
 
-/** True if `item` should be shown to children in class `levelId`. */
+// "Up to" value meaning: every class above the "from" class.
+export const INDEFINITE = { id: "indefinite", name: "Indefinite (all grades above)" };
+
+/** The "up to" value for a word or category: a class id, or INDEFINITE.id. */
+export function untilValue(item) {
+  const i = LEVELS.findIndex((l) => l.id === item.until);
+  return i === -1 || i < levelIndex(item.level) ? INDEFINITE.id : LEVELS[i].id;
+}
+
+/** True if `item` (a word or a category) should be shown to children in class `levelId`. */
 export function visibleIn(item, levelId) {
   if (item.level === LATER.id) return false;
-  return levelIndex(item.level) <= levelIndex(levelId);
+  const here = levelIndex(levelId);
+  if (levelIndex(item.level) > here) return false;
+  const until = untilValue(item);
+  return until === INDEFINITE.id || here <= levelIndex(until);
 }

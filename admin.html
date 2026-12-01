@@ -37,7 +37,10 @@
           <div class="row">
             <label class="grow">Name <input id="catName" placeholder="Birds" required maxlength="40"></label>
             <label>Emoji (optional) <input id="catEmoji" placeholder="🐦" maxlength="8" class="short"></label>
+            <label>From class <select id="catLevel" required></select></label>
+            <label>Up to <select id="catUntil" required></select></label>
           </div>
+          <p class="hint">The whole category only shows in these classes, and only words that are in range too. "Saved for later" hides the whole category.</p>
           <div class="row media-row">
             <div class="media-box">
               <strong>Category picture (optional)</strong>
@@ -58,9 +61,10 @@
           <div class="row">
             <label class="grow">Category <select id="itemCategory" required></select></label>
             <label class="grow">Word <input id="itemName" placeholder="Parrot" required maxlength="40"></label>
-            <label>Class <select id="itemLevel" required></select></label>
+            <label>From class <select id="itemLevel" required></select></label>
+            <label>Up to <select id="itemUntil" required></select></label>
           </div>
-          <p class="hint">The word shows in this class and every class above it (<span id="levelOrder">Pre-school → K1 → K2 → K3 → Grade 1 → Grade 2 → Grade 3 → Grade 4</span>). "Saved for later" keeps it here but hides it from the site.</p>
+          <p class="hint">The word shows from the first class up to the second (<span id="levelOrder">Pre-school → K1 → K2 → K3 → Grade 1 → Grade 2 → Grade 3 → Grade 4</span>). "Indefinite" means every class above. Pick the same class twice to show it in just that one class. "Saved for later" keeps it here but hides it from the site.</p>
 
           <div class="row media-row">
             <div class="media-box">
@@ -96,7 +100,8 @@
         <p class="hint">Makes a card like "3 Times Table" in the Multiplication Tables category. Its rows (3 × 1 = 3 … 3 × 12 = 36) are made automatically, and tapping a row says "3 times 1 equals 3".</p>
         <form id="tableForm" class="row">
           <label>Table of <input id="tableNumber" type="number" min="1" max="20" step="1" placeholder="3" required class="short"></label>
-          <label>Class <select id="tableLevel" required></select></label>
+          <label>From class <select id="tableLevel" required></select></label>
+          <label>Up to <select id="tableUntil" required></select></label>
           <button type="submit">Add table</button>
         </form>
         <p class="status" id="tableStatus"></p>

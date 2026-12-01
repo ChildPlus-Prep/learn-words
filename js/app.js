@@ -182,6 +182,7 @@ function renderClass(levelId) {
 
   const grid = el("div", { class: "grid" });
   for (const cat of catalog.categories) {
+    if (!visibleIn(cat, level.id)) continue;
     const items = (cat.items || []).filter((item) => visibleIn(item, level.id));
     if (!items.length) continue;
     const first = items[0];
@@ -212,7 +213,7 @@ function renderClass(levelId) {
 function renderCategory(levelId, catId) {
   const level = LEVELS.find((l) => l.id === levelId);
   const cat = catalog.categories.find((c) => c.id === catId);
-  if (!level || !cat || COMING_SOON.has(level.id)) {
+  if (!level || !cat || COMING_SOON.has(level.id) || !visibleIn(cat, level.id)) {
     location.hash = level ? `#/k/${level.id}` : "#/";
     return;
   }
@@ -279,7 +280,7 @@ function renderTable(levelId, catId, itemId) {
   const cat = catalog.categories.find((c) => c.id === catId);
   const item = cat?.items.find((i) => i.id === itemId);
   const n = Number(item?.table);
-  if (!level || !cat || !item || !n || !visibleIn(item, level.id)) {
+  if (!level || !cat || !item || !n || !visibleIn(cat, level.id) || !visibleIn(item, level.id)) {
     location.hash = level && cat ? `#/k/${level.id}/c/${encodeURIComponent(cat.id)}` : "#/";
     return;
   }
