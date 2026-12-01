@@ -229,6 +229,12 @@ function renderCategory(levelId, catId) {
         class: "tile",
         "aria-label": item.name,
         onclick: () => {
+          if (item.table) {
+            // a times table opens its own page
+            speak(item.name);
+            location.hash = `#/k/${level.id}/c/${encodeURIComponent(cat.id)}/t/${encodeURIComponent(item.id)}`;
+            return;
+          }
           playItem(item, tile, cat.spell);
           bounce(tile);
         },
@@ -262,12 +268,95 @@ function renderCategory(levelId, catId) {
   );
 }
 
+// ---------- multiplication tables ----------
+
+const TABLE_UP_TO = 10; // each table runs 1 to 10
+const TABLE_PAUSE_MS = 600; // gap between rows when reading the whole table
+
+// A times table page: rows like "2 × 1 = 2". Tapping a row says "2 times 1 equals 2".
+function renderTable(levelId, catId, itemId) {
+  const level = LEVELS.find((l) => l.id === levelId);
+  const cat = catalog.categories.find((c) => c.id === catId);
+  const item = cat?.items.find((i) => i.id === itemId);
+  const n = Number(item?.table);
+  if (!level || !cat || !item || !n || !visibleIn(item, level.id)) {
+    location.hash = level && cat ? `#/k/${level.id}/c/${encodeURIComponent(cat.id)}` : "#/";
+    return;
+  }
+
+  const rows = [];
+  for (let i = 1; i <= TABLE_UP_TO; i++) {
+    const text = `${n} times ${i} equals ${n * i}`;
+    const row = el(
+      "button",
+      {
+        class: "times-row",
+        "aria-label": text,
+        onclick: () => {
+          resetReadButton();
+          stopAll();
+          setPlaying(row);
+          speak(text, () => {
+            if (playingTile === row) setPlaying(null);
+          });
+        },
+      },
+      el("span", { class: "t-n" }, String(n)),
+      el("span", { class: "t-op", "aria-hidden": "true" }, "×"),
+      el("span", { class: "t-i" }, String(i)),
+      el("span", { class: "t-op", "aria-hidden": "true" }, "="),
+      el("span", { class: "t-ans" }, String(n * i))
+    );
+    row.dataset.say = text;
+    rows.push(row);
+  }
+
+  const readBtn = el("button", { class: "read-all", type: "button" }, "▶ Read the whole table");
+  let reading = false;
+  function resetReadButton() {
+    reading = false;
+    readBtn.textContent = "▶ Read the whole table";
+  }
+  readBtn.addEventListener("click", () => {
+    if (reading) {
+      stopAll();
+      return resetReadButton();
+    }
+    stopAll();
+    reading = true;
+    readBtn.textContent = "■ Stop";
+    const token = playToken;
+    const next = (idx) => {
+      if (token !== playToken) return; // stopped, or a row was tapped
+      if (idx >= rows.length) {
+        setPlaying(null);
+        return resetReadButton();
+      }
+      setPlaying(rows[idx]);
+      rows[idx].scrollIntoView({ block: "nearest", behavior: "smooth" });
+      speak(rows[idx].dataset.say, () => {
+        if (token !== playToken) return;
+        pauseTimer = setTimeout(() => next(idx + 1), TABLE_PAUSE_MS);
+      });
+    };
+    next(0);
+  });
+
+  app.replaceChildren(
+    el("header", { class: "top" }, backButton(`#/k/${level.id}/c/${encodeURIComponent(cat.id)}`), el("h1", {}, item.name)),
+    el("div", { class: "table-actions" }, readBtn),
+    el("div", { class: "times-table" }, rows)
+  );
+}
+
 function route() {
   // don't stopAll() here: tapping a tile says its name and then changes the page
   setPlaying(null);
   const hash = location.hash;
   let m;
-  if ((m = hash.match(/^#\/k\/([^/]+)\/c\/(.+)$/))) renderCategory(decodeURIComponent(m[1]), decodeURIComponent(m[2]));
+  if ((m = hash.match(/^#\/k\/([^/]+)\/c\/([^/]+)\/t\/(.+)$/)))
+    renderTable(decodeURIComponent(m[1]), decodeURIComponent(m[2]), decodeURIComponent(m[3]));
+  else if ((m = hash.match(/^#\/k\/([^/]+)\/c\/(.+)$/))) renderCategory(decodeURIComponent(m[1]), decodeURIComponent(m[2]));
   else if ((m = hash.match(/^#\/k\/([^/]+)$/))) renderClass(decodeURIComponent(m[1]));
   else renderHome();
   window.scrollTo(0, 0);

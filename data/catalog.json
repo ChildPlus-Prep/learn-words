@@ -1718,6 +1718,20 @@
       ]
     },
     {
+      "id": "multiplication",
+      "name": "Multiplication Tables",
+      "emoji": "✖️",
+      "items": [
+        {
+          "id": "table-2",
+          "name": "2 Times Table",
+          "emoji": "×2",
+          "table": 2,
+          "level": "g1"
+        }
+      ]
+    },
+    {
       "id": "sea-animals",
       "name": "Sea Animals",
       "emoji": "🐠",
