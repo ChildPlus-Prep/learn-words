@@ -564,6 +564,43 @@ async function saveEdit() {
   });
 }
 
+// ---------- multiplication tables ----------
+
+const TABLES_CATEGORY = { id: "multiplication", name: "Multiplication Tables", emoji: "✖️" };
+
+async function addTable(e) {
+  e.preventDefault();
+  const n = Number($("tableNumber").value);
+  const level = $("tableLevel").value || LEVELS[0].id;
+  if (!Number.isInteger(n) || n < 1 || n > 20) return setStatus("tableStatus", "Pick a whole number from 1 to 20.", "error");
+  const id = `table-${n}`;
+  const name = `${n} Times Table`;
+
+  await run("tableStatus", async (status) => {
+    const result = await gh.commit(
+      `Add "${name}"`,
+      (data) => {
+        let cat = data.categories.find((c) => c.id === TABLES_CATEGORY.id);
+        if (!cat) {
+          cat = { ...TABLES_CATEGORY, items: [] };
+          data.categories.push(cat);
+        }
+        cat.items ||= [];
+        if (cat.items.some((i) => i.id === id)) throw new Error(`The ${name} is already there.`);
+        // "table" makes the site show the times-table page instead of a picture card.
+        // Recorded voices for each row can be added later without changing this.
+        cat.items.push({ id, name, emoji: `×${n}`, table: n, level });
+        cat.items.sort((a, b) => (a.table ?? 99) - (b.table ?? 99));
+      },
+      status
+    );
+    catalog = result.catalog;
+    $("tableNumber").value = "";
+    renderAll();
+    setStatus("tableStatus", `Added the ${name} ✓ It'll be live in about a minute.`, "ok");
+  });
+}
+
 async function deleteItem(cat, item) {
   if (!confirm(`Delete "${item.name}" from ${cat.name}?`)) return;
   await run("itemStatus", async (status) => {
@@ -627,10 +664,13 @@ $("token").addEventListener("keydown", (e) => e.key === "Enter" && connect());
 $("categoryForm").addEventListener("submit", addCategory);
 $("itemForm").addEventListener("submit", addItem);
 $("cancelEditBtn").addEventListener("click", cancelEdit);
+$("tableForm").addEventListener("submit", addTable);
 $("itemImage").addEventListener("change", onImagePicked);
 $("catImage").addEventListener("change", onCatImagePicked);
 $("itemLevel").replaceChildren(...levelSelect(LEVELS[0].id).children);
 $("levelOrder").textContent = LEVELS.map((l) => l.name).join(" → ");
+$("tableLevel").replaceChildren(...levelSelect(LEVELS[LEVELS.length - 1].id).children);
+$("tableLevel").value = LEVELS.find((l) => l.id === "g1")?.id || LEVELS[LEVELS.length - 1].id;
 $("itemLevel").value = LEVELS[0].id;
 $("itemSound").addEventListener("change", onSoundPicked);
 $("recordBtn").addEventListener("click", toggleRecording);
