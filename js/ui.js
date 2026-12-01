@@ -40,13 +40,16 @@ export function slugify(text) {
     .replace(/^-+|-+$/g, "");
 }
 
-// The four classes, in order. An item tagged with a class shows in that class
+// The classes, in order. An item tagged with a class shows in that class
 // and every class after it. Items with no class count as Pre-school (shown everywhere).
+// To add a class (e.g. Grade 2), add a line at the end: the kids' site and the
+// admin page both pick it up. Never change an existing id: words are saved with it.
 export const LEVELS = [
-  { id: "preschool", name: "Pre-school", emoji: "🧸" },
-  { id: "k1", name: "K1", emoji: "🎒" },
-  { id: "k2", name: "K2", emoji: "✏️" },
-  { id: "k3", name: "K3", emoji: "📚" },
+  { id: "preschool", name: "Pre-school" },
+  { id: "k1", name: "K1" },
+  { id: "k2", name: "K2" },
+  { id: "k3", name: "K3" },
+  { id: "g1", name: "Grade 1" },
 ];
 
 export function levelIndex(id) {

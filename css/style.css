@@ -116,8 +116,7 @@ body.kids::before {
 
 /* home page: the four classes, as bigger stickers */
 .grid.classes {
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-  max-width: 960px;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
   margin: 0 auto;
 }
 

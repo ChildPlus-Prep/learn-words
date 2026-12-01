@@ -180,7 +180,7 @@ function renderManageList() {
   );
 }
 
-// Class menu: "Pre-school+", "K1+", "K2+", "K3", then "Saved for later (hidden)".
+// Class menu: "Pre-school+", "K1+", … the last class without "+", then "Saved for later (hidden)".
 function levelSelect(selectedId, attrs = {}) {
   const select = el(
     "select",
@@ -630,6 +630,7 @@ $("cancelEditBtn").addEventListener("click", cancelEdit);
 $("itemImage").addEventListener("change", onImagePicked);
 $("catImage").addEventListener("change", onCatImagePicked);
 $("itemLevel").replaceChildren(...levelSelect(LEVELS[0].id).children);
+$("levelOrder").textContent = LEVELS.map((l) => l.name).join(" → ");
 $("itemLevel").value = LEVELS[0].id;
 $("itemSound").addEventListener("change", onSoundPicked);
 $("recordBtn").addEventListener("click", toggleRecording);
