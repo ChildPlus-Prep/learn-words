@@ -1442,43 +1442,55 @@
       "id": "family",
       "name": "Family",
       "emoji": "👨‍👩‍👧‍👦",
-      "cover": "media/family/cover-mwv74yfp.jpg",
+      "cover": "media/family/cover-mx4wj9wh.jpg",
       "items": [
         {
           "id": "grandfather",
           "name": "Grandfather",
-          "image": "media/family/grandfather-mwv74yfp.jpg",
+          "image": "media/family/grandfather-mx4wj9wh.jpg",
           "level": "k2"
         },
         {
           "id": "grandmother",
           "name": "Grandmother",
-          "image": "media/family/grandmother-mwv74yfp.jpg",
+          "image": "media/family/grandmother-mx4wj9wh.jpg",
           "level": "k2"
         },
         {
           "id": "father",
           "name": "Father",
-          "image": "media/family/father-mwv74yfp.jpg",
+          "image": "media/family/father-mx4wj9wh.jpg",
           "level": "k2"
         },
         {
           "id": "mother",
           "name": "Mother",
-          "image": "media/family/mother-mwv74yfp.jpg",
+          "image": "media/family/mother-mx4wj9wh.jpg",
           "level": "k2"
         },
         {
           "id": "brother",
           "name": "Brother",
-          "image": "media/family/brother-mwv74yfp.jpg",
+          "image": "media/family/brother-mx4wj9wh.jpg",
           "level": "k2"
         },
         {
           "id": "sister",
           "name": "Sister",
-          "image": "media/family/sister-mwv74yfp.jpg",
+          "image": "media/family/sister-mx4wj9wh.jpg",
           "level": "k2"
+        },
+        {
+          "id": "uncle",
+          "name": "Uncle",
+          "image": "media/family/uncle-mx4wj9wh.jpg",
+          "level": "g2"
+        },
+        {
+          "id": "aunt",
+          "name": "Aunt",
+          "image": "media/family/aunt-mx4wj9wh.jpg",
+          "level": "g2"
         }
       ]
     },
