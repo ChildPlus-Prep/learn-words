@@ -270,7 +270,7 @@ function renderCategory(levelId, catId) {
 
 // ---------- multiplication tables ----------
 
-const TABLE_UP_TO = 10; // each table runs 1 to 10
+const TABLE_UP_TO = 12; // each table runs 1 to 12
 const TABLE_PAUSE_MS = 600; // gap between rows when reading the whole table
 
 // A times table page: rows like "2 × 1 = 2". Tapping a row says "2 times 1 equals 2".
