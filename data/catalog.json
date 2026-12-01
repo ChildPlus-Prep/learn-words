@@ -1728,6 +1728,41 @@
           "emoji": "×2",
           "table": 2,
           "level": "g1"
+        },
+        {
+          "id": "table-3",
+          "name": "3 Times Table",
+          "emoji": "×3",
+          "table": 3,
+          "level": "g2"
+        },
+        {
+          "id": "table-4",
+          "name": "4 Times Table",
+          "emoji": "×4",
+          "table": 4,
+          "level": "g3"
+        },
+        {
+          "id": "table-5",
+          "name": "5 Times Table",
+          "emoji": "×5",
+          "table": 5,
+          "level": "g3"
+        },
+        {
+          "id": "table-6",
+          "name": "6 Times Table",
+          "emoji": "×6",
+          "table": 6,
+          "level": "g4"
+        },
+        {
+          "id": "table-7",
+          "name": "7 Times Table",
+          "emoji": "×7",
+          "table": 7,
+          "level": "g4"
         }
       ]
     },

@@ -50,6 +50,9 @@ export const LEVELS = [
   { id: "k2", name: "K2" },
   { id: "k3", name: "K3" },
   { id: "g1", name: "Grade 1" },
+  { id: "g2", name: "Grade 2" },
+  { id: "g3", name: "Grade 3" },
+  { id: "g4", name: "Grade 4" },
 ];
 
 export function levelIndex(id) {
