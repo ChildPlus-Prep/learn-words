@@ -3322,6 +3322,14 @@
           "table": 7,
           "level": "g4",
           "until": "indefinite"
+        },
+        {
+          "id": "table-8",
+          "name": "8 Times Table",
+          "emoji": "×8",
+          "table": 8,
+          "level": "g4",
+          "until": "indefinite"
         }
       ]
     },
