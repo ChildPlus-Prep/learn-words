@@ -124,6 +124,21 @@ function longestWord(name) {
   return Math.max(...String(name).split(/[\s-]+/).map((w) => w.length), 1);
 }
 
+// Shortcut buttons under the title on deeper pages: "🏠 Home", the class, and the category.
+function crumbs(level, cat) {
+  const go = (hash) => () => {
+    stopAll();
+    location.hash = hash;
+  };
+  return el(
+    "nav",
+    { class: "crumbs", "aria-label": "Go back to" },
+    el("button", { class: "crumb", type: "button", onclick: go("#/") }, "🏠 Home"),
+    el("button", { class: "crumb", type: "button", onclick: go(`#/k/${level.id}`) }, level.name),
+    cat ? el("button", { class: "crumb", type: "button", onclick: go(`#/k/${level.id}/c/${encodeURIComponent(cat.id)}`) }, cat.name) : null
+  );
+}
+
 function backButton(hash) {
   return el("button", { class: "back", "aria-label": "Back", onclick: () => { stopAll(); location.hash = hash; } }, backIcon());
 }
@@ -292,6 +307,7 @@ function renderCategory(levelId, catId) {
 
   app.replaceChildren(
     el("header", { class: "top" }, backButton(`#/k/${level.id}`), el("h1", {}, cat.name)),
+    crumbs(level),
     grid.children.length ? grid : el("p", { class: "empty" }, "No pictures here yet.")
   );
 }
@@ -360,6 +376,7 @@ function sayRow(cls, text, reader, ...children) {
 function listPage(level, cat, item, ...content) {
   app.replaceChildren(
     el("header", { class: "top" }, backButton(`#/k/${level.id}/c/${encodeURIComponent(cat.id)}`), el("h1", {}, item.name)),
+    crumbs(level, cat),
     ...content
   );
 }

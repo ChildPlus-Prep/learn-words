@@ -105,6 +105,23 @@ body.kids::before {
   flex: none;
 }
 .back:active { transform: scale(0.94); }
+
+/* "🏠 Home  Grade 3  Facts" shortcut buttons under the title */
+.crumbs { display: flex; flex-wrap: wrap; gap: 10px; margin: -6px 0 22px; position: relative; z-index: 1; }
+.crumb {
+  font: inherit;
+  font-weight: 800;
+  font-size: 1rem;
+  padding: 8px 16px;
+  border: 3px solid #fff;
+  border-radius: 999px;
+  background: #fff7e6;
+  color: #2e86ab;
+  box-shadow: 0 3px 8px rgba(58, 46, 42, 0.15);
+  cursor: pointer;
+}
+.crumb:active { transform: scale(0.95); }
+.crumb:focus-visible { outline: 4px solid #e4572e; outline-offset: 2px; }
 .back:focus-visible { outline: 4px solid #e4572e; outline-offset: 3px; }
 
 .grid {
