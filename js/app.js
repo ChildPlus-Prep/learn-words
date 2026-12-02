@@ -277,12 +277,12 @@ function renderCategory(levelId, catId) {
         word.style.setProperty("--len", Math.max(longestCardWord, 2));
       }
     }
-    // skip-counting cards ("2s", "10s") get the same text size
+    // skip-counting cards ("2s", "10s", "100s") all get the size that fits the longest
     if (item.skip) {
       const word = tile.querySelector(".pic .emoji");
       if (word) {
         word.classList.add("text-long");
-        word.style.setProperty("--len", 3);
+        word.style.setProperty("--len", Math.max(3, ...shown.filter((i) => i.skip).map((i) => String(i.emoji || "").length)));
       }
     }
     if (cat.spell) tile.classList.add("spell-tile");
