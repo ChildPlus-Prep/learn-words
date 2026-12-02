@@ -50,8 +50,17 @@ function stopAll() {
 }
 
 // "One" -> "o-n-e"
+// "Twenty-One" -> ["t-w-e-n-t-y", "o-n-e"] (one entry per word)
+function spelledWords(word) {
+  return String(word)
+    .toLowerCase()
+    .split(/[^\p{L}]+/u)
+    .filter(Boolean)
+    .map((w) => [...w].join("-"));
+}
+
 function spelled(word) {
-  return [...String(word).toLowerCase()].filter((c) => /\p{L}/u.test(c)).join("-");
+  return spelledWords(word).join(" ");
 }
 
 const SPELL_PAUSE_MS = 700; // gap between the last letter and the whole word
@@ -59,7 +68,7 @@ const SPELL_PAUSE_MS = 700; // gap between the last letter and the whole word
 // Says the word with the device voice. For spelling categories: "O, N, E" … pause … "One".
 function sayItem(item, spell, done) {
   if (!spell) return speak(item.name, done);
-  const letters = [...spelled(item.name).replaceAll("-", "")].map((c) => c.toUpperCase()).join(", ");
+  const letters = [...spelled(item.name)].filter((c) => /\p{L}/u.test(c)).map((c) => c.toUpperCase()).join(", ");
   const token = playToken;
   speak(letters, () => {
     if (token !== playToken) return; // another card was tapped meanwhile
@@ -230,8 +239,8 @@ function renderCategory(levelId, catId) {
         class: "tile",
         "aria-label": item.name,
         onclick: () => {
-          if (item.table) {
-            // a times table opens its own page
+          if (item.table || item.skip) {
+            // a times table or skip-counting card opens its own page
             speak(item.name);
             location.hash = `#/k/${level.id}/c/${encodeURIComponent(cat.id)}/t/${encodeURIComponent(item.id)}`;
             return;
@@ -245,7 +254,16 @@ function renderCategory(levelId, catId) {
         ? el(
             "span",
             { class: "label spell-label" },
-            el("span", { class: "spelled", style: `--len:${spelled(item.name).length}`, "aria-hidden": "true" }, spelled(item.name)),
+            el(
+              "span",
+              {
+                class: "spelled",
+                style: `--len:${Math.max(...spelledWords(item.name).map((w) => w.length), 1)}`,
+                "aria-hidden": "true",
+              },
+              // each word stays on one line; two-word numbers ("twenty-one") go on two lines
+              spelledWords(item.name).map((w) => el("span", { class: "spelled-part" }, w))
+            ),
             el("span", { class: "spelled-word" }, item.name.toLowerCase())
           )
         : el("span", { class: "label", style: `--len:${longestWord(item.name)}` }, item.name)
@@ -257,6 +275,14 @@ function renderCategory(levelId, catId) {
       if (word && longestCardWord >= 2) {
         word.classList.add("text-long");
         word.style.setProperty("--len", Math.max(longestCardWord, 2));
+      }
+    }
+    // skip-counting cards ("2s", "10s") get the same text size
+    if (item.skip) {
+      const word = tile.querySelector(".pic .emoji");
+      if (word) {
+        word.classList.add("text-long");
+        word.style.setProperty("--len", 3);
       }
     }
     if (cat.spell) tile.classList.add("spell-tile");
@@ -280,10 +306,12 @@ function renderTable(levelId, catId, itemId) {
   const cat = catalog.categories.find((c) => c.id === catId);
   const item = cat?.items.find((i) => i.id === itemId);
   const n = Number(item?.table);
-  if (!level || !cat || !item || !n || !visibleIn(cat, level.id) || !visibleIn(item, level.id)) {
+  const ok = item && (n || Number(item.skip) > 0);
+  if (!level || !cat || !ok || !visibleIn(cat, level.id) || !visibleIn(item, level.id)) {
     location.hash = level && cat ? `#/k/${level.id}/c/${encodeURIComponent(cat.id)}` : "#/";
     return;
   }
+  if (!n) return renderSkip(level, cat, item);
 
   const rows = [];
   for (let i = 1; i <= TABLE_UP_TO; i++) {
@@ -347,6 +375,76 @@ function renderTable(levelId, catId, itemId) {
     el("header", { class: "top" }, backButton(`#/k/${level.id}/c/${encodeURIComponent(cat.id)}`), el("h1", {}, item.name)),
     el("div", { class: "table-actions" }, readBtn),
     el("div", { class: "times-table" }, rows)
+  );
+}
+
+// ---------- skip counting ----------
+
+const SKIP_PAUSE_MS = 350; // gap between numbers when counting along
+
+// A skip-counting page: bubbles 2, 4, 6 … Tapping one says it; "Count along" says them all.
+function renderSkip(level, cat, item) {
+  const step = Number(item.skip);
+  const upTo = Number(item.upTo) || step * 12;
+
+  const bubbles = [];
+  for (let n = step; n <= upTo; n += step) {
+    const bubble = el(
+      "button",
+      {
+        class: "skip-bubble",
+        "aria-label": String(n),
+        onclick: () => {
+          resetReadButton();
+          stopAll();
+          setPlaying(bubble);
+          bounce(bubble);
+          speak(String(n), () => {
+            if (playingTile === bubble) setPlaying(null);
+          });
+        },
+      },
+      String(n)
+    );
+    bubbles.push(bubble);
+  }
+
+  const readBtn = el("button", { class: "read-all", type: "button" }, "▶ Count along");
+  let reading = false;
+  function resetReadButton() {
+    reading = false;
+    readBtn.textContent = "▶ Count along";
+  }
+  readBtn.addEventListener("click", () => {
+    if (reading) {
+      stopAll();
+      return resetReadButton();
+    }
+    stopAll();
+    reading = true;
+    readBtn.textContent = "■ Stop";
+    const token = playToken;
+    const next = (idx) => {
+      if (token !== playToken) return; // stopped, or a bubble was tapped
+      if (idx >= bubbles.length) {
+        setPlaying(null);
+        return resetReadButton();
+      }
+      setPlaying(bubbles[idx]);
+      bubbles[idx].scrollIntoView({ block: "nearest", behavior: "smooth" });
+      speak(bubbles[idx].textContent, () => {
+        if (token !== playToken) return;
+        pauseTimer = setTimeout(() => next(idx + 1), SKIP_PAUSE_MS);
+      });
+    };
+    next(0);
+  });
+
+  app.replaceChildren(
+    el("header", { class: "top" }, backButton(`#/k/${level.id}/c/${encodeURIComponent(cat.id)}`), el("h1", {}, item.name)),
+    el("div", { class: "table-actions" }, readBtn),
+    el("p", { class: "skip-hint" }, `Each jump adds ${step}`),
+    el("div", { class: "skip-grid" }, bubbles)
   );
 }
 

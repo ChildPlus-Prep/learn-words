@@ -526,7 +526,7 @@
       "name": "Numbers",
       "emoji": "🔢",
       "level": "preschool",
-      "until": "indefinite",
+      "until": "k3",
       "items": [
         {
           "id": "one",
@@ -1377,6 +1377,76 @@
           "emoji": "20",
           "level": "k3",
           "until": "indefinite"
+        },
+        {
+          "id": "twenty-one",
+          "name": "Twenty-One",
+          "emoji": "21",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "twenty-two",
+          "name": "Twenty-Two",
+          "emoji": "22",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "twenty-three",
+          "name": "Twenty-Three",
+          "emoji": "23",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "twenty-four",
+          "name": "Twenty-Four",
+          "emoji": "24",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "twenty-five",
+          "name": "Twenty-Five",
+          "emoji": "25",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "twenty-six",
+          "name": "Twenty-Six",
+          "emoji": "26",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "twenty-seven",
+          "name": "Twenty-Seven",
+          "emoji": "27",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "twenty-eight",
+          "name": "Twenty-Eight",
+          "emoji": "28",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "twenty-nine",
+          "name": "Twenty-Nine",
+          "emoji": "29",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "thirty",
+          "name": "Thirty",
+          "emoji": "30",
+          "level": "g1",
+          "until": "indefinite"
         }
       ]
     },
@@ -2075,6 +2145,112 @@
           "emoji": "×7",
           "table": 7,
           "level": "g4",
+          "until": "indefinite"
+        }
+      ]
+    },
+    {
+      "id": "skip-counting",
+      "name": "Skip Counting",
+      "emoji": "🦘",
+      "level": "g1",
+      "until": "indefinite",
+      "items": [
+        {
+          "id": "skip-2",
+          "name": "Count by 2s",
+          "emoji": "2s",
+          "skip": 2,
+          "upTo": 24,
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "skip-10",
+          "name": "Count by 10s",
+          "emoji": "10s",
+          "skip": 10,
+          "upTo": 120,
+          "level": "g1",
+          "until": "indefinite"
+        }
+      ]
+    },
+    {
+      "id": "ordinal-numbers",
+      "name": "Ordinal Numbers",
+      "emoji": "🥇",
+      "level": "g1",
+      "until": "indefinite",
+      "items": [
+        {
+          "id": "1st",
+          "name": "First",
+          "emoji": "1st",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "2nd",
+          "name": "Second",
+          "emoji": "2nd",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "3rd",
+          "name": "Third",
+          "emoji": "3rd",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "4th",
+          "name": "Fourth",
+          "emoji": "4th",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "5th",
+          "name": "Fifth",
+          "emoji": "5th",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "6th",
+          "name": "Sixth",
+          "emoji": "6th",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "7th",
+          "name": "Seventh",
+          "emoji": "7th",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "8th",
+          "name": "Eighth",
+          "emoji": "8th",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "9th",
+          "name": "Ninth",
+          "emoji": "9th",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "10th",
+          "name": "Tenth",
+          "emoji": "10th",
+          "level": "g1",
           "until": "indefinite"
         }
       ]
