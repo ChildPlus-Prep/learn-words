@@ -1829,20 +1829,265 @@
           "name": "i",
           "emoji": "i",
           "level": "k3",
-          "until": "indefinite"
+          "until": "k3"
         },
         {
           "id": "am",
           "name": "am",
           "emoji": "am",
           "level": "k3",
-          "until": "indefinite"
+          "until": "k3"
         },
         {
           "id": "at",
           "name": "at",
           "emoji": "at",
           "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "in",
+          "name": "in",
+          "emoji": "in",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "it",
+          "name": "it",
+          "emoji": "it",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "is",
+          "name": "is",
+          "emoji": "is",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "on",
+          "name": "on",
+          "emoji": "on",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "up",
+          "name": "up",
+          "emoji": "up",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "me",
+          "name": "me",
+          "emoji": "me",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "my",
+          "name": "my",
+          "emoji": "my",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "go",
+          "name": "go",
+          "emoji": "go",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "no",
+          "name": "no",
+          "emoji": "no",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "so",
+          "name": "so",
+          "emoji": "so",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "do",
+          "name": "do",
+          "emoji": "do",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "can",
+          "name": "can",
+          "emoji": "can",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "yes",
+          "name": "yes",
+          "emoji": "yes",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "not",
+          "name": "not",
+          "emoji": "not",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "he",
+          "name": "he",
+          "emoji": "he",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "she",
+          "name": "she",
+          "emoji": "she",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "we",
+          "name": "we",
+          "emoji": "we",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "are",
+          "name": "are",
+          "emoji": "are",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "you",
+          "name": "you",
+          "emoji": "you",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "and",
+          "name": "and",
+          "emoji": "and",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "see",
+          "name": "see",
+          "emoji": "see",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "was",
+          "name": "was",
+          "emoji": "was",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "have",
+          "name": "have",
+          "emoji": "have",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "this",
+          "name": "this",
+          "emoji": "this",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "that",
+          "name": "that",
+          "emoji": "that",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "here",
+          "name": "here",
+          "emoji": "here",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "come",
+          "name": "come",
+          "emoji": "come",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "look",
+          "name": "look",
+          "emoji": "look",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "like",
+          "name": "like",
+          "emoji": "like",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "they",
+          "name": "they",
+          "emoji": "they",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "said",
+          "name": "said",
+          "emoji": "said",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "what",
+          "name": "what",
+          "emoji": "what",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "with",
+          "name": "with",
+          "emoji": "with",
+          "level": "k3",
+          "until": "k3"
+        },
+        {
+          "id": "of",
+          "name": "of",
+          "emoji": "of",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "as",
+          "name": "as",
+          "emoji": "as",
+          "level": "g1",
           "until": "indefinite"
         },
         {
@@ -1853,157 +2098,59 @@
           "until": "indefinite"
         },
         {
-          "id": "in",
-          "name": "in",
-          "emoji": "in",
-          "level": "k3",
+          "id": "by",
+          "name": "by",
+          "emoji": "by",
+          "level": "g1",
           "until": "indefinite"
         },
         {
-          "id": "it",
-          "name": "it",
-          "emoji": "it",
-          "level": "k3",
+          "id": "his",
+          "name": "his",
+          "emoji": "his",
+          "level": "g1",
           "until": "indefinite"
         },
         {
-          "id": "is",
-          "name": "is",
-          "emoji": "is",
-          "level": "k3",
+          "id": "let",
+          "name": "let",
+          "emoji": "let",
+          "level": "g1",
           "until": "indefinite"
         },
         {
-          "id": "on",
-          "name": "on",
-          "emoji": "on",
-          "level": "k3",
+          "id": "put",
+          "name": "put",
+          "emoji": "put",
+          "level": "g1",
           "until": "indefinite"
         },
         {
-          "id": "up",
-          "name": "up",
-          "emoji": "up",
-          "level": "k3",
+          "id": "any",
+          "name": "any",
+          "emoji": "any",
+          "level": "g1",
           "until": "indefinite"
         },
         {
-          "id": "me",
-          "name": "me",
-          "emoji": "me",
-          "level": "k3",
+          "id": "ask",
+          "name": "ask",
+          "emoji": "ask",
+          "level": "g1",
           "until": "indefinite"
         },
         {
-          "id": "my",
-          "name": "my",
-          "emoji": "my",
-          "level": "k3",
+          "id": "eat",
+          "name": "eat",
+          "emoji": "eat",
+          "level": "g1",
           "until": "indefinite"
         },
         {
-          "id": "go",
-          "name": "go",
-          "emoji": "go",
-          "level": "k3",
-          "until": "indefinite"
-        },
-        {
-          "id": "no",
-          "name": "no",
-          "emoji": "no",
-          "level": "k3",
-          "until": "indefinite"
-        },
-        {
-          "id": "so",
-          "name": "so",
-          "emoji": "so",
-          "level": "k3",
-          "until": "indefinite"
-        },
-        {
-          "id": "do",
-          "name": "do",
-          "emoji": "do",
-          "level": "k3",
-          "until": "indefinite"
-        },
-        {
-          "id": "can",
-          "name": "can",
-          "emoji": "can",
-          "level": "k3",
-          "until": "indefinite"
-        },
-        {
-          "id": "yes",
-          "name": "yes",
-          "emoji": "yes",
-          "level": "k3",
-          "until": "indefinite"
-        },
-        {
-          "id": "not",
-          "name": "not",
-          "emoji": "not",
-          "level": "k3",
-          "until": "indefinite"
-        },
-        {
-          "id": "he",
-          "name": "he",
-          "emoji": "he",
-          "level": "k3",
-          "until": "indefinite"
-        },
-        {
-          "id": "she",
-          "name": "she",
-          "emoji": "she",
-          "level": "k3",
-          "until": "indefinite"
-        },
-        {
-          "id": "we",
-          "name": "we",
-          "emoji": "we",
-          "level": "k3",
-          "until": "indefinite"
-        },
-        {
-          "id": "are",
-          "name": "are",
-          "emoji": "are",
-          "level": "k3",
-          "until": "indefinite"
-        },
-        {
-          "id": "you",
-          "name": "you",
-          "emoji": "you",
-          "level": "k3",
-          "until": "indefinite"
-        },
-        {
-          "id": "and",
-          "name": "and",
-          "emoji": "and",
-          "level": "k3",
-          "until": "indefinite"
-        },
-        {
-          "id": "see",
-          "name": "see",
-          "emoji": "see",
-          "level": "k3",
-          "until": "indefinite"
-        },
-        {
-          "id": "was",
-          "name": "was",
-          "emoji": "was",
-          "level": "k3",
+          "id": "had",
+          "name": "had",
+          "emoji": "had",
+          "level": "g1",
           "until": "indefinite"
         },
         {
@@ -2014,80 +2161,269 @@
           "until": "indefinite"
         },
         {
-          "id": "have",
-          "name": "have",
-          "emoji": "have",
-          "level": "k3",
+          "id": "him",
+          "name": "him",
+          "emoji": "him",
+          "level": "g1",
           "until": "indefinite"
         },
         {
-          "id": "this",
-          "name": "this",
-          "emoji": "this",
-          "level": "k3",
+          "id": "her",
+          "name": "her",
+          "emoji": "her",
+          "level": "g1",
           "until": "indefinite"
         },
         {
-          "id": "that",
-          "name": "that",
-          "emoji": "that",
-          "level": "k3",
+          "id": "how",
+          "name": "how",
+          "emoji": "how",
+          "level": "g1",
           "until": "indefinite"
         },
         {
-          "id": "here",
-          "name": "here",
-          "emoji": "here",
-          "level": "k3",
+          "id": "may",
+          "name": "may",
+          "emoji": "may",
+          "level": "g1",
           "until": "indefinite"
         },
         {
-          "id": "come",
-          "name": "come",
-          "emoji": "come",
-          "level": "k3",
+          "id": "fly",
+          "name": "fly",
+          "emoji": "fly",
+          "level": "g1",
           "until": "indefinite"
         },
         {
-          "id": "look",
-          "name": "look",
-          "emoji": "look",
-          "level": "k3",
+          "id": "old",
+          "name": "old",
+          "emoji": "old",
+          "level": "g1",
           "until": "indefinite"
         },
         {
-          "id": "like",
-          "name": "like",
-          "emoji": "like",
-          "level": "k3",
+          "id": "just",
+          "name": "just",
+          "emoji": "just",
+          "level": "g1",
           "until": "indefinite"
         },
         {
-          "id": "they",
-          "name": "they",
-          "emoji": "they",
-          "level": "k3",
+          "id": "now",
+          "name": "now",
+          "emoji": "now",
+          "level": "g1",
           "until": "indefinite"
         },
         {
-          "id": "said",
-          "name": "said",
-          "emoji": "said",
-          "level": "k3",
+          "id": "after",
+          "name": "after",
+          "emoji": "after",
+          "level": "g1",
           "until": "indefinite"
         },
         {
-          "id": "what",
-          "name": "what",
-          "emoji": "what",
-          "level": "k3",
+          "id": "then",
+          "name": "then",
+          "emoji": "then",
+          "level": "g1",
           "until": "indefinite"
         },
         {
-          "id": "with",
-          "name": "with",
-          "emoji": "with",
-          "level": "k3",
+          "id": "when",
+          "name": "when",
+          "emoji": "when",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "once",
+          "name": "once",
+          "emoji": "once",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "open",
+          "name": "open",
+          "emoji": "open",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "over",
+          "name": "over",
+          "emoji": "over",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "take",
+          "name": "take",
+          "emoji": "take",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "stop",
+          "name": "stop",
+          "emoji": "stop",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "make",
+          "name": "make",
+          "emoji": "make",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "want",
+          "name": "want",
+          "emoji": "want",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "again",
+          "name": "again",
+          "emoji": "again",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "could",
+          "name": "could",
+          "emoji": "could",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "every",
+          "name": "every",
+          "emoji": "every",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "from",
+          "name": "from",
+          "emoji": "from",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "give",
+          "name": "give",
+          "emoji": "give",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "going",
+          "name": "going",
+          "emoji": "going",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "know",
+          "name": "know",
+          "emoji": "know",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "live",
+          "name": "live",
+          "emoji": "live",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "many",
+          "name": "many",
+          "emoji": "many",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "must",
+          "name": "must",
+          "emoji": "must",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "some",
+          "name": "some",
+          "emoji": "some",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "thank",
+          "name": "thank",
+          "emoji": "thank",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "them",
+          "name": "them",
+          "emoji": "them",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "think",
+          "name": "think",
+          "emoji": "think",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "walk",
+          "name": "walk",
+          "emoji": "walk",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "were",
+          "name": "were",
+          "emoji": "were",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "where",
+          "name": "where",
+          "emoji": "where",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "round",
+          "name": "round",
+          "emoji": "round",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "your",
+          "name": "your",
+          "emoji": "your",
+          "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "would",
+          "name": "would",
+          "emoji": "would",
+          "level": "g1",
           "until": "indefinite"
         }
       ]
