@@ -1447,6 +1447,146 @@
           "emoji": "30",
           "level": "g1",
           "until": "indefinite"
+        },
+        {
+          "id": "thirty-one",
+          "name": "Thirty-One",
+          "emoji": "31",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "thirty-two",
+          "name": "Thirty-Two",
+          "emoji": "32",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "thirty-three",
+          "name": "Thirty-Three",
+          "emoji": "33",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "thirty-four",
+          "name": "Thirty-Four",
+          "emoji": "34",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "thirty-five",
+          "name": "Thirty-Five",
+          "emoji": "35",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "thirty-six",
+          "name": "Thirty-Six",
+          "emoji": "36",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "thirty-seven",
+          "name": "Thirty-Seven",
+          "emoji": "37",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "thirty-eight",
+          "name": "Thirty-Eight",
+          "emoji": "38",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "thirty-nine",
+          "name": "Thirty-Nine",
+          "emoji": "39",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "forty",
+          "name": "Forty",
+          "emoji": "40",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "forty-one",
+          "name": "Forty-One",
+          "emoji": "41",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "forty-two",
+          "name": "Forty-Two",
+          "emoji": "42",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "forty-three",
+          "name": "Forty-Three",
+          "emoji": "43",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "forty-four",
+          "name": "Forty-Four",
+          "emoji": "44",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "forty-five",
+          "name": "Forty-Five",
+          "emoji": "45",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "forty-six",
+          "name": "Forty-Six",
+          "emoji": "46",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "forty-seven",
+          "name": "Forty-Seven",
+          "emoji": "47",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "forty-eight",
+          "name": "Forty-Eight",
+          "emoji": "48",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "forty-nine",
+          "name": "Forty-Nine",
+          "emoji": "49",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "fifty",
+          "name": "Fifty",
+          "emoji": "50",
+          "level": "g2",
+          "until": "indefinite"
         }
       ]
     },
@@ -2081,349 +2221,699 @@
           "name": "of",
           "emoji": "of",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "as",
           "name": "as",
           "emoji": "as",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "an",
           "name": "an",
           "emoji": "an",
           "level": "k3",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "by",
           "name": "by",
           "emoji": "by",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "his",
           "name": "his",
           "emoji": "his",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "let",
           "name": "let",
           "emoji": "let",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "put",
           "name": "put",
           "emoji": "put",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "any",
           "name": "any",
           "emoji": "any",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "ask",
           "name": "ask",
           "emoji": "ask",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "eat",
           "name": "eat",
           "emoji": "eat",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "had",
           "name": "had",
           "emoji": "had",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "has",
           "name": "has",
           "emoji": "has",
           "level": "k3",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "him",
           "name": "him",
           "emoji": "him",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "her",
           "name": "her",
           "emoji": "her",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "how",
           "name": "how",
           "emoji": "how",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "may",
           "name": "may",
           "emoji": "may",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "fly",
           "name": "fly",
           "emoji": "fly",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "old",
           "name": "old",
           "emoji": "old",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "just",
           "name": "just",
           "emoji": "just",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "now",
           "name": "now",
           "emoji": "now",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "after",
           "name": "after",
           "emoji": "after",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "then",
           "name": "then",
           "emoji": "then",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "when",
           "name": "when",
           "emoji": "when",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "once",
           "name": "once",
           "emoji": "once",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "open",
           "name": "open",
           "emoji": "open",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "over",
           "name": "over",
           "emoji": "over",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "take",
           "name": "take",
           "emoji": "take",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "stop",
           "name": "stop",
           "emoji": "stop",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "make",
           "name": "make",
           "emoji": "make",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "want",
           "name": "want",
           "emoji": "want",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "again",
           "name": "again",
           "emoji": "again",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "could",
           "name": "could",
           "emoji": "could",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "every",
           "name": "every",
           "emoji": "every",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "from",
           "name": "from",
           "emoji": "from",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "give",
           "name": "give",
           "emoji": "give",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "going",
           "name": "going",
           "emoji": "going",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "know",
           "name": "know",
           "emoji": "know",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "live",
           "name": "live",
           "emoji": "live",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "many",
           "name": "many",
           "emoji": "many",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "must",
           "name": "must",
           "emoji": "must",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "some",
           "name": "some",
           "emoji": "some",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "thank",
           "name": "thank",
           "emoji": "thank",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "them",
           "name": "them",
           "emoji": "them",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "think",
           "name": "think",
           "emoji": "think",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "walk",
           "name": "walk",
           "emoji": "walk",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "were",
           "name": "were",
           "emoji": "were",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "where",
           "name": "where",
           "emoji": "where",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "round",
           "name": "round",
           "emoji": "round",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "your",
           "name": "your",
           "emoji": "your",
           "level": "g1",
-          "until": "indefinite"
+          "until": "g1"
         },
         {
           "id": "would",
           "name": "would",
           "emoji": "would",
           "level": "g1",
+          "until": "g1"
+        },
+        {
+          "id": "buy",
+          "name": "buy",
+          "emoji": "buy",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "call",
+          "name": "call",
+          "emoji": "call",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "cold",
+          "name": "cold",
+          "emoji": "cold",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "fast",
+          "name": "fast",
+          "emoji": "fast",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "five",
+          "name": "five",
+          "emoji": "five",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "best",
+          "name": "best",
+          "emoji": "best",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "sit",
+          "name": "sit",
+          "emoji": "sit",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "us",
+          "name": "us",
+          "emoji": "us",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "why",
+          "name": "why",
+          "emoji": "why",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "wish",
+          "name": "wish",
+          "emoji": "wish",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "found",
+          "name": "found",
+          "emoji": "found",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "gave",
+          "name": "gave",
+          "emoji": "gave",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "goes",
+          "name": "goes",
+          "emoji": "goes",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "green",
+          "name": "green",
+          "emoji": "green",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "made",
+          "name": "made",
+          "emoji": "made",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "off",
+          "name": "off",
+          "emoji": "off",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "or",
+          "name": "or",
+          "emoji": "or",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "its",
+          "name": "its",
+          "emoji": "its",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "dont",
+          "name": "don't",
+          "emoji": "don't",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "very",
+          "name": "very",
+          "emoji": "very",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "pull",
+          "name": "pull",
+          "emoji": "pull",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "read",
+          "name": "read",
+          "emoji": "read",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "right",
+          "name": "right",
+          "emoji": "right",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "sing",
+          "name": "sing",
+          "emoji": "sing",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "sleep",
+          "name": "sleep",
+          "emoji": "sleep",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "tell",
+          "name": "tell",
+          "emoji": "tell",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "upon",
+          "name": "upon",
+          "emoji": "upon",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "use",
+          "name": "use",
+          "emoji": "use",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "wash",
+          "name": "wash",
+          "emoji": "wash",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "work",
+          "name": "work",
+          "emoji": "work",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "always",
+          "name": "always",
+          "emoji": "always",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "around",
+          "name": "around",
+          "emoji": "around",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "been",
+          "name": "been",
+          "emoji": "been",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "both",
+          "name": "both",
+          "emoji": "both",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "does",
+          "name": "does",
+          "emoji": "does",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "first",
+          "name": "first",
+          "emoji": "first",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "their",
+          "name": "their",
+          "emoji": "their",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "these",
+          "name": "these",
+          "emoji": "these",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "those",
+          "name": "those",
+          "emoji": "those",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "which",
+          "name": "which",
+          "emoji": "which",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "because",
+          "name": "because",
+          "emoji": "because",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "before",
+          "name": "before",
+          "emoji": "before",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "different",
+          "name": "different",
+          "emoji": "different",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "answer",
+          "name": "answer",
+          "emoji": "answer",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "another",
+          "name": "another",
+          "emoji": "another",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "sentence",
+          "name": "sentence",
+          "emoji": "sentence",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "through",
+          "name": "through",
+          "emoji": "through",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "america",
+          "name": "America",
+          "emoji": "America",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "animal",
+          "name": "animal",
+          "emoji": "animal",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "write",
+          "name": "write",
+          "emoji": "write",
+          "level": "g2",
           "until": "indefinite"
         }
       ]
@@ -2499,6 +2989,24 @@
           "skip": 2,
           "upTo": 24,
           "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "skip-3",
+          "name": "Count by 3s",
+          "emoji": "3s",
+          "skip": 3,
+          "upTo": 36,
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "skip-4",
+          "name": "Count by 4s",
+          "emoji": "4s",
+          "skip": 4,
+          "upTo": 48,
+          "level": "g2",
           "until": "indefinite"
         },
         {
@@ -2587,6 +3095,76 @@
           "name": "Tenth",
           "emoji": "10th",
           "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "11th",
+          "name": "Eleventh",
+          "emoji": "11th",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "12th",
+          "name": "Twelfth",
+          "emoji": "12th",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "13th",
+          "name": "Thirteenth",
+          "emoji": "13th",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "14th",
+          "name": "Fourteenth",
+          "emoji": "14th",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "15th",
+          "name": "Fifteenth",
+          "emoji": "15th",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "16th",
+          "name": "Sixteenth",
+          "emoji": "16th",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "17th",
+          "name": "Seventeenth",
+          "emoji": "17th",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "18th",
+          "name": "Eighteenth",
+          "emoji": "18th",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "19th",
+          "name": "Nineteenth",
+          "emoji": "19th",
+          "level": "g2",
+          "until": "indefinite"
+        },
+        {
+          "id": "20th",
+          "name": "Twentieth",
+          "emoji": "20th",
+          "level": "g2",
           "until": "indefinite"
         }
       ]
