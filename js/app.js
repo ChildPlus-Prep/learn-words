@@ -239,8 +239,8 @@ function renderCategory(levelId, catId) {
         class: "tile",
         "aria-label": item.name,
         onclick: () => {
-          if (item.table || item.skip) {
-            // a times table or skip-counting card opens its own page
+          if (opensPage(item)) {
+            // a times table, skip-counting or facts card opens its own page
             speak(item.name);
             location.hash = `#/k/${level.id}/c/${encodeURIComponent(cat.id)}/t/${encodeURIComponent(item.id)}`;
             return;
@@ -295,87 +295,99 @@ function renderCategory(levelId, catId) {
   );
 }
 
+// ---------- pages with a list to read (times tables, skip counting, facts) ----------
+
+// A "Read all" button for a list of rows. Each row has data-say with what to speak.
+// Returns the button and a reset() for rows to call when tapped on their own.
+function readAllButton(rows, label, pauseMs) {
+  const button = el("button", { class: "read-all", type: "button" }, `▶ ${label}`);
+  let reading = false;
+  function reset() {
+    reading = false;
+    button.textContent = `▶ ${label}`;
+  }
+  button.addEventListener("click", () => {
+    if (reading) {
+      stopAll();
+      return reset();
+    }
+    stopAll();
+    reading = true;
+    button.textContent = "■ Stop";
+    const token = playToken;
+    const next = (idx) => {
+      if (token !== playToken) return; // stopped, or a row was tapped
+      if (idx >= rows.length) {
+        setPlaying(null);
+        return reset();
+      }
+      setPlaying(rows[idx]);
+      rows[idx].scrollIntoView({ block: "nearest", behavior: "smooth" });
+      speak(rows[idx].dataset.say, () => {
+        if (token !== playToken) return;
+        pauseTimer = setTimeout(() => next(idx + 1), pauseMs);
+      });
+    };
+    next(0);
+  });
+  return { button, reset };
+}
+
+// A row that says `text` when tapped.
+function sayRow(cls, text, reader, ...children) {
+  const row = el(
+    "button",
+    {
+      class: cls,
+      "aria-label": text,
+      onclick: () => {
+        reader.reset();
+        stopAll();
+        setPlaying(row);
+        if (cls === "skip-bubble") bounce(row);
+        speak(text, () => {
+          if (playingTile === row) setPlaying(null);
+        });
+      },
+    },
+    ...children
+  );
+  row.dataset.say = text;
+  return row;
+}
+
+function listPage(level, cat, item, ...content) {
+  app.replaceChildren(
+    el("header", { class: "top" }, backButton(`#/k/${level.id}/c/${encodeURIComponent(cat.id)}`), el("h1", {}, item.name)),
+    ...content
+  );
+}
+
 // ---------- multiplication tables ----------
 
 const TABLE_UP_TO = 12; // each table runs 1 to 12
 const TABLE_PAUSE_MS = 600; // gap between rows when reading the whole table
 
 // A times table page: rows like "2 × 1 = 2". Tapping a row says "2 times 1 equals 2".
-function renderTable(levelId, catId, itemId) {
-  const level = LEVELS.find((l) => l.id === levelId);
-  const cat = catalog.categories.find((c) => c.id === catId);
-  const item = cat?.items.find((i) => i.id === itemId);
-  const n = Number(item?.table);
-  const ok = item && (n || Number(item.skip) > 0);
-  if (!level || !cat || !ok || !visibleIn(cat, level.id) || !visibleIn(item, level.id)) {
-    location.hash = level && cat ? `#/k/${level.id}/c/${encodeURIComponent(cat.id)}` : "#/";
-    return;
-  }
-  if (!n) return renderSkip(level, cat, item);
-
+function renderTable(level, cat, item) {
+  const n = Number(item.table);
   const rows = [];
+  const reader = readAllButton(rows, "Read the whole table", TABLE_PAUSE_MS);
   for (let i = 1; i <= TABLE_UP_TO; i++) {
-    const text = `${n} times ${i} equals ${n * i}`;
-    const row = el(
-      "button",
-      {
-        class: "times-row",
-        "aria-label": text,
-        onclick: () => {
-          resetReadButton();
-          stopAll();
-          setPlaying(row);
-          speak(text, () => {
-            if (playingTile === row) setPlaying(null);
-          });
-        },
-      },
-      el("span", { class: "t-n" }, String(n)),
-      el("span", { class: "t-op", "aria-hidden": "true" }, "×"),
-      el("span", { class: "t-i" }, String(i)),
-      el("span", { class: "t-op", "aria-hidden": "true" }, "="),
-      el("span", { class: "t-ans" }, String(n * i))
+    rows.push(
+      sayRow(
+        "times-row",
+        `${n} times ${i} equals ${n * i}`,
+        reader,
+        el("span", { class: "t-n" }, String(n)),
+        el("span", { class: "t-op", "aria-hidden": "true" }, "×"),
+        el("span", { class: "t-i" }, String(i)),
+        el("span", { class: "t-op", "aria-hidden": "true" }, "="),
+        el("span", { class: "t-ans" }, String(n * i))
+      )
     );
-    row.dataset.say = text;
-    rows.push(row);
   }
-
-  const readBtn = el("button", { class: "read-all", type: "button" }, "▶ Read the whole table");
-  let reading = false;
-  function resetReadButton() {
-    reading = false;
-    readBtn.textContent = "▶ Read the whole table";
-  }
-  readBtn.addEventListener("click", () => {
-    if (reading) {
-      stopAll();
-      return resetReadButton();
-    }
-    stopAll();
-    reading = true;
-    readBtn.textContent = "■ Stop";
-    const token = playToken;
-    const next = (idx) => {
-      if (token !== playToken) return; // stopped, or a row was tapped
-      if (idx >= rows.length) {
-        setPlaying(null);
-        return resetReadButton();
-      }
-      setPlaying(rows[idx]);
-      rows[idx].scrollIntoView({ block: "nearest", behavior: "smooth" });
-      speak(rows[idx].dataset.say, () => {
-        if (token !== playToken) return;
-        pauseTimer = setTimeout(() => next(idx + 1), TABLE_PAUSE_MS);
-      });
-    };
-    next(0);
-  });
-
-  app.replaceChildren(
-    el("header", { class: "top" }, backButton(`#/k/${level.id}/c/${encodeURIComponent(cat.id)}`), el("h1", {}, item.name)),
-    el("div", { class: "table-actions" }, readBtn),
-    el("div", { class: "times-table" }, rows)
-  );
+  listPage(level, cat, item, el("div", { class: "table-actions" }, reader.button), el("div", { class: "times-table" }, rows));
 }
 
 // ---------- skip counting ----------
@@ -386,66 +398,60 @@ const SKIP_PAUSE_MS = 350; // gap between numbers when counting along
 function renderSkip(level, cat, item) {
   const step = Number(item.skip);
   const upTo = Number(item.upTo) || step * 12;
-
   const bubbles = [];
-  for (let n = step; n <= upTo; n += step) {
-    const bubble = el(
-      "button",
-      {
-        class: "skip-bubble",
-        "aria-label": String(n),
-        onclick: () => {
-          resetReadButton();
-          stopAll();
-          setPlaying(bubble);
-          bounce(bubble);
-          speak(String(n), () => {
-            if (playingTile === bubble) setPlaying(null);
-          });
-        },
-      },
-      String(n)
-    );
-    bubbles.push(bubble);
-  }
-
-  const readBtn = el("button", { class: "read-all", type: "button" }, "▶ Count along");
-  let reading = false;
-  function resetReadButton() {
-    reading = false;
-    readBtn.textContent = "▶ Count along";
-  }
-  readBtn.addEventListener("click", () => {
-    if (reading) {
-      stopAll();
-      return resetReadButton();
-    }
-    stopAll();
-    reading = true;
-    readBtn.textContent = "■ Stop";
-    const token = playToken;
-    const next = (idx) => {
-      if (token !== playToken) return; // stopped, or a bubble was tapped
-      if (idx >= bubbles.length) {
-        setPlaying(null);
-        return resetReadButton();
-      }
-      setPlaying(bubbles[idx]);
-      bubbles[idx].scrollIntoView({ block: "nearest", behavior: "smooth" });
-      speak(bubbles[idx].textContent, () => {
-        if (token !== playToken) return;
-        pauseTimer = setTimeout(() => next(idx + 1), SKIP_PAUSE_MS);
-      });
-    };
-    next(0);
-  });
-
-  app.replaceChildren(
-    el("header", { class: "top" }, backButton(`#/k/${level.id}/c/${encodeURIComponent(cat.id)}`), el("h1", {}, item.name)),
-    el("div", { class: "table-actions" }, readBtn),
+  const reader = readAllButton(bubbles, "Count along", SKIP_PAUSE_MS);
+  for (let n = step; n <= upTo; n += step) bubbles.push(sayRow("skip-bubble", String(n), reader, String(n)));
+  listPage(
+    level,
+    cat,
+    item,
+    el("div", { class: "table-actions" }, reader.button),
     el("p", { class: "skip-hint" }, `Each jump adds ${step}`),
     el("div", { class: "skip-grid" }, bubbles)
   );
+}
+
+// ---------- facts ----------
+
+const FACTS_PAUSE_MS = 700;
+
+// A facts page: rows like "12 months = 1 year", said as "12 months equals 1 year".
+// In the catalog: "facts": [["12 months", "1 year"], …]
+function renderFacts(level, cat, item) {
+  const rows = [];
+  const reader = readAllButton(rows, "Read all the facts", FACTS_PAUSE_MS);
+  for (const [left, right] of item.facts) {
+    rows.push(
+      sayRow(
+        "times-row fact-row",
+        `${left} equals ${right}`,
+        reader,
+        el("span", { class: "t-n f-left" }, left),
+        el("span", { class: "t-op", "aria-hidden": "true" }, "="),
+        el("span", { class: "t-ans f-right" }, right)
+      )
+    );
+  }
+  listPage(level, cat, item, el("div", { class: "table-actions" }, reader.button), el("div", { class: "times-table" }, rows));
+}
+
+// Cards that open their own page instead of just saying their name.
+function opensPage(item) {
+  return Boolean(item.table || item.skip || item.facts);
+}
+
+// #/k/<class>/c/<category>/t/<card>: a times table, skip-counting or facts page.
+function renderCardPage(levelId, catId, itemId) {
+  const level = LEVELS.find((l) => l.id === levelId);
+  const cat = catalog.categories.find((c) => c.id === catId);
+  const item = cat?.items.find((i) => i.id === itemId);
+  if (!level || !cat || !item || !opensPage(item) || !visibleIn(cat, level.id) || !visibleIn(item, level.id)) {
+    location.hash = level && cat ? `#/k/${level.id}/c/${encodeURIComponent(cat.id)}` : "#/";
+    return;
+  }
+  if (item.table) renderTable(level, cat, item);
+  else if (item.skip) renderSkip(level, cat, item);
+  else renderFacts(level, cat, item);
 }
 
 function route() {
@@ -454,7 +460,7 @@ function route() {
   const hash = location.hash;
   let m;
   if ((m = hash.match(/^#\/k\/([^/]+)\/c\/([^/]+)\/t\/(.+)$/)))
-    renderTable(decodeURIComponent(m[1]), decodeURIComponent(m[2]), decodeURIComponent(m[3]));
+    renderCardPage(decodeURIComponent(m[1]), decodeURIComponent(m[2]), decodeURIComponent(m[3]));
   else if ((m = hash.match(/^#\/k\/([^/]+)\/c\/(.+)$/))) renderCategory(decodeURIComponent(m[1]), decodeURIComponent(m[2]));
   else if ((m = hash.match(/^#\/k\/([^/]+)$/))) renderClass(decodeURIComponent(m[1]));
   else renderHome();

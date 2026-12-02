@@ -3607,6 +3607,85 @@
       ]
     },
     {
+      "id": "facts",
+      "name": "Facts",
+      "emoji": "💡",
+      "level": "g3",
+      "until": "indefinite",
+      "items": [
+        {
+          "id": "time-facts",
+          "name": "Time Facts",
+          "emoji": "⏰",
+          "facts": [
+            [
+              "60 seconds",
+              "1 minute"
+            ],
+            [
+              "60 minutes",
+              "1 hour"
+            ],
+            [
+              "24 hours",
+              "1 day"
+            ],
+            [
+              "7 days",
+              "1 week"
+            ],
+            [
+              "12 months",
+              "1 year"
+            ],
+            [
+              "52 weeks",
+              "1 year"
+            ],
+            [
+              "365 days",
+              "1 year"
+            ],
+            [
+              "366 days",
+              "1 leap year"
+            ],
+            [
+              "10 years",
+              "1 decade"
+            ],
+            [
+              "100 years",
+              "1 century"
+            ]
+          ],
+          "level": "g3",
+          "until": "indefinite"
+        },
+        {
+          "id": "quantity-facts",
+          "name": "Quantity Facts",
+          "emoji": "🥚",
+          "facts": [
+            [
+              "1 dozen",
+              "12"
+            ],
+            [
+              "Half a dozen",
+              "6"
+            ],
+            [
+              "Quarter dozen",
+              "3"
+            ]
+          ],
+          "level": "g3",
+          "until": "indefinite"
+        }
+      ]
+    },
+    {
       "id": "sea-animals",
       "name": "Sea Animals",
       "emoji": "🐠",

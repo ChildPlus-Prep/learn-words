@@ -390,6 +390,17 @@ body.kids::before {
 .t-ans { color: #3c9a3c; }
 .t-op { color: #b39b86; }
 
+/* facts rows: "12 months = 1 year" (longer text than a times table) */
+.fact-row {
+  grid-template-columns: 1fr auto 1fr;
+  column-gap: 0.4em;
+  font-size: clamp(1.3rem, 4.6vw, 2rem);
+  padding-right: 48px;
+  padding-left: 48px;
+}
+.f-left { text-align: right; }
+.f-right { text-align: left; }
+
 .loading, .empty { font-size: 1.6rem; text-align: center; margin-top: 3rem; }
 
 @media (prefers-reduced-motion: reduce) {
