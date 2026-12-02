@@ -1897,7 +1897,7 @@
       "emoji": "👨‍👩‍👧‍👦",
       "cover": "media/family/cover-mx4wj9wh.jpg",
       "level": "preschool",
-      "until": "indefinite",
+      "until": "g3",
       "items": [
         {
           "id": "grandfather",
@@ -3368,6 +3368,24 @@
           "until": "indefinite"
         },
         {
+          "id": "skip-5",
+          "name": "Count by 5s",
+          "emoji": "5s",
+          "skip": 5,
+          "upTo": 60,
+          "level": "g4",
+          "until": "indefinite"
+        },
+        {
+          "id": "skip-6",
+          "name": "Count by 6s",
+          "emoji": "6s",
+          "skip": 6,
+          "upTo": 72,
+          "level": "g4",
+          "until": "indefinite"
+        },
+        {
           "id": "skip-10",
           "name": "Count by 10s",
           "emoji": "10s",
@@ -3603,12 +3621,152 @@
           "emoji": "30th",
           "level": "g3",
           "until": "indefinite"
+        },
+        {
+          "id": "31st",
+          "name": "Thirty-First",
+          "emoji": "31st",
+          "level": "g4",
+          "until": "indefinite"
+        },
+        {
+          "id": "32nd",
+          "name": "Thirty-Second",
+          "emoji": "32nd",
+          "level": "g4",
+          "until": "indefinite"
+        },
+        {
+          "id": "33rd",
+          "name": "Thirty-Third",
+          "emoji": "33rd",
+          "level": "g4",
+          "until": "indefinite"
+        },
+        {
+          "id": "34th",
+          "name": "Thirty-Fourth",
+          "emoji": "34th",
+          "level": "g4",
+          "until": "indefinite"
+        },
+        {
+          "id": "35th",
+          "name": "Thirty-Fifth",
+          "emoji": "35th",
+          "level": "g4",
+          "until": "indefinite"
+        },
+        {
+          "id": "36th",
+          "name": "Thirty-Sixth",
+          "emoji": "36th",
+          "level": "g4",
+          "until": "indefinite"
+        },
+        {
+          "id": "37th",
+          "name": "Thirty-Seventh",
+          "emoji": "37th",
+          "level": "g4",
+          "until": "indefinite"
+        },
+        {
+          "id": "38th",
+          "name": "Thirty-Eighth",
+          "emoji": "38th",
+          "level": "g4",
+          "until": "indefinite"
+        },
+        {
+          "id": "39th",
+          "name": "Thirty-Ninth",
+          "emoji": "39th",
+          "level": "g4",
+          "until": "indefinite"
+        },
+        {
+          "id": "40th",
+          "name": "Fortieth",
+          "emoji": "40th",
+          "level": "g4",
+          "until": "indefinite"
+        },
+        {
+          "id": "41st",
+          "name": "Forty-First",
+          "emoji": "41st",
+          "level": "g4",
+          "until": "indefinite"
+        },
+        {
+          "id": "42nd",
+          "name": "Forty-Second",
+          "emoji": "42nd",
+          "level": "g4",
+          "until": "indefinite"
+        },
+        {
+          "id": "43rd",
+          "name": "Forty-Third",
+          "emoji": "43rd",
+          "level": "g4",
+          "until": "indefinite"
+        },
+        {
+          "id": "44th",
+          "name": "Forty-Fourth",
+          "emoji": "44th",
+          "level": "g4",
+          "until": "indefinite"
+        },
+        {
+          "id": "45th",
+          "name": "Forty-Fifth",
+          "emoji": "45th",
+          "level": "g4",
+          "until": "indefinite"
+        },
+        {
+          "id": "46th",
+          "name": "Forty-Sixth",
+          "emoji": "46th",
+          "level": "g4",
+          "until": "indefinite"
+        },
+        {
+          "id": "47th",
+          "name": "Forty-Seventh",
+          "emoji": "47th",
+          "level": "g4",
+          "until": "indefinite"
+        },
+        {
+          "id": "48th",
+          "name": "Forty-Eighth",
+          "emoji": "48th",
+          "level": "g4",
+          "until": "indefinite"
+        },
+        {
+          "id": "49th",
+          "name": "Forty-Ninth",
+          "emoji": "49th",
+          "level": "g4",
+          "until": "indefinite"
+        },
+        {
+          "id": "50th",
+          "name": "Fiftieth",
+          "emoji": "50th",
+          "level": "g4",
+          "until": "indefinite"
         }
       ]
     },
     {
       "id": "facts",
-      "name": "Facts",
+      "name": "Fun Facts",
       "emoji": "💡",
       "level": "g3",
       "until": "indefinite",
@@ -3861,7 +4019,7 @@
       "name": "Weather",
       "emoji": "🌦️",
       "level": "preschool",
-      "until": "indefinite",
+      "until": "g3",
       "items": [
         {
           "id": "sunny",
