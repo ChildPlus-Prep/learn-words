@@ -92,7 +92,7 @@
       "id": "alphabets",
       "name": "Alphabets",
       "level": "preschool",
-      "until": "k3",
+      "until": "g1",
       "items": [
         {
           "id": "a",
@@ -441,7 +441,7 @@
       "name": "Colors",
       "emoji": "🎨",
       "level": "preschool",
-      "until": "k3",
+      "until": "g1",
       "items": [
         {
           "id": "red",
@@ -526,7 +526,7 @@
       "name": "Numbers",
       "emoji": "🔢",
       "level": "preschool",
-      "until": "k3",
+      "until": "g1",
       "items": [
         {
           "id": "one",
@@ -1595,7 +1595,7 @@
       "name": "Days of the Week",
       "emoji": "📅",
       "level": "preschool",
-      "until": "k3",
+      "until": "g1",
       "items": [
         {
           "id": "sunday",
@@ -1653,7 +1653,7 @@
       "name": "Months of the Year",
       "emoji": "🗓️",
       "level": "preschool",
-      "until": "k3",
+      "until": "g1",
       "items": [
         {
           "id": "january",
@@ -1746,7 +1746,7 @@
       "name": "Shapes",
       "emoji": "🔷",
       "level": "preschool",
-      "until": "k3",
+      "until": "g1",
       "items": [
         {
           "id": "circle",
