@@ -3719,6 +3719,14 @@
           "until": "indefinite"
         },
         {
+          "id": "verb",
+          "name": "Verb",
+          "image": "media/parts-of-speech/verb-mx6c9007.jpg",
+          "say": "A verb shows an action, a state of being, or a state of feeling.",
+          "level": "g3",
+          "until": "indefinite"
+        },
+        {
           "id": "adjective",
           "name": "Adjective",
           "image": "media/parts-of-speech/adjective-mx6b05h6.jpg",
