@@ -3686,6 +3686,73 @@
       ]
     },
     {
+      "id": "parts-of-speech",
+      "name": "Parts of Speech",
+      "emoji": "📚",
+      "cover": "media/parts-of-speech/cover-mx6b05h6.jpg",
+      "poster": true,
+      "level": "g3",
+      "until": "indefinite",
+      "items": [
+        {
+          "id": "noun",
+          "name": "Noun",
+          "image": "media/parts-of-speech/noun-mx6b05h6.jpg",
+          "say": "A noun names a person, place, animal or thing.",
+          "level": "g3",
+          "until": "indefinite"
+        },
+        {
+          "id": "pronoun",
+          "name": "Pronoun",
+          "image": "media/parts-of-speech/pronoun-mx6b05h6.jpg",
+          "say": "A pronoun takes the place of a noun.",
+          "level": "g3",
+          "until": "indefinite"
+        },
+        {
+          "id": "adjective",
+          "name": "Adjective",
+          "image": "media/parts-of-speech/adjective-mx6b05h6.jpg",
+          "say": "An adjective describes a noun or pronoun. It tells us more about a person, place, thing or idea.",
+          "level": "g3",
+          "until": "indefinite"
+        },
+        {
+          "id": "adverb",
+          "name": "Adverb",
+          "image": "media/parts-of-speech/adverb-mx6b05h6.jpg",
+          "say": "An adverb tells how, when, where or how often something happens.",
+          "level": "g3",
+          "until": "indefinite"
+        },
+        {
+          "id": "preposition",
+          "name": "Preposition",
+          "image": "media/parts-of-speech/preposition-mx6b05h6.jpg",
+          "say": "A preposition shows the position, direction, or time of a noun.",
+          "level": "g3",
+          "until": "indefinite"
+        },
+        {
+          "id": "conjunction",
+          "name": "Conjunction",
+          "image": "media/parts-of-speech/conjunction-mx6b05h6.jpg",
+          "say": "A conjunction joins words or groups of words together.",
+          "level": "g3",
+          "until": "indefinite"
+        },
+        {
+          "id": "interjection",
+          "name": "Interjection",
+          "image": "media/parts-of-speech/interjection-mx6b05h6.jpg",
+          "say": "An interjection is a short word or phrase that shows feeling.",
+          "level": "g3",
+          "until": "indefinite"
+        }
+      ]
+    },
+    {
       "id": "sea-animals",
       "name": "Sea Animals",
       "emoji": "🐠",

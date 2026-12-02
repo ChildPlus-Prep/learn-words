@@ -114,6 +114,10 @@ body.kids::before {
   padding-top: 12px;
 }
 
+/* categories of tall posters (like Parts of Speech): bigger cards, poster-shaped pictures */
+.grid.posters { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.grid.posters .pic { aspect-ratio: 3 / 4; }
+
 /* home page: the four classes, as bigger stickers */
 .grid.classes {
   grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));

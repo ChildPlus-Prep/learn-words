@@ -67,7 +67,8 @@ const SPELL_PAUSE_MS = 700; // gap between the last letter and the whole word
 
 // Says the word with the device voice. For spelling categories: "O, N, E" … pause … "One".
 function sayItem(item, spell, done) {
-  if (!spell) return speak(item.name, done);
+  // "say" (if there is one) is read instead of the name, e.g. a poster's definition
+  if (!spell) return speak(item.say || item.name, done);
   const letters = [...spelled(item.name)].filter((c) => /\p{L}/u.test(c)).map((c) => c.toUpperCase()).join(", ");
   const token = playToken;
   speak(letters, () => {
@@ -227,7 +228,7 @@ function renderCategory(levelId, catId) {
     return;
   }
 
-  const grid = el("div", { class: "grid" });
+  const grid = el("div", { class: cat.poster ? "grid posters" : "grid" });
   const shown = (cat.items || []).filter((i) => visibleIn(i, level.id));
   // word cards (the picture is the word) all get the size that fits the longest one
   const isWordCard = (i) => !i.image && i.emoji === i.name;
