@@ -4420,6 +4420,118 @@
           "view": true,
           "level": "g5",
           "until": "indefinite"
+        },
+        {
+          "id": "irregular-verbs",
+          "name": "Irregular Verbs",
+          "emoji": "🔁",
+          "chart": {
+            "head": [
+              "Present",
+              "Past",
+              "Past participle"
+            ],
+            "rows": [
+              [
+                "Begin",
+                "Began",
+                "Begun"
+              ],
+              [
+                "Break",
+                "Broke",
+                "Broken"
+              ],
+              [
+                "Bring",
+                "Brought",
+                "Brought"
+              ],
+              [
+                "Choose",
+                "Chose",
+                "Chosen"
+              ],
+              [
+                "Drink",
+                "Drank",
+                "Drunk"
+              ],
+              [
+                "Drive",
+                "Drove",
+                "Driven"
+              ],
+              [
+                "Eat",
+                "Ate",
+                "Eaten"
+              ],
+              [
+                "Fall",
+                "Fell",
+                "Fallen"
+              ],
+              [
+                "Fly",
+                "Flew",
+                "Flown"
+              ],
+              [
+                "Go",
+                "Went",
+                "Gone"
+              ],
+              [
+                "Know",
+                "Knew",
+                "Known"
+              ],
+              [
+                "Ride",
+                "Rode",
+                "Ridden"
+              ],
+              [
+                "Ring",
+                "Rang",
+                "Rung"
+              ],
+              [
+                "See",
+                "Saw",
+                "Seen"
+              ],
+              [
+                "Sing",
+                "Sang",
+                "Sung"
+              ],
+              [
+                "Speak",
+                "Spoke",
+                "Spoken"
+              ],
+              [
+                "Take",
+                "Took",
+                "Taken"
+              ],
+              [
+                "Throw",
+                "Threw",
+                "Thrown"
+              ],
+              [
+                "Write",
+                "Wrote",
+                "Written"
+              ]
+            ],
+            "voice": true
+          },
+          "level": "g5",
+          "until": "indefinite"
         }
       ],
       "level": "g5",

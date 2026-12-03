@@ -297,7 +297,7 @@ function renderCategory(levelId, catId) {
         onclick: () => {
           if (opensPage(item)) {
             // a times table, division table, skip-counting or facts card opens its own page
-            if (!item.chart && !item.view) speak(item.name); // reference charts and posters are look-only, no voice
+            if (!(item.chart && !item.chart.voice) && !item.view) speak(item.name); // look-only charts and posters have no voice
             location.hash = `#/k/${level.id}/c/${encodeURIComponent(cat.id)}/t/${encodeURIComponent(item.id)}`;
             return;
           }
@@ -521,18 +521,54 @@ function renderFacts(level, cat, item) {
 // ---------- reference charts ----------
 
 // A reference chart page: a plain table to look at (no voice).
-// In the catalog: "chart": { "head": ["Fraction", …], "rows": [["1/2", "0.5", "50%"], …], "note": "optional line under the table" }
+// In the catalog: "chart": { "head": ["Fraction", …], "rows": [["1/2", "0.5", "50%"], …], "note": "optional line under the table", "voice": true to read rows aloud }
 function renderChart(level, cat, item) {
-  const { head = [], rows = [], note } = item.chart;
+  const { head = [], rows = [], note, voice } = item.chart;
   // tables with sentences in them (rules, formulas) get smaller, left-aligned text
   const wordy = rows.some((r) => r.some((c) => c.length > 14));
+  // "voice": true makes each row say its words when tapped, e.g. "Begin, began, begun"
+  const trs = [];
+  const reader = voice ? readAllButton(trs, "Read the whole table", TABLE_PAUSE_MS) : null;
+  for (const r of rows) {
+    const tr = el("tr", {}, r.map((c) => el("td", {}, c)));
+    if (voice) {
+      const text = r.join(", ");
+      tr.dataset.say = text;
+      tr.classList.add("say-row");
+      tr.tabIndex = 0;
+      tr.setAttribute("role", "button");
+      tr.setAttribute("aria-label", text);
+      const play = () => {
+        reader.reset();
+        stopAll();
+        setPlaying(tr);
+        speak(text, () => {
+          if (playingTile === tr) setPlaying(null);
+        });
+      };
+      tr.addEventListener("click", play);
+      tr.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          play();
+        }
+      });
+    }
+    trs.push(tr);
+  }
   const table = el(
     "table",
     { class: wordy ? "chart chart-wordy" : "chart" },
     el("thead", {}, el("tr", {}, head.map((h) => el("th", {}, h)))),
-    el("tbody", {}, rows.map((r) => el("tr", {}, r.map((c) => el("td", {}, c)))))
+    el("tbody", {}, trs)
   );
-  listPage(level, cat, item, el("div", { class: "times-table chart-card" }, table, note ? el("p", { class: "chart-note" }, note) : ""));
+  listPage(
+    level,
+    cat,
+    item,
+    reader ? el("div", { class: "table-actions" }, reader.button) : "",
+    el("div", { class: "times-table chart-card" }, table, note ? el("p", { class: "chart-note" }, note) : "")
+  );
 }
 
 // ---------- posters to look at ----------

@@ -613,3 +613,6 @@ body.busy .admin button, body.busy button { pointer-events: none; opacity: 0.6; 
 /* a poster shown big to read */
 .poster-view { max-width: 1100px; margin: 0 auto; padding: 10px; background: #fff; border-radius: 22px; box-shadow: 0 10px 22px rgba(58, 46, 42, 0.16); }
 .poster-view img { display: block; width: 100%; height: auto; border-radius: 14px; }
+.chart .say-row { cursor: pointer; }
+.chart .say-row:focus-visible { outline: 4px solid #2e86ab; outline-offset: -4px; }
+.chart .say-row.playing td { background: #fff1c2; }
