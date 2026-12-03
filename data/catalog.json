@@ -3323,6 +3323,38 @@
           "table": 8,
           "level": "g4",
           "until": "indefinite"
+        },
+        {
+          "id": "table-9",
+          "name": "9 Times Table",
+          "emoji": "×9",
+          "table": 9,
+          "level": "g5",
+          "until": "indefinite"
+        },
+        {
+          "id": "table-10",
+          "name": "10 Times Table",
+          "emoji": "×10",
+          "table": 10,
+          "level": "g5",
+          "until": "indefinite"
+        },
+        {
+          "id": "table-11",
+          "name": "11 Times Table",
+          "emoji": "×11",
+          "table": 11,
+          "level": "g5",
+          "until": "indefinite"
+        },
+        {
+          "id": "table-12",
+          "name": "12 Times Table",
+          "emoji": "×12",
+          "table": 12,
+          "level": "g5",
+          "until": "indefinite"
         }
       ]
     },
@@ -3397,12 +3429,39 @@
           "until": "indefinite"
         },
         {
+          "id": "skip-9",
+          "name": "Count by 9s",
+          "emoji": "9s",
+          "skip": 9,
+          "upTo": 108,
+          "level": "g5",
+          "until": "indefinite"
+        },
+        {
           "id": "skip-10",
           "name": "Count by 10s",
           "emoji": "10s",
           "skip": 10,
           "upTo": 120,
           "level": "g1",
+          "until": "indefinite"
+        },
+        {
+          "id": "skip-11",
+          "name": "Count by 11s",
+          "emoji": "11s",
+          "skip": 11,
+          "upTo": 132,
+          "level": "g5",
+          "until": "indefinite"
+        },
+        {
+          "id": "skip-12",
+          "name": "Count by 12s",
+          "emoji": "12s",
+          "skip": 12,
+          "upTo": 144,
+          "level": "g5",
           "until": "indefinite"
         },
         {
