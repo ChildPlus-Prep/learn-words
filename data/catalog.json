@@ -3738,6 +3738,24 @@
           },
           "level": "g5",
           "until": "indefinite"
+        },
+        {
+          "id": "types-of-numbers",
+          "name": "Types of Numbers",
+          "emoji": "🔢",
+          "image": "media/reference-cards/types-of-numbers-mx80c4n0.jpg",
+          "view": true,
+          "level": "g5",
+          "until": "indefinite"
+        },
+        {
+          "id": "types-of-angles",
+          "name": "Types of Angles",
+          "emoji": "📐",
+          "image": "media/reference-cards/types-of-angles-mx80c4n0.jpg",
+          "view": true,
+          "level": "g5",
+          "until": "indefinite"
         }
       ]
     },
@@ -4378,6 +4396,34 @@
           "until": "indefinite"
         }
       ]
+    },
+    {
+      "id": "language-arts",
+      "name": "Language Arts",
+      "emoji": "📚",
+      "cover": "media/language-arts/word-part-clues-mx80c4n0.jpg",
+      "items": [
+        {
+          "id": "word-part-clues",
+          "name": "Word Part Clues",
+          "emoji": "🧩",
+          "image": "media/language-arts/word-part-clues-mx80c4n0.jpg",
+          "view": true,
+          "level": "g5",
+          "until": "indefinite"
+        },
+        {
+          "id": "transitional-words",
+          "name": "Transitional Words",
+          "emoji": "🌉",
+          "image": "media/language-arts/transitional-words-mx80c4n0.jpg",
+          "view": true,
+          "level": "g5",
+          "until": "indefinite"
+        }
+      ],
+      "level": "g5",
+      "until": "indefinite"
     },
     {
       "id": "sea-animals",

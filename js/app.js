@@ -297,7 +297,7 @@ function renderCategory(levelId, catId) {
         onclick: () => {
           if (opensPage(item)) {
             // a times table, division table, skip-counting or facts card opens its own page
-            if (!item.chart) speak(item.name); // reference charts are look-only, no voice
+            if (!item.chart && !item.view) speak(item.name); // reference charts and posters are look-only, no voice
             location.hash = `#/k/${level.id}/c/${encodeURIComponent(cat.id)}/t/${encodeURIComponent(item.id)}`;
             return;
           }
@@ -535,9 +535,21 @@ function renderChart(level, cat, item) {
   listPage(level, cat, item, el("div", { class: "times-table chart-card" }, table, note ? el("p", { class: "chart-note" }, note) : ""));
 }
 
+// ---------- posters to look at ----------
+
+// A poster page: the picture shown big, to read (no voice). In the catalog: "image": "…", "view": true
+function renderPoster(level, cat, item) {
+  listPage(
+    level,
+    cat,
+    item,
+    el("div", { class: "poster-view" }, el("img", { src: item.image, alt: item.name, decoding: "async" }))
+  );
+}
+
 // Cards that open their own page instead of just saying their name.
 function opensPage(item) {
-  return Boolean(item.table || item.divide || item.skip || item.facts || item.chart);
+  return Boolean(item.table || item.divide || item.skip || item.facts || item.chart || item.view);
 }
 
 // #/k/<class>/c/<category>/t/<card>: a times table, division table, skip-counting or facts page.
@@ -553,6 +565,7 @@ function renderCardPage(levelId, catId, itemId) {
   else if (item.divide) renderDivide(level, cat, item);
   else if (item.skip) renderSkip(level, cat, item);
   else if (item.chart) renderChart(level, cat, item);
+  else if (item.view) renderPoster(level, cat, item);
   else renderFacts(level, cat, item);
 }
 
