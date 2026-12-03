@@ -151,6 +151,11 @@ function catTrail(cat) {
   return parent ? [parent, cat] : [cat];
 }
 
+// The big title at the top of a page; tapping it says it.
+function pageTitle(text) {
+  return el("h1", { class: "say-title", onclick: () => speak(text) }, text);
+}
+
 function backButton(hash) {
   return el("button", { class: "back", "aria-label": "Back", onclick: () => { stopAll(); location.hash = hash; } }, backIcon());
 }
@@ -188,7 +193,7 @@ function greetOnce() {
   const events = ["pointerdown", "keydown", "touchend"];
   const onFirstTap = (e) => {
     events.forEach((t) => window.removeEventListener(t, onFirstTap, true));
-    if (started || e.target.closest?.("button, a")) return; // already talking, or they picked something
+    if (started || e.target.closest?.("button, a, .say-title")) return; // already talking, or they tapped something that talks
     say();
   };
   events.forEach((t) => window.addEventListener(t, onFirstTap, true));
@@ -214,7 +219,7 @@ function renderHome() {
   }
 
   app.replaceChildren(
-    el("header", { class: "top home-top" }, el("h1", {}, "Brain Booster"), el("span", { class: "tagline" }, " - by Aunty Karen")),
+    el("header", { class: "top home-top" }, pageTitle("Brain Booster"), el("span", { class: "tagline" }, " - by Aunty Karen")),
     el(
       "div",
       { class: "intro" },
@@ -237,7 +242,7 @@ const COMING_SOON = new Set([]);
 
 function renderComingSoon(level) {
   app.replaceChildren(
-    el("header", { class: "top" }, backButton("#/"), el("h1", {}, level.name)),
+    el("header", { class: "top" }, backButton("#/"), pageTitle(level.name)),
     el(
       "div",
       { class: "soon" },
@@ -282,7 +287,7 @@ function renderClass(levelId) {
   }
 
   app.replaceChildren(
-    el("header", { class: "top" }, backButton("#/"), el("h1", {}, level.name)),
+    el("header", { class: "top" }, backButton("#/"), pageTitle(level.name)),
     grid.children.length ? grid : el("p", { class: "empty" }, "No pictures for this class yet.")
   );
 }
@@ -316,7 +321,7 @@ function renderCategory(levelId, catId) {
           }
           if (opensPage(item)) {
             // a times table, division table, skip-counting or facts card opens its own page
-            if (!(item.chart && !item.chart.voice) && !item.view) speak(item.name); // look-only charts and posters have no voice
+            speak(item.name); // every card says its name (look-only charts and posters stay silent inside)
             location.hash = `#/k/${level.id}/c/${encodeURIComponent(cat.id)}/t/${encodeURIComponent(item.id)}`;
             return;
           }
@@ -366,7 +371,7 @@ function renderCategory(levelId, catId) {
 
   app.replaceChildren(
     // an inner category goes back to its parent category
-    el("header", { class: "top" }, backButton(parentOf(cat) ? `#/k/${level.id}/c/${encodeURIComponent(cat.parent)}` : `#/k/${level.id}`), el("h1", {}, cat.name)),
+    el("header", { class: "top" }, backButton(parentOf(cat) ? `#/k/${level.id}/c/${encodeURIComponent(cat.parent)}` : `#/k/${level.id}`), pageTitle(cat.name)),
     crumbs(level, parentOf(cat)),
     grid.children.length ? grid : el("p", { class: "empty" }, "No pictures here yet.")
   );
@@ -435,7 +440,7 @@ function sayRow(cls, text, reader, ...children) {
 
 function listPage(level, cat, item, ...content) {
   app.replaceChildren(
-    el("header", { class: "top" }, backButton(`#/k/${level.id}/c/${encodeURIComponent(cat.id)}`), el("h1", {}, item.name)),
+    el("header", { class: "top" }, backButton(`#/k/${level.id}/c/${encodeURIComponent(cat.id)}`), pageTitle(item.name)),
     crumbs(level, cat),
     ...content
   );

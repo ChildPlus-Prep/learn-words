@@ -616,3 +616,4 @@ body.busy .admin button, body.busy button { pointer-events: none; opacity: 0.6; 
 .chart .say-row { cursor: pointer; }
 .chart .say-row:focus-visible { outline: 4px solid #2e86ab; outline-offset: -4px; }
 .chart .say-row.playing td { background: #fff1c2; }
+h1.say-title { cursor: pointer; }
