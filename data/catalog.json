@@ -4645,6 +4645,83 @@
       "until": "indefinite"
     },
     {
+      "id": "social-studies",
+      "name": "Social Studies",
+      "emoji": "🗺️",
+      "items": [
+        {
+          "id": "national-facts",
+          "name": "National Facts",
+          "emoji": "🇯🇲",
+          "chart": {
+            "head": [
+              "Fact",
+              "Answer"
+            ],
+            "rows": [
+              [
+                "Independence",
+                "6 August 1962"
+              ],
+              [
+                "Emancipation Day",
+                "1 August"
+              ],
+              [
+                "Capital",
+                "Kingston"
+              ],
+              [
+                "National fruit",
+                "Ackee"
+              ],
+              [
+                "National bird",
+                "Doctor Bird"
+              ],
+              [
+                "National flower",
+                "Lignum Vitae"
+              ],
+              [
+                "National tree",
+                "Blue Mahoe"
+              ],
+              [
+                "Motto",
+                "Out of Many, One People"
+              ],
+              [
+                "Parishes",
+                "14"
+              ],
+              [
+                "Counties",
+                "3: Cornwall, Middlesex, Surrey"
+              ],
+              [
+                "Highest peak",
+                "Blue Mountain Peak"
+              ],
+              [
+                "Longest river",
+                "Rio Minho"
+              ],
+              [
+                "Currency",
+                "Jamaican dollar"
+              ]
+            ],
+            "voice": true
+          },
+          "level": "g5",
+          "until": "indefinite"
+        }
+      ],
+      "level": "g5",
+      "until": "indefinite"
+    },
+    {
       "id": "sea-animals",
       "name": "Sea Animals",
       "emoji": "🐠",
