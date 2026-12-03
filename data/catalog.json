@@ -90,7 +90,7 @@
     },
     {
       "id": "alphabets",
-      "name": "Alphabets",
+      "name": "The Alphabet",
       "level": "preschool",
       "until": "g1",
       "items": [
@@ -422,7 +422,7 @@
         },
         {
           "id": "airplane",
-          "name": "Airplane",
+          "name": "Aeroplane",
           "emoji": "✈️",
           "level": "later",
           "until": "indefinite"
@@ -438,7 +438,7 @@
     },
     {
       "id": "colors",
-      "name": "Colors",
+      "name": "Colours",
       "emoji": "🎨",
       "level": "preschool",
       "until": "g1",
@@ -493,7 +493,7 @@
         },
         {
           "id": "gray",
-          "name": "Gray",
+          "name": "Grey",
           "image": "media/colors/gray.svg",
           "level": "k1",
           "until": "indefinite"
@@ -1965,13 +1965,6 @@
       "until": "indefinite",
       "items": [
         {
-          "id": "i",
-          "name": "i",
-          "emoji": "i",
-          "level": "k3",
-          "until": "k3"
-        },
-        {
           "id": "am",
           "name": "am",
           "emoji": "am",
@@ -3373,7 +3366,7 @@
           "emoji": "5s",
           "skip": 5,
           "upTo": 60,
-          "level": "g4",
+          "level": "g3",
           "until": "indefinite"
         },
         {
@@ -3382,6 +3375,24 @@
           "emoji": "6s",
           "skip": 6,
           "upTo": 72,
+          "level": "g3",
+          "until": "indefinite"
+        },
+        {
+          "id": "skip-7",
+          "name": "Count by 7s",
+          "emoji": "7s",
+          "skip": 7,
+          "upTo": 84,
+          "level": "g4",
+          "until": "indefinite"
+        },
+        {
+          "id": "skip-8",
+          "name": "Count by 8s",
+          "emoji": "8s",
+          "skip": 8,
+          "upTo": 96,
           "level": "g4",
           "until": "indefinite"
         },
@@ -3830,11 +3841,11 @@
               "12"
             ],
             [
-              "Half a dozen",
+              "Half of a dozen",
               "6"
             ],
             [
-              "Quarter dozen",
+              "A quarter of a dozen",
               "3"
             ],
             [
