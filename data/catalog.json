@@ -3866,7 +3866,7 @@
       "id": "parts-of-speech",
       "name": "Parts of Speech",
       "emoji": "📚",
-      "cover": "media/parts-of-speech/cover-mx7s96t2.jpg",
+      "cover": "media/parts-of-speech/cover-mx7wnsk3.jpg",
       "poster": true,
       "level": "g3",
       "until": "indefinite",
@@ -3874,64 +3874,64 @@
         {
           "id": "noun",
           "name": "Noun",
-          "image": "media/parts-of-speech/noun-mx7s96t2.jpg",
-          "say": "A word that names a person, place, animal, thing or idea.",
+          "image": "media/parts-of-speech/noun-mx7wnsk3.jpg",
+          "say": "A noun is a word that names a person, place, animal, thing or idea.",
           "level": "g3",
           "until": "indefinite"
         },
         {
           "id": "pronoun",
           "name": "Pronoun",
-          "image": "media/parts-of-speech/pronoun-mx7s96t2.jpg",
-          "say": "A word used in place of a noun or noun phrase.",
+          "image": "media/parts-of-speech/pronoun-mx7xp2um.jpg",
+          "say": "A pronoun is a word used in place of a noun or noun phrase.",
           "level": "g3",
           "until": "indefinite"
         },
         {
           "id": "verb",
           "name": "Verb",
-          "image": "media/parts-of-speech/verb-mx7s96t2.jpg",
-          "say": "A word that expresses an action, occurrence or state of being.",
+          "image": "media/parts-of-speech/verb-mx7wnsk3.jpg",
+          "say": "A verb is a word that expresses an action, occurrence or state of being.",
           "level": "g3",
           "until": "indefinite"
         },
         {
           "id": "adjective",
           "name": "Adjective",
-          "image": "media/parts-of-speech/adjective-mx7s96t2.jpg",
-          "say": "A word that describes a noun or pronoun.",
+          "image": "media/parts-of-speech/adjective-mx7wnsk3.jpg",
+          "say": "An adjective is a word that describes a noun or pronoun.",
           "level": "g3",
           "until": "indefinite"
         },
         {
           "id": "adverb",
           "name": "Adverb",
-          "image": "media/parts-of-speech/adverb-mx7s96t2.jpg",
-          "say": "A word that modifies a verb, adjective or another adverb.",
+          "image": "media/parts-of-speech/adverb-mx7xp2um.jpg",
+          "say": "An adverb is a word that modifies a verb, adjective or another adverb.",
           "level": "g3",
           "until": "indefinite"
         },
         {
           "id": "preposition",
           "name": "Preposition",
-          "image": "media/parts-of-speech/preposition-mx7s96t2.jpg",
-          "say": "A word that shows the relationship between a noun or pronoun and another word in a sentence.",
+          "image": "media/parts-of-speech/preposition-mx7xp2um.jpg",
+          "say": "A preposition is a word that shows the relationship between a noun or pronoun and another word in a sentence.",
           "level": "g3",
           "until": "indefinite"
         },
         {
           "id": "conjunction",
           "name": "Conjunction",
-          "image": "media/parts-of-speech/conjunction-mx7s96t2.jpg",
-          "say": "A word that joins words, phrases or clauses.",
+          "image": "media/parts-of-speech/conjunction-mx7wnsk3.jpg",
+          "say": "A conjunction is a word that joins words, phrases or clauses.",
           "level": "g3",
           "until": "indefinite"
         },
         {
           "id": "interjection",
           "name": "Interjection",
-          "image": "media/parts-of-speech/interjection-mx7s96t2.jpg",
-          "say": "A word or short expression that communicates a feeling or reaction.",
+          "image": "media/parts-of-speech/interjection-mx7xp2um.jpg",
+          "say": "An interjection is a word or short expression that communicates a feeling or reaction.",
           "level": "g3",
           "until": "indefinite"
         }
