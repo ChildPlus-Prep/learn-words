@@ -144,6 +144,45 @@ function backButton(hash) {
 }
 
 // Home: the four classes.
+// ---------- welcome voice ----------
+
+const GREETING = "Select your class and let's begin";
+let greeted = false; // only once, when the website is first opened
+
+// Says the greeting when the site opens. Most browsers block speech until the visitor
+// has tapped the page, so if it can't start, it waits for the first tap or key press
+// (unless that tap is on a class, which already says the class name).
+function greetOnce() {
+  if (greeted || !("speechSynthesis" in window)) return;
+  greeted = true;
+  const say = () => {
+    if (location.hash && location.hash !== "#/") return; // already left the home page
+    const u = new SpeechSynthesisUtterance(GREETING);
+    u.lang = "en-US";
+    u.rate = 0.85;
+    u.pitch = 1.1;
+    speechSynthesis.cancel();
+    speechSynthesis.speak(u);
+    return u;
+  };
+  const u = say();
+  if (!u) return;
+  let started = false;
+  u.addEventListener("start", () => (started = true));
+  setTimeout(() => {
+    if (started || speechSynthesis.speaking) return;
+    speechSynthesis.cancel();
+    const onFirstTap = (e) => {
+      window.removeEventListener("pointerdown", onFirstTap, true);
+      window.removeEventListener("keydown", onFirstTap, true);
+      if (e.target.closest?.("button, a")) return; // they picked something already
+      say();
+    };
+    window.addEventListener("pointerdown", onFirstTap, true);
+    window.addEventListener("keydown", onFirstTap, true);
+  }, 1200);
+}
+
 function renderHome() {
   const grid = el("div", { class: "grid classes" });
   for (const level of LEVELS) {
@@ -177,6 +216,7 @@ function renderHome() {
     ),
     grid
   );
+  setTimeout(greetOnce, 500);
 }
 
 // Classes that aren't ready yet show a "working on it" page instead of their words.

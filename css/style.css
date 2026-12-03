@@ -83,7 +83,7 @@ body.kids::before {
   text-align: center;
   color: #4f6672;
   font-weight: 700;
-  font-size: clamp(1rem, 2.4vw, 1.15rem);
+  font-size: clamp(1.15rem, 2.8vw, 1.32rem);
   line-height: 1.5;
 }
 .intro p { margin: 0 0 6px; }
