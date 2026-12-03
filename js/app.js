@@ -262,7 +262,8 @@ function renderClass(levelId) {
             location.hash = `#/k/${level.id}/c/${encodeURIComponent(cat.id)}`;
           },
         },
-        el("div", { class: "pic" }, picture(cat.cover || first.image, cat.emoji || first.emoji, cat.name)),
+        // "useEmoji": true shows the category's emoji instead of a picture
+        el("div", { class: "pic" }, picture(cat.useEmoji ? null : cat.cover || first.image, cat.emoji || first.emoji, cat.name)),
         el("span", { class: "label", style: `--len:${longestWord(cat.name)}` }, cat.name)
       )
     );

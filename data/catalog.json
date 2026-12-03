@@ -3594,7 +3594,7 @@
               ]
             ]
           },
-          "level": "g5",
+          "level": "later",
           "until": "indefinite"
         },
         {
@@ -3696,7 +3696,7 @@
               ]
             ]
           },
-          "level": "g5",
+          "level": "later",
           "until": "indefinite"
         },
         {
@@ -3736,7 +3736,7 @@
             ],
             "note": "Division and multiplication go from left to right, then addition and subtraction from left to right."
           },
-          "level": "g5",
+          "level": "later",
           "until": "indefinite"
         },
         {
@@ -4401,7 +4401,6 @@
       "id": "language-arts",
       "name": "Language Arts",
       "emoji": "📚",
-      "cover": "media/language-arts/word-part-clues-mx80c4n0.jpg",
       "items": [
         {
           "id": "word-part-clues",
@@ -4535,7 +4534,8 @@
         }
       ],
       "level": "g5",
-      "until": "indefinite"
+      "until": "indefinite",
+      "useEmoji": true
     },
     {
       "id": "sea-animals",
