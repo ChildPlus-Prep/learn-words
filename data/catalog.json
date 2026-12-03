@@ -3464,6 +3464,284 @@
       ]
     },
     {
+      "id": "reference-cards",
+      "name": "Maths Facts & Formulas",
+      "emoji": "📋",
+      "level": "g5",
+      "until": "indefinite",
+      "items": [
+        {
+          "id": "fractions-decimals-percentages",
+          "name": "Fractions, Decimals & Percentages",
+          "emoji": "½",
+          "chart": {
+            "head": [
+              "Fraction",
+              "Decimal",
+              "Percentage"
+            ],
+            "rows": [
+              [
+                "1/2",
+                "0.5",
+                "50%"
+              ],
+              [
+                "1/4",
+                "0.25",
+                "25%"
+              ],
+              [
+                "3/4",
+                "0.75",
+                "75%"
+              ],
+              [
+                "1/5",
+                "0.2",
+                "20%"
+              ],
+              [
+                "2/5",
+                "0.4",
+                "40%"
+              ],
+              [
+                "3/5",
+                "0.6",
+                "60%"
+              ],
+              [
+                "4/5",
+                "0.8",
+                "80%"
+              ],
+              [
+                "1/10",
+                "0.1",
+                "10%"
+              ],
+              [
+                "1/8",
+                "0.125",
+                "12.5%"
+              ],
+              [
+                "3/8",
+                "0.375",
+                "37.5%"
+              ],
+              [
+                "5/8",
+                "0.625",
+                "62.5%"
+              ],
+              [
+                "7/8",
+                "0.875",
+                "87.5%"
+              ]
+            ]
+          },
+          "level": "g5",
+          "until": "indefinite"
+        },
+        {
+          "id": "measurement-conversions",
+          "name": "Measurement Conversions",
+          "emoji": "📏",
+          "chart": {
+            "head": [
+              "Unit",
+              "Equivalent"
+            ],
+            "rows": [
+              [
+                "1 cm",
+                "10 mm"
+              ],
+              [
+                "1 m",
+                "100 cm"
+              ],
+              [
+                "1 km",
+                "1,000 m"
+              ],
+              [
+                "1 kg",
+                "1,000 g"
+              ],
+              [
+                "1 tonne",
+                "1,000 kg"
+              ],
+              [
+                "1 L",
+                "1,000 mL"
+              ],
+              [
+                "1 hour",
+                "60 minutes"
+              ],
+              [
+                "1 minute",
+                "60 seconds"
+              ],
+              [
+                "1 hectare",
+                "10,000 m²"
+              ]
+            ]
+          },
+          "level": "g5",
+          "until": "indefinite"
+        },
+        {
+          "id": "maths-formulas",
+          "name": "Maths Formulas",
+          "emoji": "📐",
+          "chart": {
+            "head": [
+              "Concept",
+              "Formula"
+            ],
+            "rows": [
+              [
+                "Square perimeter",
+                "4 × side"
+              ],
+              [
+                "Rectangle perimeter",
+                "2 × (length + width)"
+              ],
+              [
+                "Square area",
+                "side × side"
+              ],
+              [
+                "Rectangle area",
+                "length × width"
+              ],
+              [
+                "Triangle area",
+                "½ × base × perpendicular height"
+              ],
+              [
+                "Cube volume",
+                "side × side × side"
+              ],
+              [
+                "Cuboid volume",
+                "length × width × height"
+              ],
+              [
+                "Mean",
+                "sum of values ÷ number of values"
+              ],
+              [
+                "Range",
+                "highest − lowest"
+              ],
+              [
+                "Percentage",
+                "(part ÷ whole) × 100%"
+              ]
+            ]
+          },
+          "level": "g5",
+          "until": "indefinite"
+        },
+        {
+          "id": "divisibility-rules",
+          "name": "Divisibility Rules",
+          "emoji": "🔢",
+          "chart": {
+            "head": [
+              "Divisor",
+              "Rule"
+            ],
+            "rows": [
+              [
+                "2",
+                "Last digit is even."
+              ],
+              [
+                "3",
+                "Sum of digits is divisible by 3."
+              ],
+              [
+                "4",
+                "Last two digits form a number divisible by 4."
+              ],
+              [
+                "5",
+                "Ends in 0 or 5."
+              ],
+              [
+                "6",
+                "Divisible by both 2 and 3."
+              ],
+              [
+                "9",
+                "Sum of digits is divisible by 9."
+              ],
+              [
+                "10",
+                "Ends in 0."
+              ],
+              [
+                "100",
+                "Ends in 00 (or is zero)."
+              ]
+            ]
+          },
+          "level": "g5",
+          "until": "indefinite"
+        },
+        {
+          "id": "bodmas",
+          "name": "BODMAS",
+          "emoji": "🧮",
+          "chart": {
+            "head": [
+              "Letter",
+              "Meaning"
+            ],
+            "rows": [
+              [
+                "B",
+                "Brackets"
+              ],
+              [
+                "O",
+                "Orders"
+              ],
+              [
+                "D",
+                "Division"
+              ],
+              [
+                "M",
+                "Multiplication"
+              ],
+              [
+                "A",
+                "Addition"
+              ],
+              [
+                "S",
+                "Subtraction"
+              ]
+            ],
+            "note": "Division and multiplication go from left to right, then addition and subtraction from left to right."
+          },
+          "level": "g5",
+          "until": "indefinite"
+        }
+      ]
+    },
+    {
       "id": "skip-counting",
       "name": "Skip Counting",
       "emoji": "🦘",

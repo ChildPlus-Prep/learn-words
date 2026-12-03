@@ -297,7 +297,7 @@ function renderCategory(levelId, catId) {
         onclick: () => {
           if (opensPage(item)) {
             // a times table, division table, skip-counting or facts card opens its own page
-            speak(item.name);
+            if (!item.chart) speak(item.name); // reference charts are look-only, no voice
             location.hash = `#/k/${level.id}/c/${encodeURIComponent(cat.id)}/t/${encodeURIComponent(item.id)}`;
             return;
           }
@@ -518,9 +518,26 @@ function renderFacts(level, cat, item) {
   listPage(level, cat, item, el("div", { class: "table-actions" }, reader.button), el("div", { class: "times-table" }, rows));
 }
 
+// ---------- reference charts ----------
+
+// A reference chart page: a plain table to look at (no voice).
+// In the catalog: "chart": { "head": ["Fraction", …], "rows": [["1/2", "0.5", "50%"], …], "note": "optional line under the table" }
+function renderChart(level, cat, item) {
+  const { head = [], rows = [], note } = item.chart;
+  // tables with sentences in them (rules, formulas) get smaller, left-aligned text
+  const wordy = rows.some((r) => r.some((c) => c.length > 14));
+  const table = el(
+    "table",
+    { class: wordy ? "chart chart-wordy" : "chart" },
+    el("thead", {}, el("tr", {}, head.map((h) => el("th", {}, h)))),
+    el("tbody", {}, rows.map((r) => el("tr", {}, r.map((c) => el("td", {}, c)))))
+  );
+  listPage(level, cat, item, el("div", { class: "times-table chart-card" }, table, note ? el("p", { class: "chart-note" }, note) : ""));
+}
+
 // Cards that open their own page instead of just saying their name.
 function opensPage(item) {
-  return Boolean(item.table || item.divide || item.skip || item.facts);
+  return Boolean(item.table || item.divide || item.skip || item.facts || item.chart);
 }
 
 // #/k/<class>/c/<category>/t/<card>: a times table, division table, skip-counting or facts page.
@@ -535,6 +552,7 @@ function renderCardPage(levelId, catId, itemId) {
   if (item.table) renderTable(level, cat, item);
   else if (item.divide) renderDivide(level, cat, item);
   else if (item.skip) renderSkip(level, cat, item);
+  else if (item.chart) renderChart(level, cat, item);
   else renderFacts(level, cat, item);
 }
 

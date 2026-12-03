@@ -594,3 +594,18 @@ body.busy .admin button, body.busy button { pointer-events: none; opacity: 0.6; 
 .skip-bubble:active { transform: scale(0.94); }
 .skip-bubble:focus-visible { outline: 4px solid #2e86ab; outline-offset: 3px; }
 .skip-bubble.playing { transform: scale(1.15); box-shadow: 0 0 0 6px #fff1c2, 0 8px 18px rgba(0, 0, 0, 0.2); }
+
+/* reference charts: a plain table to look at */
+.chart-card { max-width: 620px; }
+.chart { width: 100%; border-collapse: collapse; font-family: "Chewy", "Nunito", cursive; color: #3a2e2a; border: 3px solid #2e86ab; }
+.chart th { font-size: clamp(1.1rem, 4vw, 1.5rem); color: #fff; background: #2e86ab; padding: 10px 8px; border-left: 2px solid #fff; }
+.chart th:first-child { border-left: none; }
+.chart td { font-size: clamp(1.4rem, 5vw, 2rem); text-align: center; padding: 10px 8px; line-height: 1.1; border-top: 2px solid #d8c7ad; border-left: 2px solid #d8c7ad; }
+.chart td:first-child { border-left: none; color: #e4572e; }
+.chart tbody tr:nth-child(even) td { background: #fdf6ec; }
+.chart td:nth-child(2) { color: #2e86ab; }
+.chart td:nth-child(3) { color: #3c9a3c; }
+.chart td:nth-child(2):last-child { color: #3c9a3c; }
+.chart-wordy td { font-size: clamp(1.1rem, 3.8vw, 1.45rem); }
+.chart-wordy td:not(:first-child) { text-align: left; padding-left: 14px; }
+.chart-note { margin: 12px 4px 0; font-family: "Chewy", "Nunito", cursive; font-size: clamp(1.05rem, 3.6vw, 1.3rem); color: #3a2e2a; text-align: center; line-height: 1.3; }
