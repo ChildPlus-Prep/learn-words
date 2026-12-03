@@ -321,7 +321,9 @@ function renderCategory(levelId, catId) {
           }
           if (opensPage(item)) {
             // a times table, division table, skip-counting or facts card opens its own page
-            speak(item.name); // every card says its name (look-only charts and posters stay silent inside)
+            // every card says its name (look-only charts and posters stay silent inside);
+            // a chart with an intro reads the intro instead, as soon as its page opens
+            if (!item.chart?.intro) speak(item.name);
             location.hash = `#/k/${level.id}/c/${encodeURIComponent(cat.id)}/t/${encodeURIComponent(item.id)}`;
             return;
           }
@@ -548,6 +550,7 @@ function renderFacts(level, cat, item) {
 // A reference chart page: a plain table to look at (no voice).
 // In the catalog: "chart": { "head": ["Fraction", …], "rows": [["1/2", "0.5", "50%"], …], "note": "optional line under the table", "voice": true to read rows aloud }
 function renderChart(level, cat, item) {
+  if (item.chart.groups) return renderGroupChart(level, cat, item);
   const { head = [], rows = [], note, voice } = item.chart;
   // tables with sentences in them (rules, formulas) get smaller, left-aligned text
   const wordy = rows.some((r) => r.some((c) => c.length > 14));
@@ -594,6 +597,77 @@ function renderChart(level, cat, item) {
     reader ? el("div", { class: "table-actions" }, reader.button) : "",
     el("div", { class: "times-table chart-card" }, table, note ? el("p", { class: "chart-note" }, note) : "")
   );
+}
+
+// Speech wants "Saint", not "St." (which can come out as "Street").
+const sayable = (text) => text.replace(/\bSt\. /g, "Saint ");
+
+// A row (or any element) that says `text` when tapped or picked with the keyboard.
+function makeSayable(node, text, reader) {
+  node.dataset.say = text;
+  node.classList.add("say-row");
+  node.tabIndex = 0;
+  node.setAttribute("role", "button");
+  node.setAttribute("aria-label", text);
+  const play = (e) => {
+    e.stopPropagation();
+    reader.reset();
+    stopAll();
+    setPlaying(node);
+    speak(text, () => {
+      if (playingTile === node) setPlaying(null);
+    });
+  };
+  node.addEventListener("click", play);
+  node.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      play(e);
+    }
+  });
+}
+
+// A chart grouped under headings that span their rows, with an intro read when the page opens:
+// "chart": { "intro": "…", "head": ["County", "Parish", "Capital"],
+//            "groups": [{ "name": "Cornwall", "rows": [["Hanover", "Lucea"], …] }, …] }
+// A row says "Hanover, capital Lucea"; a heading says just its name ("Cornwall").
+function renderGroupChart(level, cat, item) {
+  const { intro, head = [], groups = [] } = item.chart;
+  const parts = []; // everything "Read the whole table" reads, in order
+  const reader = readAllButton(parts, "Read the whole table", TABLE_PAUSE_MS);
+  const introBox = intro ? el("p", { class: "chart-intro" }, "🔊 ", intro) : null;
+  if (introBox) {
+    makeSayable(introBox, intro, reader);
+    parts.push(introBox);
+  }
+  const body = [];
+  groups.forEach((g, gi) => {
+    g.rows.forEach((r, ri) => {
+      const tr = el("tr", { class: `group-${gi % 3}${ri === 0 ? " group-start" : ""}` });
+      if (ri === 0) {
+        const th = el("td", { class: "group-name", rowspan: g.rows.length }, g.name);
+        makeSayable(th, sayable(g.name), reader);
+        tr.append(th);
+      }
+      tr.append(...r.map((c) => el("td", {}, c)));
+      makeSayable(tr, sayable(`${r[0]}, capital ${r[1]}`), reader);
+      parts.push(tr);
+      body.push(tr);
+    });
+  });
+  const table = el(
+    "table",
+    { class: "chart chart-groups" },
+    el("thead", {}, el("tr", {}, head.map((h) => el("th", {}, h)))),
+    el("tbody", {}, body)
+  );
+  listPage(level, cat, item, el("div", { class: "table-actions" }, reader.button), el("div", { class: "times-table chart-card" }, introBox || "", table));
+  if (intro) {
+    setPlaying(introBox);
+    speak(intro, () => {
+      if (playingTile === introBox) setPlaying(null);
+    });
+  }
 }
 
 // ---------- posters to look at ----------

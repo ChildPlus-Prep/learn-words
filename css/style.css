@@ -617,3 +617,18 @@ body.busy .admin button, body.busy button { pointer-events: none; opacity: 0.6; 
 .chart .say-row:focus-visible { outline: 4px solid #2e86ab; outline-offset: -4px; }
 .chart .say-row.playing td { background: #fff1c2; }
 h1.say-title { cursor: pointer; }
+
+/* grouped chart (County | Parish | Capital) */
+.chart-intro { margin: 0 0 14px; padding: 12px 14px; border-radius: 16px; background: #fff1c2; font-family: "Chewy", "Nunito", cursive; font-size: clamp(1.15rem, 4vw, 1.5rem); line-height: 1.3; text-align: center; color: #3a2e2a; cursor: pointer; }
+.chart-intro.playing { background: #ffe08a; }
+.chart-groups td { font-size: clamp(1.15rem, 4vw, 1.6rem); }
+.chart-groups td.group-name { color: #fff; font-size: clamp(1.1rem, 3.8vw, 1.5rem); vertical-align: middle; }
+.chart-groups .group-0 td.group-name { background: #3c9a3c; }
+.chart-groups .group-1 td.group-name { background: #e4572e; }
+.chart-groups .group-2 td.group-name { background: #2e86ab; }
+.chart-groups td.group-name.playing { filter: brightness(1.15); outline: 4px solid #f6ae2d; outline-offset: -4px; }
+.chart-groups tr.group-start td { border-top: 4px solid #2e86ab; }
+.chart.chart-groups tbody tr td:nth-last-child(2) { color: #e4572e; }
+.chart.chart-groups tbody tr td:last-child { color: #3c9a3c; }
+.chart-groups tbody tr:nth-child(even) td:not(.group-name) { background: #fdf6ec; }
+.chart-groups tbody tr.playing td:not(.group-name) { background: #fff1c2; }

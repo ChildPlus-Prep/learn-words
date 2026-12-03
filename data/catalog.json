@@ -3474,77 +3474,10 @@
           "id": "fractions-decimals-percentages",
           "name": "Fractions, Decimals & Percentages",
           "emoji": "½",
-          "chart": {
-            "head": [
-              "Fraction",
-              "Decimal",
-              "Percentage"
-            ],
-            "rows": [
-              [
-                "1/2",
-                "0.5",
-                "50%"
-              ],
-              [
-                "1/4",
-                "0.25",
-                "25%"
-              ],
-              [
-                "3/4",
-                "0.75",
-                "75%"
-              ],
-              [
-                "1/5",
-                "0.2",
-                "20%"
-              ],
-              [
-                "2/5",
-                "0.4",
-                "40%"
-              ],
-              [
-                "3/5",
-                "0.6",
-                "60%"
-              ],
-              [
-                "4/5",
-                "0.8",
-                "80%"
-              ],
-              [
-                "1/10",
-                "0.1",
-                "10%"
-              ],
-              [
-                "1/8",
-                "0.125",
-                "12.5%"
-              ],
-              [
-                "3/8",
-                "0.375",
-                "37.5%"
-              ],
-              [
-                "5/8",
-                "0.625",
-                "62.5%"
-              ],
-              [
-                "7/8",
-                "0.875",
-                "87.5%"
-              ]
-            ]
-          },
           "level": "g5",
-          "until": "indefinite"
+          "until": "indefinite",
+          "image": "media/reference-cards/fractions-decimals-percentages-mx82ax7d.jpg",
+          "view": true
         },
         {
           "id": "measurement-conversions",
@@ -4649,6 +4582,94 @@
       "name": "Social Studies",
       "emoji": "🗺️",
       "items": [
+        {
+          "id": "parishes-and-capitals",
+          "name": "Parishes and Capitals",
+          "emoji": "🏝️",
+          "chart": {
+            "intro": "Jamaica has 14 parishes divided into three counties: Cornwall, Middlesex and Surrey.",
+            "head": [
+              "County",
+              "Parish",
+              "Capital"
+            ],
+            "groups": [
+              {
+                "name": "Cornwall",
+                "rows": [
+                  [
+                    "Hanover",
+                    "Lucea"
+                  ],
+                  [
+                    "St. Elizabeth",
+                    "Black River"
+                  ],
+                  [
+                    "St. James",
+                    "Montego Bay"
+                  ],
+                  [
+                    "Trelawny",
+                    "Falmouth"
+                  ],
+                  [
+                    "Westmoreland",
+                    "Savanna-la-Mar"
+                  ]
+                ]
+              },
+              {
+                "name": "Middlesex",
+                "rows": [
+                  [
+                    "Clarendon",
+                    "May Pen"
+                  ],
+                  [
+                    "Manchester",
+                    "Mandeville"
+                  ],
+                  [
+                    "St. Ann",
+                    "St. Ann’s Bay"
+                  ],
+                  [
+                    "St. Catherine",
+                    "Spanish Town"
+                  ],
+                  [
+                    "St. Mary",
+                    "Port Maria"
+                  ]
+                ]
+              },
+              {
+                "name": "Surrey",
+                "rows": [
+                  [
+                    "Kingston",
+                    "Kingston"
+                  ],
+                  [
+                    "Portland",
+                    "Port Antonio"
+                  ],
+                  [
+                    "St. Andrew",
+                    "Half Way Tree"
+                  ],
+                  [
+                    "St. Thomas",
+                    "Morant Bay"
+                  ]
+                ]
+              }
+            ]
+          },
+          "level": "g5",
+          "until": "indefinite"
+        },
         {
           "id": "national-facts",
           "name": "National Facts",
