@@ -125,6 +125,7 @@ function longestWord(name) {
 }
 
 // Shortcut buttons under the title on deeper pages: "🏠 Home", the class, and the category.
+// Shortcut buttons: Home / class / category (and its parent category, if it has one).
 function crumbs(level, cat) {
   const go = (hash) => () => {
     stopAll();
@@ -135,8 +136,19 @@ function crumbs(level, cat) {
     { class: "crumbs", "aria-label": "Go back to" },
     el("button", { class: "crumb", type: "button", onclick: go("#/") }, "🏠 Home"),
     el("button", { class: "crumb", type: "button", onclick: go(`#/k/${level.id}`) }, level.name),
-    cat ? el("button", { class: "crumb", type: "button", onclick: go(`#/k/${level.id}/c/${encodeURIComponent(cat.id)}`) }, cat.name) : null
+    ...catTrail(cat).map((c) => el("button", { class: "crumb", type: "button", onclick: go(`#/k/${level.id}/c/${encodeURIComponent(c.id)}`) }, c.name))
   );
+}
+
+// A category kept inside another one ("parent": "language-arts") is reached from that category.
+function parentOf(cat) {
+  return cat?.parent ? catalog.categories.find((c) => c.id === cat.parent) : null;
+}
+
+function catTrail(cat) {
+  if (!cat) return [];
+  const parent = parentOf(cat);
+  return parent ? [parent, cat] : [cat];
 }
 
 function backButton(hash) {
@@ -247,7 +259,7 @@ function renderClass(levelId) {
 
   const grid = el("div", { class: "grid" });
   for (const cat of catalog.categories) {
-    if (!visibleIn(cat, level.id)) continue;
+    if (!visibleIn(cat, level.id) || cat.parent) continue; // inner categories show inside their parent
     const items = (cat.items || []).filter((item) => visibleIn(item, level.id));
     if (!items.length) continue;
     const first = items[0];
@@ -296,6 +308,12 @@ function renderCategory(levelId, catId) {
         class: "tile",
         "aria-label": item.name,
         onclick: () => {
+          if (item.opensCategory) {
+            // a card that opens a category kept inside this one (e.g. Parts of Speech in Language Arts)
+            speak(item.name);
+            location.hash = `#/k/${level.id}/c/${encodeURIComponent(item.opensCategory)}`;
+            return;
+          }
           if (opensPage(item)) {
             // a times table, division table, skip-counting or facts card opens its own page
             if (!(item.chart && !item.chart.voice) && !item.view) speak(item.name); // look-only charts and posters have no voice
@@ -347,8 +365,9 @@ function renderCategory(levelId, catId) {
   }
 
   app.replaceChildren(
-    el("header", { class: "top" }, backButton(`#/k/${level.id}`), el("h1", {}, cat.name)),
-    crumbs(level),
+    // an inner category goes back to its parent category
+    el("header", { class: "top" }, backButton(parentOf(cat) ? `#/k/${level.id}/c/${encodeURIComponent(cat.parent)}` : `#/k/${level.id}`), el("h1", {}, cat.name)),
+    crumbs(level, parentOf(cat)),
     grid.children.length ? grid : el("p", { class: "empty" }, "No pictures here yet.")
   );
 }

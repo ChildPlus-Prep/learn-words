@@ -4395,13 +4395,23 @@
           "level": "g3",
           "until": "indefinite"
         }
-      ]
+      ],
+      "parent": "language-arts"
     },
     {
       "id": "language-arts",
       "name": "Language Arts",
       "emoji": "📚",
       "items": [
+        {
+          "id": "parts-of-speech",
+          "name": "Parts of Speech",
+          "emoji": "🗣️",
+          "image": "media/parts-of-speech/cover-mx7wnsk3.jpg",
+          "opensCategory": "parts-of-speech",
+          "level": "g3",
+          "until": "indefinite"
+        },
         {
           "id": "word-part-clues",
           "name": "Word Part Clues",
@@ -4533,9 +4543,106 @@
           "until": "indefinite"
         }
       ],
-      "level": "g5",
+      "level": "g3",
       "until": "indefinite",
       "useEmoji": true
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "emoji": "🔬",
+      "items": [
+        {
+          "id": "science-facts",
+          "name": "Science Facts",
+          "emoji": "🧪",
+          "chart": {
+            "head": [
+              "Term",
+              "Fact"
+            ],
+            "rows": [
+              [
+                "Heart",
+                "Pumps blood around the body."
+              ],
+              [
+                "Lungs",
+                "Exchange oxygen and carbon dioxide."
+              ],
+              [
+                "Brain",
+                "Controls and coordinates body activities."
+              ],
+              [
+                "Kidneys",
+                "Filter blood and remove wastes."
+              ],
+              [
+                "Roots",
+                "Absorb water and minerals and anchor plants."
+              ],
+              [
+                "Chlorophyll",
+                "Pigment that absorbs light for photosynthesis."
+              ],
+              [
+                "Gravity",
+                "Attraction between objects with mass."
+              ],
+              [
+                "Friction",
+                "Opposes relative motion between surfaces."
+              ],
+              [
+                "Evaporation",
+                "Liquid changes to gas at its surface."
+              ],
+              [
+                "Condensation",
+                "Gas changes to liquid."
+              ],
+              [
+                "Melting",
+                "Solid changes to liquid."
+              ],
+              [
+                "Freezing",
+                "Liquid changes to solid."
+              ],
+              [
+                "Herbivore",
+                "Animal that eats plants."
+              ],
+              [
+                "Carnivore",
+                "Animal that eats other animals."
+              ],
+              [
+                "Omnivore",
+                "Animal that eats plants and animals."
+              ],
+              [
+                "Producer",
+                "Organism that makes its own food."
+              ],
+              [
+                "Consumer",
+                "Obtains food from other organisms."
+              ],
+              [
+                "Decomposer",
+                "Breaks down dead organic matter."
+              ]
+            ],
+            "voice": true
+          },
+          "level": "g5",
+          "until": "indefinite"
+        }
+      ],
+      "level": "g5",
+      "until": "indefinite"
     },
     {
       "id": "sea-animals",
