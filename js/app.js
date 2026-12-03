@@ -155,32 +155,32 @@ let greeted = false; // only once, when the website is first opened
 function greetOnce() {
   if (greeted || !("speechSynthesis" in window)) return;
   greeted = true;
+  let started = false;
+  const onHome = () => !location.hash || location.hash === "#/";
   const say = () => {
-    if (location.hash && location.hash !== "#/") return; // already left the home page
+    if (started || !onHome()) return;
     const u = new SpeechSynthesisUtterance(GREETING);
     u.lang = "en-US";
     u.rate = 0.85;
     u.pitch = 1.1;
-    speechSynthesis.cancel();
+    u.addEventListener("start", () => (started = true));
+    // Chrome can drop speech asked for straight after cancel(), so only cancel when needed
+    if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
     speechSynthesis.speak(u);
-    return u;
+    // if the browser swallowed it, try once more
+    setTimeout(() => {
+      if (!started && !speechSynthesis.speaking && !speechSynthesis.pending && onHome()) speechSynthesis.speak(u);
+    }, 400);
   };
-  const u = say();
-  if (!u) return;
-  let started = false;
-  u.addEventListener("start", () => (started = true));
-  setTimeout(() => {
-    if (started || speechSynthesis.speaking) return;
-    speechSynthesis.cancel();
-    const onFirstTap = (e) => {
-      window.removeEventListener("pointerdown", onFirstTap, true);
-      window.removeEventListener("keydown", onFirstTap, true);
-      if (e.target.closest?.("button, a")) return; // they picked something already
-      say();
-    };
-    window.addEventListener("pointerdown", onFirstTap, true);
-    window.addEventListener("keydown", onFirstTap, true);
-  }, 1200);
+  // Listen for the first tap straight away, so an early click is not lost
+  const events = ["pointerdown", "keydown", "touchend"];
+  const onFirstTap = (e) => {
+    events.forEach((t) => window.removeEventListener(t, onFirstTap, true));
+    if (started || e.target.closest?.("button, a")) return; // already talking, or they picked something
+    say();
+  };
+  events.forEach((t) => window.addEventListener(t, onFirstTap, true));
+  say(); // works straight away where the browser allows it
 }
 
 function renderHome() {
