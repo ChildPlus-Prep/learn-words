@@ -196,8 +196,17 @@ function draw() {
   ctx.globalAlpha = 1;
 }
 
+// Only on the home page and the class pages (like "Grade 3"). Deeper pages
+// (a category, a times table, facts…) have no floating icons, so they don't distract.
+function onCalmPage() {
+  const hash = location.hash;
+  return !/^#\/k\/[^/]+\/./.test(hash);
+}
+
+let running = false;
 let last = 0;
 function loop(now) {
+  if (!running) return;
   // cap at 3 frames so coming back to the tab doesn't make them jump
   const f = last ? Math.min((now - last) / (1000 / 60), 3) : 1;
   last = now;
@@ -213,10 +222,24 @@ document.addEventListener("visibilitychange", () => {
 window.addEventListener("resize", resize);
 resize();
 
+function updateVisibility() {
+  const show = onCalmPage();
+  canvas.style.display = show ? "" : "none";
+  if (show && !reduceMotion && !running) {
+    running = true;
+    last = 0;
+    requestAnimationFrame(loop);
+  } else if (!show) {
+    running = false; // stop drawing while hidden
+  }
+  if (show && reduceMotion) draw();
+}
+
 if (!reduceMotion) {
   window.addEventListener("pointermove", onPointerMove, { passive: true });
   window.addEventListener("pointerdown", onPointerMove, { passive: true });
   document.addEventListener("pointerleave", onPointerLeave);
   window.addEventListener("blur", onPointerLeave);
-  requestAnimationFrame(loop);
 }
+window.addEventListener("hashchange", updateVisibility);
+updateVisibility();
