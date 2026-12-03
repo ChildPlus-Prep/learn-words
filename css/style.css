@@ -391,6 +391,7 @@ body.kids::before {
   position: relative;
   transition: background 0.15s ease, transform 0.15s ease;
 }
+.divide-row { grid-template-columns: 1.8em 1em 1.4em 1em 1.4em; } /* the first number goes up to 144 */
 .times-row:nth-child(odd) { background: #fdf6ec; }
 .times-row:active { transform: scale(0.98); }
 .times-row:focus-visible { outline: 4px solid #2e86ab; outline-offset: 2px; }

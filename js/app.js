@@ -296,7 +296,7 @@ function renderCategory(levelId, catId) {
         "aria-label": item.name,
         onclick: () => {
           if (opensPage(item)) {
-            // a times table, skip-counting or facts card opens its own page
+            // a times table, division table, skip-counting or facts card opens its own page
             speak(item.name);
             location.hash = `#/k/${level.id}/c/${encodeURIComponent(cat.id)}/t/${encodeURIComponent(item.id)}`;
             return;
@@ -448,6 +448,31 @@ function renderTable(level, cat, item) {
   listPage(level, cat, item, el("div", { class: "table-actions" }, reader.button), el("div", { class: "times-table" }, rows));
 }
 
+// ---------- division tables ----------
+
+// A division table page: rows like "24 ÷ 2 = 12" (the times table turned around).
+// Tapping a row says "24 divided by 2 equals 12". In the catalog: "divide": 2
+function renderDivide(level, cat, item) {
+  const n = Number(item.divide);
+  const rows = [];
+  const reader = readAllButton(rows, "Read the whole table", TABLE_PAUSE_MS);
+  for (let i = 1; i <= TABLE_UP_TO; i++) {
+    rows.push(
+      sayRow(
+        "times-row divide-row",
+        `${n * i} divided by ${n} equals ${i}`,
+        reader,
+        el("span", { class: "t-n" }, String(n * i)),
+        el("span", { class: "t-op", "aria-hidden": "true" }, "÷"),
+        el("span", { class: "t-i" }, String(n)),
+        el("span", { class: "t-op", "aria-hidden": "true" }, "="),
+        el("span", { class: "t-ans" }, String(i))
+      )
+    );
+  }
+  listPage(level, cat, item, el("div", { class: "table-actions" }, reader.button), el("div", { class: "times-table" }, rows));
+}
+
 // ---------- skip counting ----------
 
 const SKIP_PAUSE_MS = 350; // gap between numbers when counting along
@@ -495,10 +520,10 @@ function renderFacts(level, cat, item) {
 
 // Cards that open their own page instead of just saying their name.
 function opensPage(item) {
-  return Boolean(item.table || item.skip || item.facts);
+  return Boolean(item.table || item.divide || item.skip || item.facts);
 }
 
-// #/k/<class>/c/<category>/t/<card>: a times table, skip-counting or facts page.
+// #/k/<class>/c/<category>/t/<card>: a times table, division table, skip-counting or facts page.
 function renderCardPage(levelId, catId, itemId) {
   const level = LEVELS.find((l) => l.id === levelId);
   const cat = catalog.categories.find((c) => c.id === catId);
@@ -508,6 +533,7 @@ function renderCardPage(levelId, catId, itemId) {
     return;
   }
   if (item.table) renderTable(level, cat, item);
+  else if (item.divide) renderDivide(level, cat, item);
   else if (item.skip) renderSkip(level, cat, item);
   else renderFacts(level, cat, item);
 }

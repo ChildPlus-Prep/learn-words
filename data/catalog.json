@@ -3359,6 +3359,111 @@
       ]
     },
     {
+      "id": "division",
+      "name": "Division Tables",
+      "emoji": "➗",
+      "level": "g5",
+      "until": "indefinite",
+      "items": [
+        {
+          "id": "divide-1",
+          "name": "Divide by 1",
+          "emoji": "÷1",
+          "divide": 1,
+          "level": "g5",
+          "until": "indefinite"
+        },
+        {
+          "id": "divide-2",
+          "name": "Divide by 2",
+          "emoji": "÷2",
+          "divide": 2,
+          "level": "g5",
+          "until": "indefinite"
+        },
+        {
+          "id": "divide-3",
+          "name": "Divide by 3",
+          "emoji": "÷3",
+          "divide": 3,
+          "level": "g5",
+          "until": "indefinite"
+        },
+        {
+          "id": "divide-4",
+          "name": "Divide by 4",
+          "emoji": "÷4",
+          "divide": 4,
+          "level": "g5",
+          "until": "indefinite"
+        },
+        {
+          "id": "divide-5",
+          "name": "Divide by 5",
+          "emoji": "÷5",
+          "divide": 5,
+          "level": "g5",
+          "until": "indefinite"
+        },
+        {
+          "id": "divide-6",
+          "name": "Divide by 6",
+          "emoji": "÷6",
+          "divide": 6,
+          "level": "g5",
+          "until": "indefinite"
+        },
+        {
+          "id": "divide-7",
+          "name": "Divide by 7",
+          "emoji": "÷7",
+          "divide": 7,
+          "level": "g5",
+          "until": "indefinite"
+        },
+        {
+          "id": "divide-8",
+          "name": "Divide by 8",
+          "emoji": "÷8",
+          "divide": 8,
+          "level": "g5",
+          "until": "indefinite"
+        },
+        {
+          "id": "divide-9",
+          "name": "Divide by 9",
+          "emoji": "÷9",
+          "divide": 9,
+          "level": "g5",
+          "until": "indefinite"
+        },
+        {
+          "id": "divide-10",
+          "name": "Divide by 10",
+          "emoji": "÷10",
+          "divide": 10,
+          "level": "g5",
+          "until": "indefinite"
+        },
+        {
+          "id": "divide-11",
+          "name": "Divide by 11",
+          "emoji": "÷11",
+          "divide": 11,
+          "level": "g5",
+          "until": "indefinite"
+        },
+        {
+          "id": "divide-12",
+          "name": "Divide by 12",
+          "emoji": "÷12",
+          "divide": 12,
+          "level": "g5",
+          "until": "indefinite"
+        }
+      ]
+    },
+    {
       "id": "skip-counting",
       "name": "Skip Counting",
       "emoji": "🦘",
