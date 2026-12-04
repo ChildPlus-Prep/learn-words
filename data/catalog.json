@@ -4572,6 +4572,24 @@
           },
           "level": "g5",
           "until": "indefinite"
+        },
+        {
+          "id": "water-cycle",
+          "name": "The Water Cycle",
+          "emoji": "💧",
+          "image": "media/science/water-cycle-mx9hzc1u.jpg",
+          "view": true,
+          "level": "g6",
+          "until": "indefinite"
+        },
+        {
+          "id": "digestive-system",
+          "name": "Digestive System",
+          "emoji": "🍎",
+          "image": "media/science/digestive-system-mx9hzc1u.jpg",
+          "view": true,
+          "level": "g6",
+          "until": "indefinite"
         }
       ],
       "level": "g5",
