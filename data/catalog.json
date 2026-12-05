@@ -3698,6 +3698,15 @@
           "view": true,
           "level": "g5",
           "until": "indefinite"
+        },
+        {
+          "id": "24-hour-clock",
+          "name": "The 24-Hour Clock",
+          "emoji": "🕰️",
+          "image": "media/reference-cards/24-hour-clock-mx9tsd5o.jpg",
+          "view": true,
+          "level": "g6",
+          "until": "indefinite"
         }
       ]
     },
@@ -4482,6 +4491,24 @@
             "voice": true
           },
           "level": "g5",
+          "until": "indefinite"
+        },
+        {
+          "id": "figurative-language",
+          "name": "Figurative Language",
+          "emoji": "🎭",
+          "image": "media/language-arts/figurative-language-mx9tsd5o.jpg",
+          "view": true,
+          "level": "g6",
+          "until": "indefinite"
+        },
+        {
+          "id": "similes",
+          "name": "Similes",
+          "emoji": "🦁",
+          "image": "media/language-arts/similes-mx9tsd5o.jpg",
+          "view": true,
+          "level": "g6",
           "until": "indefinite"
         }
       ],
