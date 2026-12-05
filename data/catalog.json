@@ -3689,6 +3689,15 @@
           "view": true,
           "level": "g5",
           "until": "indefinite"
+        },
+        {
+          "id": "telling-the-time",
+          "name": "Telling the Time",
+          "emoji": "🕒",
+          "image": "media/reference-cards/telling-the-time-mx9to44v.jpg",
+          "view": true,
+          "level": "g5",
+          "until": "indefinite"
         }
       ]
     },
