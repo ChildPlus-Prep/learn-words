@@ -3694,7 +3694,7 @@
           "id": "telling-the-time",
           "name": "Telling the Time",
           "emoji": "🕒",
-          "image": "media/reference-cards/telling-the-time-mx9to44v.jpg",
+          "image": "media/reference-cards/telling-the-time-mxbgj1cc.jpg",
           "view": true,
           "level": "g5",
           "until": "indefinite"
@@ -3703,7 +3703,25 @@
           "id": "24-hour-clock",
           "name": "The 24-Hour Clock",
           "emoji": "🕰️",
-          "image": "media/reference-cards/24-hour-clock-mx9tsd5o.jpg",
+          "image": "media/reference-cards/24-hour-clock-mxbgj1cc.jpg",
+          "view": true,
+          "level": "g6",
+          "until": "indefinite"
+        },
+        {
+          "id": "calculating-perimeter",
+          "name": "Calculating Perimeter",
+          "emoji": "📏",
+          "image": "media/reference-cards/calculating-perimeter-mxbgj1cc.jpg",
+          "view": true,
+          "level": "g6",
+          "until": "indefinite"
+        },
+        {
+          "id": "place-value",
+          "name": "Place Value",
+          "emoji": "🔢",
+          "image": "media/reference-cards/place-value-mxbgj1cc.jpg",
           "view": true,
           "level": "g6",
           "until": "indefinite"
@@ -4497,7 +4515,7 @@
           "id": "figurative-language",
           "name": "Figurative Language",
           "emoji": "🎭",
-          "image": "media/language-arts/figurative-language-mx9tsd5o.jpg",
+          "image": "media/language-arts/figurative-language-mxbgj1cc.jpg",
           "view": true,
           "level": "g6",
           "until": "indefinite"
@@ -4506,7 +4524,34 @@
           "id": "similes",
           "name": "Similes",
           "emoji": "🦁",
-          "image": "media/language-arts/similes-mx9tsd5o.jpg",
+          "image": "media/language-arts/similes-mxbgj1cc.jpg",
+          "view": true,
+          "level": "g6",
+          "until": "indefinite"
+        },
+        {
+          "id": "alphabetical-order",
+          "name": "Alphabetical Order",
+          "emoji": "🔤",
+          "image": "media/language-arts/alphabetical-order-mxbgj1cc.jpg",
+          "view": true,
+          "level": "g6",
+          "until": "indefinite"
+        },
+        {
+          "id": "analogies",
+          "name": "Analogies",
+          "emoji": "🐑",
+          "image": "media/language-arts/analogies-mxbgj1cc.jpg",
+          "view": true,
+          "level": "g6",
+          "until": "indefinite"
+        },
+        {
+          "id": "synonyms-and-antonyms",
+          "name": "Synonyms and Antonyms",
+          "emoji": "↔️",
+          "image": "media/language-arts/synonyms-and-antonyms-mxbgj1cc.jpg",
           "view": true,
           "level": "g6",
           "until": "indefinite"
@@ -4623,6 +4668,15 @@
           "name": "Digestive System",
           "emoji": "🍎",
           "image": "media/science/digestive-system-mx9i7aeb.jpg",
+          "view": true,
+          "level": "g6",
+          "until": "indefinite"
+        },
+        {
+          "id": "skeleton-chart",
+          "name": "The Skeleton Chart",
+          "emoji": "🦴",
+          "image": "media/science/skeleton-chart-mxbgj1cc.jpg",
           "view": true,
           "level": "g6",
           "until": "indefinite"
