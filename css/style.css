@@ -632,3 +632,17 @@ h1.say-title { cursor: pointer; }
 .chart.chart-groups tbody tr td:last-child { color: #3c9a3c; }
 .chart-groups tbody tr:nth-child(even) td:not(.group-name) { background: #fdf6ec; }
 .chart-groups tbody tr.playing td:not(.group-name) { background: #fff1c2; }
+
+/* several titled tables on one page (e.g. Science Facts) */
+.chart-section + .chart-section { margin-top: 22px; }
+.chart-section-title { margin: 0 0 8px; padding: 8px 14px; border-radius: 14px; color: #fff; font-family: "Chewy", "Nunito", cursive; font-size: clamp(1.25rem, 4.5vw, 1.7rem); font-weight: normal; text-align: center; }
+.chart-section-title.say-row { cursor: pointer; }
+.chart-section-title.playing { outline: 4px solid #f6ae2d; outline-offset: 2px; }
+.section-0 { background: #e4572e; }
+.section-1 { background: #3c9a3c; }
+.section-2 { background: #8e44ad; }
+.section-3 { background: #2e86ab; }
+.section-4 { background: #d4881a; }
+.section-5 { background: #16a085; }
+.chart-section .chart { table-layout: fixed; }
+.chart-section .chart th:first-child { width: 34%; }

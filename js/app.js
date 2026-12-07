@@ -551,6 +551,7 @@ function renderFacts(level, cat, item) {
 // In the catalog: "chart": { "head": ["Fraction", …], "rows": [["1/2", "0.5", "50%"], …], "note": "optional line under the table", "voice": true to read rows aloud }
 function renderChart(level, cat, item) {
   if (item.chart.groups) return renderGroupChart(level, cat, item);
+  if (item.chart.sections) return renderSectionChart(level, cat, item);
   const { head = [], rows = [], note, voice } = item.chart;
   // tables with sentences in them (rules, formulas) get smaller, left-aligned text
   const wordy = rows.some((r) => r.some((c) => c.length > 14));
@@ -668,6 +669,51 @@ function renderGroupChart(level, cat, item) {
       if (playingTile === introBox) setPlaying(null);
     });
   }
+}
+
+// Several small tables on one page, each under its own title:
+// "chart": { "head": ["Term", "Fact"], "voice": true,
+//            "sections": [{ "title": "Human Body", "rows": [["Heart", "Pumps blood around the body."], …] }, …] }
+// With voice, a title says itself, a row says "Heart, Pumps blood…", and
+// "Read the whole table" reads each title followed by its rows.
+function renderSectionChart(level, cat, item) {
+  const { head = [], sections = [], voice } = item.chart;
+  const parts = [];
+  const reader = voice ? readAllButton(parts, "Read the whole table", TABLE_PAUSE_MS) : null;
+  const blocks = sections.map((sec, si) => {
+    const title = el("h2", { class: `chart-section-title section-${si % 6}` }, sec.title);
+    if (voice) {
+      makeSayable(title, sec.title, reader);
+      parts.push(title);
+    }
+    const trs = sec.rows.map((r) => {
+      const tr = el("tr", {}, r.map((c) => el("td", {}, c)));
+      if (voice) {
+        makeSayable(tr, sayable(r.join(", ")), reader);
+        parts.push(tr);
+      }
+      return tr;
+    });
+    const wordy = sec.rows.some((r) => r.some((c) => c.length > 14));
+    return el(
+      "section",
+      { class: "chart-section" },
+      title,
+      el(
+        "table",
+        { class: wordy ? "chart chart-wordy" : "chart" },
+        el("thead", {}, el("tr", {}, head.map((h) => el("th", {}, h)))),
+        el("tbody", {}, trs)
+      )
+    );
+  });
+  listPage(
+    level,
+    cat,
+    item,
+    reader ? el("div", { class: "table-actions" }, reader.button) : "",
+    el("div", { class: "times-table chart-card" }, blocks)
+  );
 }
 
 // ---------- posters to look at ----------
