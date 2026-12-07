@@ -4,7 +4,7 @@
   "preschool": [
     { "n": 1, "ask": "Tap the letter A.", "pictures": "alphabets", "choices": [ "C", "B", "A" ], "answer": "A" },
     { "n": 4, "ask": "Tap the colour red.", "pictures": "colors", "choices": [ "Red", "Green", "Blue" ], "answer": "Red" },
-    { "n": 6, "ask": "What colour is a banana?", "emoji": "🍌", "pictures": "colors", "choices": [ "Blue", "Yellow", "Red" ], "answer": "Yellow" },
+    { "n": 6, "ask": "What colour is a banana?", "image": "media/quiz/banana.svg", "emoji": "🍌", "pictures": "colors", "choices": [ "Blue", "Yellow", "Red" ], "answer": "Yellow" },
     { "n": 7, "ask": "Tap the number 3.", "pictures": "numbers", "choices": [ "3", "8", "5" ], "answer": "3" },
     { "n": 12, "ask": "Which shape is round?", "pictures": "shapes", "choices": [ "Triangle", "Square", "Circle" ], "answer": "Circle" }
   ]
