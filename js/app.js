@@ -2,9 +2,15 @@
 // Tapping a picture plays its sound, or says the word with the browser's voice.
 
 import { el, picture, LEVELS, visibleIn } from "./ui.js";
+import { makeQuiz, pickOne, speakable } from "./quiz.js";
 
 const app = document.getElementById("app");
 let catalog = null;
+let pickedQuestions = null; // data/quiz.json: hand-picked quiz questions for each class
+
+// "enabled": ["preschool", "k1"] in data/quiz.json opens the quiz for just those classes;
+// without it, every class has a quiz.
+const quizOpen = (levelId) => !Array.isArray(pickedQuestions?.enabled) || pickedQuestions.enabled.includes(levelId);
 let currentAudio = null;
 let playingTile = null;
 let playToken = 0; // goes up on every stop, so a waiting "say the word" step knows it was cancelled
@@ -290,9 +296,23 @@ function renderClass(levelId) {
     );
   }
 
+  const best = readBest(level.id);
   app.replaceChildren(
     el("header", { class: "top" }, backButton("#/"), pageTitle(level.name)),
-    grid.children.length ? grid : el("p", { class: "empty" }, "No pictures for this class yet.")
+    grid.children.length ? grid : el("p", { class: "empty" }, "No pictures for this class yet."),
+    // the quiz comes last: children explore every category first, then test themselves
+    grid.children.length && quizOpen(level.id)
+      ? el(
+          "div",
+          { class: "quiz-entry" },
+          el(
+            "button",
+            { class: "quiz-start", type: "button", onclick: () => (location.hash = `#/k/${level.id}/quiz`) },
+            "🎯 Quiz Time!",
+            best ? el("span", { class: "quiz-start-best" }, `Best: ${best}`) : null
+          )
+        )
+      : ""
   );
 }
 
@@ -732,6 +752,184 @@ function renderPoster(level, cat, item) {
   );
 }
 
+// ---------- smart quiz ----------
+
+// #/k/<class>/quiz: a round of questions made from what this class can see (see quiz.js).
+// A right answer on the first try scores a point; a wrong one says "try again" and
+// lets the child keep going, so every question ends on the right answer.
+
+const PRAISE = ["Well done!", "Great job!", "Super!", "You got it!", "Brilliant!", "Fantastic!"];
+const TRY_AGAIN = ["Try again!", "Oops! Try again.", "Not quite. Try again!"];
+const NEXT_QUESTION_MS = 500; // pause after the praise, before the next question
+const PRAISE_MAX_MS = 8000; // move on even if the device voice never says it has finished
+
+let quizRun = 0; // goes up whenever a quiz starts or the page changes, so old quiz timers know to stop
+let quizTimer = null;
+
+// The best score for each class is kept on this device only.
+const bestKey = (levelId) => `brainbooster.quiz.best.${levelId}`;
+function readBest(levelId) {
+  try {
+    return Number(localStorage.getItem(bestKey(levelId))) || 0;
+  } catch {
+    return 0;
+  }
+}
+function saveBest(levelId, score) {
+  try {
+    if (score > readBest(levelId)) localStorage.setItem(bestKey(levelId), String(score));
+  } catch {
+    /* private browsing: just don't keep it */
+  }
+}
+
+// A choice (or the question's picture) shows as a picture when it has one, when its
+// "picture" is a number or letter different from its name (like "7" for "Seven"),
+// or when it is a single letter ("A"), shown big like on the Alphabet page.
+const showsPicture = (c) => Boolean(c.image || (c.emoji && (c.emoji !== c.text || c.emoji.length <= 2)));
+
+// Says the question; for "listen" questions, then plays the word itself.
+function askAloud(q, button, lead = q.say) {
+  stopAll();
+  setPlaying(button);
+  const token = playToken;
+  speak(lead, () => {
+    if (token !== playToken) return; // another tap meanwhile
+    if (!q.word) return playingTile === button && setPlaying(null);
+    pauseTimer = setTimeout(() => {
+      if (token === playToken) playItem(q.word, button);
+    }, 250);
+  });
+}
+
+function renderQuiz(levelId) {
+  const level = LEVELS.find((l) => l.id === levelId);
+  if (!level || COMING_SOON.has(level.id) || !quizOpen(level.id)) {
+    location.hash = level ? `#/k/${level.id}` : "#/";
+    return;
+  }
+  const questions = makeQuiz(catalog, level.id, undefined, pickedQuestions);
+  if (!questions.length) {
+    location.hash = `#/k/${level.id}`;
+    return;
+  }
+  clearTimeout(quizTimer);
+  const run = ++quizRun;
+  const alive = () => run === quizRun;
+  let at = 0;
+  let score = 0;
+
+  const dots = questions.map(() => el("span", { class: "quiz-dot" }));
+  const counter = el("p", { class: "quiz-count" });
+  const stage = el("div", { class: "quiz-stage" });
+  app.replaceChildren(
+    el("header", { class: "top" }, backButton(`#/k/${level.id}`), pageTitle("Quiz Time")),
+    crumbs(level, null),
+    el("div", { class: "quiz-progress", "aria-hidden": "true" }, dots),
+    counter,
+    stage
+  );
+  show();
+
+  function show() {
+    const q = questions[at];
+    let firstTry = true;
+    let done = false;
+    counter.textContent = `Question ${at + 1} of ${questions.length}`;
+    dots[at].classList.add("now");
+
+    const hear = el("button", { class: "quiz-hear", type: "button", "aria-label": "Hear the question again", onclick: () => askAloud(q, hear) }, "🔊");
+    let prompt = null;
+    if (q.prompt && showsPicture(q.prompt)) {
+      // a number or letter ("27", "B", "3rd") needs less room than a photo
+      prompt = el("div", { class: q.prompt.image ? "pic quiz-prompt-pic" : "pic quiz-prompt-pic quiz-prompt-sym" }, picture(q.prompt.image, q.prompt.emoji, ""));
+    } else if (q.prompt) {
+      prompt = el("p", { class: `quiz-prompt-text${q.prompt.text.length > 28 ? " long" : ""}` }, q.prompt.text);
+    }
+
+    // pictures sit in one row; 3 words sit in a row, 4 words make a 2 × 2 block
+    const pics = q.choices.every(showsPicture);
+    const count = q.choices.length;
+    const cols = pics || count === 3 ? count : 2;
+    const grid = el("div", { class: pics ? "quiz-choices" : "quiz-choices text-choices", style: `--cols:${cols}` });
+    q.choices.forEach((c, i) => {
+      const face = showsPicture(c)
+        ? el("div", { class: "pic" }, picture(c.image, c.emoji, ""))
+        : el("span", { class: "quiz-choice-text", style: `--len:${longestWord(c.text)}` }, c.text);
+      const b = el("button", { class: "tile quiz-choice", type: "button", "aria-label": c.text, onclick: () => pick(b, i) }, face);
+      grid.append(b);
+    });
+
+    stage.replaceChildren(
+      el("div", { class: "quiz-card" }, el("div", { class: "quiz-ask" }, hear, el("p", { class: "quiz-question" }, q.ask)), prompt),
+      grid
+    );
+    askAloud(q, hear);
+
+    function pick(b, i) {
+      if (done || b.disabled) return;
+      if (i !== q.answer) {
+        firstTry = false;
+        b.disabled = true;
+        b.classList.add("wrong");
+        // "Try again!", then the word once more for listening questions
+        askAloud(q, hear, pickOne(TRY_AGAIN));
+        return;
+      }
+      done = true;
+      if (firstTry) score++;
+      dots[at].classList.remove("now");
+      dots[at].classList.add(firstTry ? "got" : "helped");
+      b.classList.add("right");
+      bounce(b);
+      for (const other of grid.children) if (other !== b) other.disabled = true;
+
+      let moved = false;
+      const next = () => {
+        if (moved || !alive()) return;
+        moved = true;
+        clearTimeout(quizTimer);
+        quizTimer = setTimeout(() => {
+          if (!alive()) return;
+          at++;
+          if (at < questions.length) show();
+          else finish();
+        }, NEXT_QUESTION_MS);
+      };
+      stopAll();
+      speak(`${pickOne(PRAISE)} ${q.explain ? speakable(q.explain) : ""}`, next);
+      quizTimer = setTimeout(next, PRAISE_MAX_MS);
+    }
+  }
+
+  function finish() {
+    saveBest(level.id, score);
+    const total = questions.length;
+    // 3 stars for nearly all right (13 of 15, or 5 of 5), 2 for most of them
+    const stars = score >= Math.ceil(total * 0.85) ? 3 : score >= Math.ceil(total * 0.6) ? 2 : 1;
+    const cheer = stars === 3 ? "Amazing!" : stars === 2 ? "Great job!" : "Good try!";
+    counter.textContent = "";
+    stage.replaceChildren(
+      el(
+        "div",
+        { class: "soon quiz-done" },
+        el("p", { class: "quiz-stars", "aria-label": `${stars} of 3 stars` }, [1, 2, 3].map((s) => el("span", { class: s <= stars ? "on" : "off" }, "⭐"))),
+        el("p", { class: "soon-title" }, cheer),
+        el("p", { class: "quiz-score" }, `You got ${score} out of ${total}!`),
+        el("p", { class: "quiz-best" }, `Best score: ${readBest(level.id)} out of ${total}`),
+        el(
+          "div",
+          { class: "quiz-actions" },
+          el("button", { class: "read-all", type: "button", onclick: () => { stopAll(); renderQuiz(level.id); window.scrollTo(0, 0); } }, "🔁 Play again"),
+          el("button", { class: "read-all quiz-back", type: "button", onclick: () => { stopAll(); location.hash = `#/k/${level.id}`; } }, `Back to ${level.name}`)
+        )
+      )
+    );
+    stopAll();
+    speak(`${cheer} You got ${score} out of ${total}!`);
+  }
+}
+
 // Cards that open their own page instead of just saying their name.
 function opensPage(item) {
   return Boolean(item.table || item.divide || item.skip || item.facts || item.chart || item.view);
@@ -757,12 +955,15 @@ function renderCardPage(levelId, catId, itemId) {
 function route() {
   // don't stopAll() here: tapping a tile says its name and then changes the page
   setPlaying(null);
+  quizRun++; // a quiz that was showing stops moving on to its next question
+  clearTimeout(quizTimer);
   const hash = location.hash;
   // the home page fills exactly one screen (see .on-home in style.css)
   document.body.classList.toggle("on-home", !/^#\/k\//.test(hash));
   let m;
   if ((m = hash.match(/^#\/k\/([^/]+)\/c\/([^/]+)\/t\/(.+)$/)))
     renderCardPage(decodeURIComponent(m[1]), decodeURIComponent(m[2]), decodeURIComponent(m[3]));
+  else if ((m = hash.match(/^#\/k\/([^/]+)\/quiz$/))) renderQuiz(decodeURIComponent(m[1]));
   else if ((m = hash.match(/^#\/k\/([^/]+)\/c\/(.+)$/))) renderCategory(decodeURIComponent(m[1]), decodeURIComponent(m[2]));
   else if ((m = hash.match(/^#\/k\/([^/]+)$/))) renderClass(decodeURIComponent(m[1]));
   else renderHome();
@@ -773,6 +974,10 @@ async function start() {
   try {
     catalog = await loadCatalog();
     catalog.categories ||= [];
+    // the hand-picked questions are optional: without them the quiz makes all its own
+    pickedQuestions = await fetch(`data/quiz.json?v=${Date.now()}`)
+      .then((res) => (res.ok ? res.json() : null))
+      .catch(() => null);
     window.addEventListener("hashchange", route);
     route();
   } catch (err) {
