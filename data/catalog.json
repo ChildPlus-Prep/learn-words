@@ -440,6 +440,7 @@
       "id": "colors",
       "name": "Colours",
       "emoji": "🎨",
+      "cover": "media/colors/cover-palette.svg",
       "level": "preschool",
       "until": "g1",
       "items": [
