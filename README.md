@@ -30,3 +30,6 @@ python3 -m http.server 8000
 ```
 
 (Opening `index.html` directly as a file won't work, because the page needs to fetch `catalog.json`.)
+
+
+----------------Made with love for little learners.----------------
