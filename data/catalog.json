@@ -1745,6 +1745,7 @@
       "id": "shapes",
       "name": "Shapes",
       "emoji": "🔷",
+      "cover": "media/shapes/cover-triangle.svg",
       "level": "preschool",
       "until": "g1",
       "items": [
