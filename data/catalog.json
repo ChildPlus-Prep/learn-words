@@ -1236,7 +1236,7 @@
       "emoji": "🔤",
       "spell": true,
       "level": "preschool",
-      "until": "indefinite",
+      "until": "g4",
       "items": [
         {
           "id": "one",
@@ -1817,7 +1817,7 @@
       "emoji": "🖐️",
       "cover": "media/body-parts/cover-mwtsc6si.webp",
       "level": "preschool",
-      "until": "indefinite",
+      "until": "g4",
       "items": [
         {
           "id": "head",
