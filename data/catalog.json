@@ -3539,47 +3539,72 @@
               "Concept",
               "Formula"
             ],
-            "rows": [
-              [
-                "Square perimeter",
-                "4 × side"
-              ],
-              [
-                "Rectangle perimeter",
-                "2 × (length + width)"
-              ],
-              [
-                "Square area",
-                "side × side"
-              ],
-              [
-                "Rectangle area",
-                "length × width"
-              ],
-              [
-                "Triangle area",
-                "½ × base × perpendicular height"
-              ],
-              [
-                "Cube volume",
-                "side × side × side"
-              ],
-              [
-                "Cuboid volume",
-                "length × width × height"
-              ],
-              [
-                "Mean",
-                "sum of values ÷ number of values"
-              ],
-              [
-                "Range",
-                "highest − lowest"
-              ],
-              [
-                "Percentage",
-                "(part ÷ whole) × 100%"
-              ]
+            "sections": [
+              {
+                "title": "Perimeter",
+                "rows": [
+                  [
+                    "Square perimeter",
+                    "4 × side"
+                  ],
+                  [
+                    "Rectangle perimeter",
+                    "2 × (length + width)"
+                  ]
+                ]
+              },
+              {
+                "title": "Area",
+                "rows": [
+                  [
+                    "Square area",
+                    "side × side"
+                  ],
+                  [
+                    "Rectangle area",
+                    "length × width"
+                  ],
+                  [
+                    "Triangle area",
+                    "½ × base × perpendicular height"
+                  ]
+                ]
+              },
+              {
+                "title": "Volume",
+                "rows": [
+                  [
+                    "Cube volume",
+                    "side × side × side"
+                  ],
+                  [
+                    "Cuboid volume",
+                    "length × width × height"
+                  ]
+                ]
+              },
+              {
+                "title": "Data",
+                "rows": [
+                  [
+                    "Mean",
+                    "sum of values ÷ number of values"
+                  ],
+                  [
+                    "Range",
+                    "highest − lowest"
+                  ]
+                ]
+              },
+              {
+                "title": "Percentages",
+                "rows": [
+                  [
+                    "Percentage",
+                    "(part ÷ whole) × 100%"
+                  ]
+                ]
+              }
             ]
           },
           "level": "g5",
