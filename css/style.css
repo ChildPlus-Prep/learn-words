@@ -580,6 +580,8 @@ body.on-home .class-name { font-size: min(17cqi, 44cqb, 4rem); }
 
 .quiz-prompt-pic { width: min(230px, 60vw); margin: 18px auto 0; }
 .quiz-prompt-pic.quiz-prompt-sym { aspect-ratio: 2 / 1; }
+/* photos (like the banana) get a wider box, so wide pictures aren't shrunk */
+.quiz-prompt-pic:not(.quiz-prompt-sym) { width: min(360px, 78vw); aspect-ratio: 16 / 10; }
 .quiz-prompt-text {
   margin: 18px 0 0;
   font-family: "Chewy", "Nunito", "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", cursive;
