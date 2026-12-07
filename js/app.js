@@ -136,18 +136,22 @@ function crumbs(level, cat) {
     { class: "crumbs", "aria-label": "Go back to" },
     el("button", { class: "crumb", type: "button", onclick: go("#/") }, "🏠 Home"),
     el("button", { class: "crumb", type: "button", onclick: go(`#/k/${level.id}`) }, level.name),
-    ...catTrail(cat).map((c) => el("button", { class: "crumb", type: "button", onclick: go(`#/k/${level.id}/c/${encodeURIComponent(c.id)}`) }, c.name))
+    ...catTrail(cat, level.id).map((c) => el("button", { class: "crumb", type: "button", onclick: go(`#/k/${level.id}/c/${encodeURIComponent(c.id)}`) }, c.name))
   );
 }
 
 // A category kept inside another one ("parent": "language-arts") is reached from that category.
-function parentOf(cat) {
-  return cat?.parent ? catalog.categories.find((c) => c.id === cat.parent) : null;
+// "parentFrom": "g4" keeps it inside its parent only from that class up; below that it has its own tile.
+function parentOf(cat, levelId) {
+  if (!cat?.parent) return null;
+  const at = (id) => LEVELS.findIndex((l) => l.id === id);
+  if (cat.parentFrom && at(levelId) < at(cat.parentFrom)) return null;
+  return catalog.categories.find((c) => c.id === cat.parent) || null;
 }
 
-function catTrail(cat) {
+function catTrail(cat, levelId) {
   if (!cat) return [];
-  const parent = parentOf(cat);
+  const parent = parentOf(cat, levelId);
   return parent ? [parent, cat] : [cat];
 }
 
@@ -264,7 +268,7 @@ function renderClass(levelId) {
 
   const grid = el("div", { class: "grid" });
   for (const cat of catalog.categories) {
-    if (!visibleIn(cat, level.id) || cat.parent) continue; // inner categories show inside their parent
+    if (!visibleIn(cat, level.id) || parentOf(cat, level.id)) continue; // inner categories show inside their parent
     const items = (cat.items || []).filter((item) => visibleIn(item, level.id));
     if (!items.length) continue;
     const first = items[0];
@@ -373,8 +377,8 @@ function renderCategory(levelId, catId) {
 
   app.replaceChildren(
     // an inner category goes back to its parent category
-    el("header", { class: "top" }, backButton(parentOf(cat) ? `#/k/${level.id}/c/${encodeURIComponent(cat.parent)}` : `#/k/${level.id}`), pageTitle(cat.name)),
-    crumbs(level, parentOf(cat)),
+    el("header", { class: "top" }, backButton(parentOf(cat, level.id) ? `#/k/${level.id}/c/${encodeURIComponent(cat.parent)}` : `#/k/${level.id}`), pageTitle(cat.name)),
+    crumbs(level, parentOf(cat, level.id)),
     grid.children.length ? grid : el("p", { class: "empty" }, "No pictures here yet.")
   );
 }

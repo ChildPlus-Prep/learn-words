@@ -3262,6 +3262,56 @@
       ]
     },
     {
+      "id": "mathematics",
+      "name": "Mathematics",
+      "emoji": "🧮",
+      "useEmoji": true,
+      "level": "g4",
+      "until": "indefinite",
+      "items": [
+        {
+          "id": "open-multiplication",
+          "name": "Multiplication Tables",
+          "emoji": "✖️",
+          "opensCategory": "multiplication",
+          "level": "g4",
+          "until": "indefinite"
+        },
+        {
+          "id": "open-division",
+          "name": "Division Tables",
+          "emoji": "➗",
+          "opensCategory": "division",
+          "level": "g5",
+          "until": "indefinite"
+        },
+        {
+          "id": "open-skip-counting",
+          "name": "Skip Counting",
+          "emoji": "🦘",
+          "opensCategory": "skip-counting",
+          "level": "g4",
+          "until": "indefinite"
+        },
+        {
+          "id": "open-ordinal-numbers",
+          "name": "Ordinal Numbers",
+          "emoji": "🥇",
+          "opensCategory": "ordinal-numbers",
+          "level": "g4",
+          "until": "indefinite"
+        },
+        {
+          "id": "open-reference-cards",
+          "name": "Maths Facts & Formulas",
+          "emoji": "📋",
+          "opensCategory": "reference-cards",
+          "level": "g5",
+          "until": "indefinite"
+        }
+      ]
+    },
+    {
       "id": "multiplication",
       "name": "Multiplication Tables",
       "emoji": "✖️",
@@ -3356,7 +3406,9 @@
           "level": "g5",
           "until": "indefinite"
         }
-      ]
+      ],
+      "parent": "mathematics",
+      "parentFrom": "g4"
     },
     {
       "id": "division",
@@ -3461,7 +3513,9 @@
           "level": "g5",
           "until": "indefinite"
         }
-      ]
+      ],
+      "parent": "mathematics",
+      "parentFrom": "g4"
     },
     {
       "id": "reference-cards",
@@ -3751,7 +3805,9 @@
           "level": "g6",
           "until": "indefinite"
         }
-      ]
+      ],
+      "parent": "mathematics",
+      "parentFrom": "g4"
     },
     {
       "id": "skip-counting",
@@ -3868,7 +3924,9 @@
           "level": "g3",
           "until": "indefinite"
         }
-      ]
+      ],
+      "parent": "mathematics",
+      "parentFrom": "g4"
     },
     {
       "id": "ordinal-numbers",
@@ -4227,7 +4285,9 @@
           "level": "g4",
           "until": "indefinite"
         }
-      ]
+      ],
+      "parent": "mathematics",
+      "parentFrom": "g4"
     },
     {
       "id": "facts",
