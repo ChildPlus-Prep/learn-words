@@ -425,6 +425,67 @@ body.kids::before {
 
 .loading, .empty { font-size: 1.6rem; text-align: center; margin-top: 3rem; }
 
+/* ---------- home page: every class on the first screen, no scrolling ----------
+   The page is exactly one screen tall; the class tiles share whatever height is left
+   under the heading. Upright screens (phones, tablets held upright) get 2 columns x 5 rows,
+   sideways screens get 5 columns x 2 rows. */
+body.on-home main {
+  box-sizing: border-box;
+  height: 100vh;
+  height: 100dvh; /* the visible screen on phones, without the address bar */
+  display: flex;
+  flex-direction: column;
+  padding: max(10px, env(safe-area-inset-top)) max(14px, env(safe-area-inset-right))
+           max(14px, env(safe-area-inset-bottom)) max(14px, env(safe-area-inset-left));
+}
+body.on-home .home-top { flex: none; padding: 4px 4px 14px; }
+body.on-home .intro { flex: none; margin: -6px auto 6px; }
+body.on-home .grid.classes {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(5, minmax(0, 210px));
+  align-content: center;
+  gap: clamp(20px, 3vh, 34px) clamp(14px, 3vw, 24px);
+  padding: 18px 4px 6px;
+  box-sizing: border-box;
+}
+body.on-home .class-tile {
+  container-type: size;
+  min-height: 0;
+  padding: 0 8px;
+}
+body.on-home .class-name { font-size: min(17cqi, 44cqb, 4rem); }
+
+@media (orientation: landscape) {
+  body.on-home .grid.classes {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(0, 210px));
+  }
+}
+
+/* phones held upright: smaller heading and intro so the tiles get the room */
+@media (max-width: 600px) and (orientation: portrait) {
+  body.on-home .home-top { column-gap: 10px; padding-bottom: 10px; }
+  body.on-home .home-top h1 { font-size: clamp(2.1rem, 10vw, 2.8rem); }
+  body.on-home .tagline { font-size: clamp(1.05rem, 4.6vw, 1.3rem); }
+  body.on-home .intro { font-size: clamp(0.85rem, 3.7vw, 1rem); line-height: 1.4; margin-top: -4px; }
+  body.on-home .tile::before { width: 64px; height: 22px; margin-left: -32px; top: -13px; }
+  body.on-home .tile { border-width: 6px; outline-offset: -11px; }
+}
+/* small phones (like iPhone SE): squeeze a little more */
+@media (max-height: 700px) and (orientation: portrait) {
+  body.on-home .intro p:first-child { display: none; }
+}
+/* phones held sideways: very little height, so the intro steps aside */
+@media (max-height: 500px) and (orientation: landscape) {
+  body.on-home .intro { display: none; }
+  body.on-home .home-top { padding-bottom: 6px; }
+  body.on-home .home-top h1 { font-size: 2.2rem; }
+  body.on-home .tile::before { width: 64px; height: 22px; margin-left: -32px; top: -13px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .pop { animation: none; }
   .tile { transition: none; }

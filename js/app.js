@@ -758,6 +758,8 @@ function route() {
   // don't stopAll() here: tapping a tile says its name and then changes the page
   setPlaying(null);
   const hash = location.hash;
+  // the home page fills exactly one screen (see .on-home in style.css)
+  document.body.classList.toggle("on-home", !/^#\/k\//.test(hash));
   let m;
   if ((m = hash.match(/^#\/k\/([^/]+)\/c\/([^/]+)\/t\/(.+)$/)))
     renderCardPage(decodeURIComponent(m[1]), decodeURIComponent(m[2]), decodeURIComponent(m[3]));
