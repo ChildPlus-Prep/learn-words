@@ -30,11 +30,31 @@ function setPlaying(tile) {
   if (tile) tile.classList.add("playing");
 }
 
+// Every spoken word uses British English, to match the spelling on screen ("colour").
+// Setting the language alone is not enough in some browsers (desktop Chrome keeps its
+// US voice), so a British voice is also picked when the device has one. Voices can
+// arrive a moment after the page loads, hence the "voiceschanged" listener.
+const VOICE_LANG = "en-GB";
+let britishVoice = null;
+function findBritishVoice() {
+  const voices = speechSynthesis.getVoices();
+  britishVoice = voices.find((v) => /^en[-_]GB$/i.test(v.lang) && /female|libby|sonia|serena|kate|martha|uk english/i.test(v.name))
+    || voices.find((v) => /^en[-_]GB$/i.test(v.lang)) || null;
+}
+if ("speechSynthesis" in window) {
+  findBritishVoice();
+  speechSynthesis.addEventListener?.("voiceschanged", findBritishVoice);
+}
+function useBritish(u) {
+  u.lang = VOICE_LANG;
+  if (britishVoice) u.voice = britishVoice;
+}
+
 function speak(text, onDone, rate = 0.85) {
   if (!("speechSynthesis" in window)) return onDone?.();
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text);
-  u.lang = "en-US";
+  useBritish(u);
   u.rate = rate;
   u.pitch = 1.1;
   if (onDone) {
@@ -212,7 +232,7 @@ function greetOnce() {
   const say = () => {
     if (started || !onHome()) return;
     const u = new SpeechSynthesisUtterance(GREETING);
-    u.lang = "en-US";
+    useBritish(u);
     u.rate = 0.85;
     u.pitch = 1.1;
     u.addEventListener("start", () => (started = true));
