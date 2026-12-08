@@ -30,18 +30,43 @@ function setPlaying(tile) {
   if (tile) tile.classList.add("playing");
 }
 
-function speak(text, onDone) {
+function speak(text, onDone, rate = 0.85) {
   if (!("speechSynthesis" in window)) return onDone?.();
   speechSynthesis.cancel();
   const u = new SpeechSynthesisUtterance(text);
   u.lang = "en-US";
-  u.rate = 0.85;
+  u.rate = rate;
   u.pitch = 1.1;
   if (onDone) {
     u.addEventListener("end", onDone);
     u.addEventListener("error", onDone);
   }
   speechSynthesis.speak(u);
+}
+
+// Long quiz questions (more than 7 words) are read more slowly, one sentence (or
+// phrase) at a time with a short pause between, so they are easier to follow. Short
+// ones keep the usual speed, with a pause only between two sentences.
+const LONG_QUESTION_WORDS = 7;
+function speakQuestion(text, onDone) {
+  const words = String(text).trim().split(/\s+/).length;
+  const long = words > LONG_QUESTION_WORDS;
+  const rate = long ? 0.72 : 0.85;
+  // split into sentences; a long sentence with no commas also gets a breath before "and"
+  // ("Look at the pictures" … "and tap the grandfather.")
+  let parts = String(text).split(/(?<=[.?!])\s+/).filter((p) => p.trim());
+  if (long) parts = parts.flatMap((p) => (p.split(/\s+/).length > 6 ? p.split(/\s+(?=and\s)/i) : [p]));
+  if (parts.length < 2 || !("speechSynthesis" in window)) return speak(text, onDone, rate);
+  const token = playToken;
+  let i = 0;
+  const next = () => {
+    if (token !== playToken) return; // stopped or another tap meanwhile
+    if (i >= parts.length) return onDone?.();
+    const part = parts[i++];
+    if (i === 1) speak(part, next, rate);
+    else pauseTimer = setTimeout(() => token === playToken && speak(part, next, rate), 350);
+  };
+  next();
 }
 
 function stopAll() {
@@ -801,7 +826,7 @@ function askAloud(q, button, lead = q.say) {
   stopAll();
   setPlaying(button);
   const token = playToken;
-  speak(lead, () => {
+  speakQuestion(lead, () => {
     if (token !== playToken) return; // another tap meanwhile
     if (!q.word) return playingTile === button && setPlaying(null);
     pauseTimer = setTimeout(() => {
