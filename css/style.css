@@ -660,6 +660,24 @@ body.on-home .class-name { font-size: min(17cqi, 44cqb, 4rem); }
   .quiz-choice { min-height: 0; }
   .text-choices .quiz-choice { padding: 18px 14px 14px; }
 }
+/* short laptop screens (1366 × 768, zoomed in) and tablets held sideways: on the
+   quiz page the heading, back button and question get smaller and everything is
+   sized by the screen height, so the photo and all the answers still fit */
+@media (min-width: 601px) and (max-height: 760px) {
+  #app:has(.quiz-stage) .top { padding-top: 0; padding-bottom: 12px; gap: 12px; }
+  #app:has(.quiz-stage) .top h1 { font-size: clamp(2rem, 7vh, 3.4rem); }
+  #app:has(.quiz-stage) .back { width: 52px; height: 52px; border-width: 4px; }
+  #app:has(.quiz-stage) .crumbs { margin-bottom: 6px; }
+  #app:has(.quiz-stage) .crumb { padding: 5px 14px; }
+  .quiz-progress { margin-top: -4px; }
+  .quiz-count { margin-bottom: 8px; }
+  .quiz-card { padding-top: 8px; padding-bottom: 10px; margin-bottom: 18px; }
+  .quiz-question { font-size: clamp(1.25rem, 4.4vh, 2.2rem); }
+  .quiz-hear { width: 50px; height: 50px; border-width: 4px; font-size: 1.3rem; }
+  .quiz-prompt-pic:not(.quiz-prompt-sym) { max-height: 20vh; margin-top: 4px; }
+  .quiz-choices { grid-template-columns: repeat(var(--cols, 4), minmax(0, min(200px, 17vh))); gap: 20px; }
+  .quiz-choices.text-choices { grid-template-columns: repeat(var(--cols, 2), minmax(0, 300px)); }
+}
 .quiz-choice.right {
   background: #f1fae4;
   border-color: #f1fae4;
