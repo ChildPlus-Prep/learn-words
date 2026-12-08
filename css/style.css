@@ -581,7 +581,9 @@ body.on-home .class-name { font-size: min(17cqi, 44cqb, 4rem); }
 .quiz-prompt-pic { width: min(230px, 60vw); margin: 18px auto 0; }
 .quiz-prompt-pic.quiz-prompt-sym { aspect-ratio: 2 / 1; }
 /* photos (like the banana) get a wider box, so wide pictures aren't shrunk */
-.quiz-prompt-pic:not(.quiz-prompt-sym) { width: min(360px, 78vw); aspect-ratio: 16 / 10; }
+.quiz-prompt-pic:not(.quiz-prompt-sym) { width: min(360px, 78vw); aspect-ratio: 16 / 10; display: flex; justify-content: center; align-items: center; }
+/* the whole photo always fits, tall (an apple) or wide (a banana) */
+.quiz-prompt-pic:not(.quiz-prompt-sym) img { width: auto; height: auto; max-width: 100%; max-height: 100%; }
 .quiz-prompt-text {
   margin: 18px 0 0;
   font-family: "Chewy", "Nunito", "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", cursive;
@@ -631,6 +633,29 @@ body.on-home .class-name { font-size: min(17cqi, 44cqb, 4rem); }
   overflow-wrap: anywhere;
 }
 .quiz-choice:disabled { cursor: default; }
+/* phones: word answers are short buttons (3 words side by side in one row),
+   and a photo is a bit shorter, so the question, the picture and every
+   answer fit without scrolling */
+@media (max-width: 600px) {
+  .quiz-choices.text-choices { gap: 18px; }
+  .quiz-choices.text-choices[style*="--cols:3"] { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .text-choices .quiz-choice { min-height: 0; padding: 18px 8px 12px; }
+  .quiz-prompt-pic:not(.quiz-prompt-sym) { aspect-ratio: 5 / 2; margin-top: 10px; }
+  .quiz-card { margin-bottom: 24px; }
+}
+/* laptops and tablets held sideways: wide but not tall, so the photo and the
+   answer cards size themselves by the screen height and everything fits */
+@media (min-width: 601px) and (max-height: 900px) {
+  .quiz-progress { margin-bottom: 4px; }
+  .quiz-count { margin-bottom: 12px; }
+  .quiz-card { padding-top: 14px; padding-bottom: 16px; margin-bottom: 22px; }
+  .quiz-prompt-pic:not(.quiz-prompt-sym) { max-height: 22vh; margin-top: 8px; }
+  .quiz-prompt-pic.quiz-prompt-sym { max-height: 18vh; }
+  .quiz-choices { grid-template-columns: repeat(var(--cols, 4), minmax(0, min(200px, 18vh))); gap: 24px; }
+  .quiz-choices.text-choices { grid-template-columns: repeat(var(--cols, 2), minmax(0, 300px)); }
+  .quiz-choice { min-height: 0; }
+  .text-choices .quiz-choice { padding: 18px 14px 14px; }
+}
 .quiz-choice.right {
   background: #f1fae4;
   border-color: #f1fae4;
