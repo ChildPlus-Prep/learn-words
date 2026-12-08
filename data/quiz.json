@@ -10,7 +10,7 @@
   ],
   "k1": [
     {"n": 1, "ask": "Tap the letter you hear.", "say": "Tap the letter A.", "pictures": "alphabets", "choices": ["C", "B", "A"], "answer": "A"},
-    {"n": 4, "ask": "Tap the colour red.", "pictures": "colors", "choices": ["Red", "Green", "Blue"], "answer": "Red"},
+    {"n": 17, "ask": "Look at the pictures and tap the one that shows an eye.", "pictures": "body-parts", "choices": ["Ear", "Nose", "Eye"], "answer": "Eye"},
     {"n": 6, "ask": "Tap the colour of the banana.", "image": "media/quiz/banana.webp", "emoji": "🍌", "choices": ["Blue", "Yellow", "Red"], "answer": "Yellow"},
     {"n": 7, "ask": "How many apples? Tap the number.", "image": "media/quiz/three-apples.webp", "emoji": "🍎", "pictures": "numbers", "choices": ["2", "3", "5"], "answer": "3"},
     {"n": 12, "ask": "Tap the round shape.", "pictures": "shapes", "choices": ["Triangle", "Square", "Circle"], "answer": "Circle"}
