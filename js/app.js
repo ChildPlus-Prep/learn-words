@@ -788,8 +788,8 @@ function saveBest(levelId, score) {
 // or when it is a single letter ("A"), shown big like on the Alphabet page.
 const showsPicture = (c) => Boolean(c.image || (c.emoji && (c.emoji !== c.text || c.emoji.length <= 2)));
 
-// A word answer that names a colour ("Red") gets tape in that colour, so the
-// card never says "Red" under yellow tape. Same shades as the Colours cards.
+// An answer that is a colour (the word "Red" or the red circle) gets tape in that
+// colour, so a card never shows red under yellow tape. Same shades as the Colours cards.
 const TAPE_COLOURS = {
   red: "#E53935", blue: "#1E88E5", yellow: "#FDD835", green: "#43A047", orange: "#FB8C00",
   purple: "#8E24AA", pink: "#F48FB1", brown: "#8D5B3A", grey: "#9E9E9E", gray: "#9E9E9E", black: "#212121",
@@ -865,7 +865,7 @@ function renderQuiz(levelId) {
         ? el("div", { class: "pic" }, picture(c.image, c.emoji, ""))
         : el("span", { class: "quiz-choice-text", style: `--len:${longestWord(c.text)}` }, c.text);
       const b = el("button", { class: "tile quiz-choice", type: "button", "aria-label": c.text, onclick: () => pick(b, i) }, face);
-      if (!showsPicture(c) && tapeFor(c.text)) b.style.setProperty("--tape", tapeFor(c.text));
+      if (tapeFor(c.text)) b.style.setProperty("--tape", tapeFor(c.text));
       grid.append(b);
     });
 
