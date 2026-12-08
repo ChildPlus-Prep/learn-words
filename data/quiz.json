@@ -16,9 +16,9 @@
     { "n": 12, "ask": "Tap the round shape.", "pictures": "shapes", "choices": ["Triangle", "Square", "Circle"], "answer": "Circle" }
   ],
   "k2": [
-    { "n": 3, "ask": "What colour is chocolate?", "pictures": "colors", "choices": ["Grey", "Brown", "Pink"], "answer": "Brown" },
+    { "n": 10, "ask": "If today is Friday, what day is tomorrow? Tap the answer.", "choices": ["Thursday", "Saturday", "Sunday"], "answer": "Saturday" },
     { "n": 14, "ask": "Tap the diamond.", "pictures": "shapes", "choices": ["Diamond", "Star", "Heart"], "answer": "Diamond" },
-    { "n": 18, "ask": "Your mother's mother is your … Tap the picture.", "say": "Your mother's mother is your. Tap the picture.", "pictures": "family", "labels": true, "choices": ["Brother", "Sister", "Grandmother"], "answer": "Grandmother" },
+    { "n": 18, "ask": "Look at the pictures and tap the grandfather.", "pictures": "family", "labels": true, "choices": ["Father", "Grandfather", "Brother"], "answer": "Grandfather" },
     { "n": "custom-2", "ask": "Look at the picture and tap the first letter of its name.", "image": "media/quiz/apple.webp", "emoji": "🍎", "pictures": "alphabets", "choices": ["A", "B", "P"], "answer": "A" },
     { "n": 21, "ask": "When water falls from the sky, the weather is … Tap the picture.", "say": "When water falls from the sky, the weather is. Tap the picture.", "pictures": "weather", "labels": true, "choices": ["Windy", "Rainy", "Sunny"], "answer": "Rainy" }
   ]
