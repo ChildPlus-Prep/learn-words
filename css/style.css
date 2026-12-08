@@ -633,6 +633,10 @@ body.on-home .class-name { font-size: min(17cqi, 44cqb, 4rem); }
   overflow-wrap: anywhere;
 }
 .quiz-choice:disabled { cursor: default; }
+/* a number or letter on a quiz card is sized by the card (cards shrink to fit the
+   screen), and never clipped at the bottom */
+.quiz-choice .pic { overflow: visible; }
+.quiz-choice .pic .emoji { font-size: min(clamp(3.6rem, 12vw, 5.6rem), 85cqi); line-height: 1.15; }
 /* phones: word answers are short buttons (3 words side by side in one row),
    and a photo is a bit shorter, so the question, the picture and every
    answer fit without scrolling */
