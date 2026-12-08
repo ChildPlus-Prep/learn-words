@@ -2,7 +2,7 @@
 // Tapping a picture plays its sound, or says the word with the browser's voice.
 
 import { el, picture, LEVELS, visibleIn } from "./ui.js";
-import { makeQuiz, pickOne, speakable } from "./quiz.js";
+import { makeQuiz, pickOne, speakable } from "./quiz.js?v=2026-12-08b";
 
 const app = document.getElementById("app");
 let catalog = null;
@@ -864,7 +864,9 @@ function renderQuiz(levelId) {
       const face = showsPicture(c)
         ? el("div", { class: "pic" }, picture(c.image, c.emoji, ""))
         : el("span", { class: "quiz-choice-text", style: `--len:${longestWord(c.text)}` }, c.text);
-      const b = el("button", { class: "tile quiz-choice", type: "button", "aria-label": c.text, onclick: () => pick(b, i) }, face);
+      // the name under the picture, styled like the cards on the category page
+      const label = c.label && showsPicture(c) ? el("span", { class: "label", style: `--len:${longestWord(c.text)}` }, c.text) : null;
+      const b = el("button", { class: "tile quiz-choice", type: "button", "aria-label": c.text, onclick: () => pick(b, i) }, face, label);
       if (tapeFor(c.text)) b.style.setProperty("--tape", tapeFor(c.text));
       grid.append(b);
     });

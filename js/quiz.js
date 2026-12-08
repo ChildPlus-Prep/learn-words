@@ -430,7 +430,8 @@ function fromSheet(entry, levelId, catalog) {
   const cat = entry.pictures ? (catalog.categories || []).find((c) => c.id === entry.pictures) : null;
   const toChoice = (c) => {
     const item = cat?.items?.find((i) => same(i.name, c) || same(i.emoji || "", c));
-    return item ? { text: c, image: item.image, emoji: item.emoji || c } : text(c);
+    // "labels": true writes each picture's name under it, like the cards on the category page
+    return item ? { text: c, image: item.image, emoji: item.emoji || c, label: entry.labels === true } : text(c);
   };
   const all = choicesIn.map(toChoice);
   const right = all[choicesIn.findIndex((c) => same(c, answer))];

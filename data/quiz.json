@@ -1,18 +1,25 @@
 {
   "_about": "Hand-picked quiz questions for each class, from quiz/00 - All Grades Quiz (print).docx. A class listed here gets only these questions in its quiz (in a new order each time); written as { \"auto\": 3, \"questions\": [...] } it also gets 3 automatic questions; a class not listed gets 15 automatic questions. Optional \"enabled\": [\"preschool\", ...] shows the quiz only for those classes (without it, every class has a quiz). Each question: ask = what is shown and read aloud; choices = the answers; answer = the right one (spelled exactly like one of the choices); pictures (optional) = a category id from catalog.json, so each choice shows that category's picture instead of a word; say (optional) = read aloud instead of ask (to hear a word without showing it); image or emoji (optional) = a picture shown with the question.",
-  "enabled": ["preschool", "k1"],
+  "enabled": ["preschool", "k1", "k2"],
   "preschool": [
-    {"n": 1, "ask": "Tap the letter A.", "pictures": "alphabets", "choices": ["C", "B", "A"], "answer": "A"},
-    {"n": 4, "ask": "Tap the colour red.", "pictures": "colors", "choices": ["Red", "Green", "Blue"], "answer": "Red"},
-    {"n": 6, "ask": "What colour is a banana?", "image": "media/quiz/banana.webp", "emoji": "🍌", "pictures": "colors", "choices": ["Blue", "Yellow", "Red"], "answer": "Yellow"},
-    {"n": 7, "ask": "Tap the number 3.", "pictures": "numbers", "choices": ["3", "8", "5"], "answer": "3"},
-    {"n": 12, "ask": "Which shape is round?", "pictures": "shapes", "choices": ["Triangle", "Square", "Circle"], "answer": "Circle"}
+    { "n": 1, "ask": "Tap the letter A.", "pictures": "alphabets", "choices": ["C", "B", "A"], "answer": "A" },
+    { "n": 4, "ask": "Tap the colour red.", "pictures": "colors", "choices": ["Red", "Green", "Blue"], "answer": "Red" },
+    { "n": 6, "ask": "What colour is a banana?", "image": "media/quiz/banana.webp", "emoji": "🍌", "pictures": "colors", "choices": ["Blue", "Yellow", "Red"], "answer": "Yellow" },
+    { "n": 7, "ask": "Tap the number 3.", "pictures": "numbers", "choices": ["3", "8", "5"], "answer": "3" },
+    { "n": 12, "ask": "Which shape is round?", "pictures": "shapes", "choices": ["Triangle", "Square", "Circle"], "answer": "Circle" }
   ],
   "k1": [
-    {"n": 1, "ask": "Tap the letter you hear.", "say": "Tap the letter A.", "pictures": "alphabets", "choices": ["C", "B", "A"], "answer": "A"},
-    {"n": 17, "ask": "Look at the pictures and tap the one that shows an eye.", "pictures": "body-parts", "choices": ["Ear", "Nose", "Eye"], "answer": "Eye"},
-    {"n": 6, "ask": "Tap the colour of the banana.", "image": "media/quiz/banana.webp", "emoji": "🍌", "choices": ["Blue", "Yellow", "Red"], "answer": "Yellow"},
-    {"n": 7, "ask": "How many apples? Tap the number.", "image": "media/quiz/three-apples.webp", "emoji": "🍎", "pictures": "numbers", "choices": ["2", "3", "5"], "answer": "3"},
-    {"n": 12, "ask": "Tap the round shape.", "pictures": "shapes", "choices": ["Triangle", "Square", "Circle"], "answer": "Circle"}
+    { "n": 1, "ask": "Tap the letter you hear.", "say": "Tap the letter A.", "pictures": "alphabets", "choices": ["C", "B", "A"], "answer": "A" },
+    { "n": 17, "ask": "Look at the pictures and tap the one that shows an eye.", "pictures": "body-parts", "choices": ["Ear", "Nose", "Eye"], "answer": "Eye" },
+    { "n": 6, "ask": "Tap the colour of the banana.", "image": "media/quiz/banana.webp", "emoji": "🍌", "choices": ["Blue", "Yellow", "Red"], "answer": "Yellow" },
+    { "n": 7, "ask": "How many apples? Tap the number.", "image": "media/quiz/three-apples.webp", "emoji": "🍎", "pictures": "numbers", "choices": ["2", "3", "5"], "answer": "3" },
+    { "n": 12, "ask": "Tap the round shape.", "pictures": "shapes", "choices": ["Triangle", "Square", "Circle"], "answer": "Circle" }
+  ],
+  "k2": [
+    { "n": 3, "ask": "What colour is chocolate?", "pictures": "colors", "choices": ["Grey", "Brown", "Pink"], "answer": "Brown" },
+    { "n": 14, "ask": "Tap the diamond.", "pictures": "shapes", "choices": ["Diamond", "Star", "Heart"], "answer": "Diamond" },
+    { "n": 18, "ask": "Your mother's mother is your … Tap the picture.", "say": "Your mother's mother is your. Tap the picture.", "pictures": "family", "labels": true, "choices": ["Brother", "Sister", "Grandmother"], "answer": "Grandmother" },
+    { "n": "custom-2", "ask": "Look at the picture and tap the first letter of its name.", "image": "media/quiz/apple.webp", "emoji": "🍎", "pictures": "alphabets", "choices": ["A", "B", "P"], "answer": "A" },
+    { "n": 21, "ask": "When water falls from the sky, the weather is … Tap the picture.", "say": "When water falls from the sky, the weather is. Tap the picture.", "pictures": "weather", "labels": true, "choices": ["Windy", "Rainy", "Sunny"], "answer": "Rainy" }
   ]
 }
