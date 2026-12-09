@@ -26,7 +26,7 @@
     { "n": "cloudy", "ask": "Look at the sky. It is full of clouds, but there is no rain. Tap the weather.", "pictures": "weather", "labels": true, "choices": ["Rainy", "Cloudy", "Sunny"], "answer": "Cloudy" },
     { "n": 6, "ask": "Fill the gap: 67, 68, __, 70. Tap the missing number.", "say": "Fill the gap. 67, 68, blank, 70. Tap the missing number.", "pictures": "numbers", "choices": ["71", "69", "66"], "answer": "69" },
     { "n": 13, "ask": "How many fingers or toes do you have? Tap the answer.", "choices": ["10", "20", "15"], "answer": "10" },
-    { "n": 16, "ask": "Tap the sight word you hear.", "say": "Tap the sight word you hear: has", "choices": ["has", "go", "we"], "answer": "has" },
+    { "n": 16, "ask": "Tap the sight word you hear.", "say": "Tap the sight word you hear. Has.", "choices": ["has", "go", "we"], "answer": "has" },
     { "n": "days-months", "ask": "Which one is a day of the week, not a month? Tap the answer.", "choices": ["March", "Monday", "May"], "answer": "Monday" }
   ],
   "g3": [
