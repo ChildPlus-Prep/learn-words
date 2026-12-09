@@ -638,12 +638,14 @@ body.on-home .class-name { font-size: min(17cqi, 44cqb, 4rem); }
    screen), and never clipped at the bottom */
 .quiz-choice .pic { overflow: visible; }
 .quiz-choice .pic .emoji { font-size: min(clamp(3.6rem, 12vw, 5.6rem), 85cqi); line-height: 1.15; }
-/* phones: word answers are short buttons (3 words side by side in one row),
+/* phones: word answers are short buttons (3 words in one row, 4 in a 2 × 2 block),
    and a photo is a bit shorter, so the question, the picture and every
    answer fit without scrolling */
 @media (max-width: 600px) {
   .quiz-choices.text-choices { gap: 18px; }
   .quiz-choices.text-choices[style*="--cols:3"] { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  /* 4 words make a 2 × 2 block, like on bigger screens, instead of one long column */
+  .quiz-choices.text-choices[style*="--cols:2"] { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; }
   .text-choices .quiz-choice { min-height: 0; padding: 18px 8px 12px; }
   .quiz-prompt-pic:not(.quiz-prompt-sym) { height: min(144px, 31.2vw); margin-top: 10px; }
   .quiz-card { margin-bottom: 24px; }
@@ -715,6 +717,10 @@ body.on-home .class-name { font-size: min(17cqi, 44cqb, 4rem); }
   .quiz-choices { grid-template-columns: repeat(var(--cols, 4), minmax(0, min(120px, 30vh))); gap: 22px 12px; margin: 0; }
   .quiz-choices.text-choices { grid-template-columns: repeat(var(--cols, 2), minmax(0, 120px)); gap: 18px 10px; }
   .quiz-choices.text-choices .quiz-choice { padding: 16px 6px 10px; }
+  /* 4 word answers (2 × 2): a little wider, so two-word answers like "Montego Bay" stay short */
+  .quiz-choices.text-choices[style*="--cols:2"] { grid-template-columns: repeat(2, minmax(0, 150px)); }
+  /* the usual word size follows screen width, which is too big on a short, wide screen */
+  .quiz-choices.text-choices .quiz-choice-text { font-size: min(1.5rem, calc(100cqi / (var(--len, 6) * 0.55))); }
 }
 .quiz-choice.right {
   background: #f1fae4;

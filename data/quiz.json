@@ -1,6 +1,6 @@
 {
   "_about": "Hand-picked quiz questions for each class, from quiz/00 - All Grades Quiz (print).docx. A class listed here gets only these questions in its quiz (in a new order each time); written as { \"auto\": 3, \"questions\": [...] } it also gets 3 automatic questions; a class not listed gets 15 automatic questions. Optional \"enabled\": [\"preschool\", ...] shows the quiz only for those classes (without it, every class has a quiz). Each question: ask = what is shown and read aloud; choices = the answers; answer = the right one (spelled exactly like one of the choices); pictures (optional) = a category id from catalog.json, so each choice shows that category's picture instead of a word; say (optional) = read aloud instead of ask (to hear a word without showing it); image or emoji (optional) = a picture shown with the question.",
-  "enabled": ["preschool", "k1", "k2"],
+  "enabled": ["preschool", "k1", "k2", "g3", "g4"],
   "preschool": [
     { "n": 1, "ask": "Tap the letter A.", "pictures": "alphabets", "choices": ["C", "B", "A"], "answer": "A" },
     { "n": 4, "ask": "Tap the colour red.", "pictures": "colors", "choices": ["Red", "Green", "Blue"], "answer": "Red" },
@@ -21,5 +21,19 @@
     { "n": 18, "ask": "Look at the pictures and tap the grandfather.", "pictures": "family", "labels": true, "choices": ["Father", "Grandfather", "Brother"], "answer": "Grandfather" },
     { "n": "custom-2", "ask": "Look at the picture and tap the first letter of its name.", "image": "media/quiz/apple.webp", "emoji": "🍎", "pictures": "alphabets", "choices": ["A", "B", "P"], "answer": "A" },
     { "n": 21, "ask": "When water falls from the sky, the weather is … Tap the picture.", "say": "When water falls from the sky, the weather is. Tap the picture.", "pictures": "weather", "labels": true, "choices": ["Windy", "Rainy", "Sunny"], "answer": "Rainy" }
+  ],
+  "g3": [
+    { "n": 1, "ask": "How do you spell 19? Tap the correct spelling.", "say": "How do you spell nineteen? Tap the correct spelling.", "choices": ["ninteen", "nintean", "nineten", "nineteen"], "answer": "nineteen" },
+    { "n": 6, "ask": "Tap the missing word: \"The ___ played in the park.\"", "say": "Tap the missing word. The, blank, played in the park.", "choices": ["example", "children", "mountains", "country"], "answer": "children" },
+    { "n": 11, "ask": "Count by 5s: 5, 10, 15, __. Tap the next number.", "say": "Count by fives. 5, 10, 15, what comes next? Tap the next number.", "choices": ["25", "16", "20", "18"], "answer": "20" },
+    { "n": 20, "ask": "How many is 1 score? Tap the answer.", "choices": ["100", "10", "20", "12"], "answer": "20" },
+    { "n": 21, "ask": "A word that names a person, place, thing or idea is a … Tap the answer.", "say": "A word that names a person, place, thing or idea is a what? Tap the answer.", "choices": ["verb", "adjective", "noun", "adverb"], "answer": "noun" }
+  ],
+  "g4": [
+    { "n": 1, "ask": "How do you spell 40? Tap the correct spelling.", "say": "How do you spell forty? Tap the correct spelling.", "choices": ["fourtie", "forty", "fortey", "fourty"], "answer": "forty" },
+    { "n": 5, "ask": "Tap the missing word: \"Can you help me ___ these heavy bags?\"", "say": "Tap the missing word. Can you help me, blank, these heavy bags?", "choices": ["draw", "laugh", "carry", "drink"], "answer": "carry" },
+    { "n": 6, "ask": "7 × 8 = ? Tap the answer.", "say": "What is 7 times 8? Tap the answer.", "choices": ["48", "56", "64", "54"], "answer": "56" },
+    { "n": 15, "ask": "How many minutes are in 2 hours? Tap the answer.", "choices": ["120", "60", "100", "200"], "answer": "120" },
+    { "n": 22, "ask": "In \"The tall girl sang\", tap the adjective.", "say": "In the sentence, The tall girl sang. Tap the adjective.", "choices": ["girl", "tall", "the", "sang"], "answer": "tall" }
   ]
 }
