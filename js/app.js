@@ -67,6 +67,8 @@ function speak(text, onDone, rate = 0.85) {
 // Long quiz questions (more than 7 words) are read more slowly, one sentence (or
 // phrase) at a time with a short pause between, so they are easier to follow. Short
 // ones keep the usual speed, with a pause only between two sentences.
+// Keeps a sum like "2 + 2" or "7 × 8" on one line so it never breaks in the middle.
+const keepMathTogether = (t) => String(t).replace(/(\S) ([+×÷=−-]) (?=[\d?])/g, "$1\u00a0$2\u00a0");
 const LONG_QUESTION_WORDS = 7;
 function speakQuestion(text, onDone) {
   const words = String(text).trim().split(/\s+/).length;
@@ -925,7 +927,7 @@ function renderQuiz(levelId) {
     });
 
     stage.replaceChildren(
-      el("div", { class: "quiz-card" }, el("div", { class: "quiz-ask" }, hear, el("p", { class: "quiz-question" }, q.ask)), prompt),
+      el("div", { class: "quiz-card" }, el("div", { class: "quiz-ask" }, hear, el("p", { class: "quiz-question" }, keepMathTogether(q.ask))), prompt),
       grid
     );
     askAloud(q, hear);
