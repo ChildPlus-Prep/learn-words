@@ -171,6 +171,13 @@ function bounce(node) {
 }
 
 // letters in the longest part of a name ("Twenty-seven" wraps at the dash, so 6)
+// A short word answer ("Montego Bay", 12 letters or fewer) is sized by its whole length,
+// so it stays on one line; a longer one by its longest word, so it wraps neatly.
+function answerLen(text) {
+  const t = String(text);
+  return t.length <= 12 ? t.length : longestWord(t);
+}
+
 function longestWord(name) {
   return Math.max(...String(name).split(/[\s-]+/).map((w) => w.length), 1);
 }
@@ -909,7 +916,7 @@ function renderQuiz(levelId) {
     q.choices.forEach((c, i) => {
       const face = showsPicture(c)
         ? el("div", { class: "pic" }, picture(c.image, c.emoji, ""))
-        : el("span", { class: "quiz-choice-text", style: `--len:${longestWord(c.text)}` }, c.text);
+        : el("span", { class: "quiz-choice-text", style: `--len:${answerLen(c.text)}` }, c.text);
       // the name under the picture, styled like the cards on the category page
       const label = c.label && showsPicture(c) ? el("span", { class: "label", style: `--len:${longestWord(c.text)}` }, c.text) : null;
       const b = el("button", { class: "tile quiz-choice", type: "button", "aria-label": c.text, onclick: () => pick(b, i) }, face, label);

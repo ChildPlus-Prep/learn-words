@@ -560,6 +560,8 @@ body.on-home .class-name { font-size: min(17cqi, 44cqb, 4rem); }
   font-size: clamp(1.5rem, 4.5vw, 2.2rem);
   line-height: 1.15;
   color: #2e86ab;
+  /* even lines, so a single word ("answer.") is never left alone on the last line */
+  text-wrap: balance;
 }
 .quiz-hear {
   flex: none;
