@@ -805,7 +805,8 @@ function renderPoster(level, cat, item) {
 
 const PRAISE = ["Well done!", "Great job!", "Super!", "You got it!", "Brilliant!", "Fantastic!"];
 const TRY_AGAIN = ["Try again!", "Oops! Try again.", "Not quite. Try again!"];
-const NEXT_QUESTION_MS = 500; // pause after the praise, before the next question
+const NEXT_QUESTION_MS = 1500; // pause after the praise, before the next question
+const PRAISE_PAUSE_MS = 600; // pause between "Great job!" and the answer
 const PRAISE_MAX_MS = 8000; // move on even if the device voice never says it has finished
 
 let quizRun = 0; // goes up whenever a quiz starts or the page changes, so old quiz timers know to stop
@@ -953,7 +954,12 @@ function renderQuiz(levelId) {
         }, NEXT_QUESTION_MS);
       };
       stopAll();
-      speak(`${pickOne(PRAISE)} ${q.explain ? speakable(q.explain) : ""}`, next);
+      // "Great job!" … short pause … then the answer (if the question has one to explain)
+      const explain = q.explain ? speakable(q.explain) : "";
+      speak(pickOne(PRAISE), () => {
+        if (!explain) return next();
+        setTimeout(() => !moved && alive() && speak(explain, next), PRAISE_PAUSE_MS);
+      });
       quizTimer = setTimeout(next, PRAISE_MAX_MS);
     }
   }
