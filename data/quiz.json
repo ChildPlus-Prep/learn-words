@@ -1,6 +1,6 @@
 {
   "_about": "Hand-picked quiz questions for each class, from quiz/00 - All Grades Quiz (print).docx. A class listed here gets only these questions in its quiz (in a new order each time); written as { \"auto\": 3, \"questions\": [...] } it also gets 3 automatic questions; a class not listed gets 15 automatic questions. Optional \"enabled\": [\"preschool\", ...] shows the quiz only for those classes (without it, every class has a quiz). Each question: ask = what is shown and read aloud; choices = the answers; answer = the right one (spelled exactly like one of the choices); pictures (optional) = a category id from catalog.json, so each choice shows that category's picture instead of a word; say (optional) = read aloud instead of ask (to hear a word without showing it); image or emoji (optional) = a picture shown with the question.",
-  "enabled": ["preschool", "k1", "k2", "k3", "g3", "g4"],
+  "enabled": ["preschool", "k1", "k2", "k3", "g1", "g3", "g4"],
   "preschool": [
     { "n": 1, "ask": "Tap the letter A.", "pictures": "alphabets", "choices": ["C", "B", "A"], "answer": "A" },
     { "n": 4, "ask": "Tap the colour red.", "pictures": "colors", "choices": ["Red", "Green", "Blue"], "answer": "Red" },
@@ -28,6 +28,13 @@
     { "n": 13, "ask": "How many fingers or toes do you have? Tap the answer.", "choices": ["10", "20", "15"], "answer": "10" },
     { "n": 16, "ask": "Tap the sight word you hear.", "say": "Tap the sight word you hear. Has.", "choices": ["has", "go", "we"], "answer": "has" },
     { "n": "days-months", "ask": "Which one is a day of the week, not a month? Tap the answer.", "choices": ["March", "Monday", "May"], "answer": "Monday" }
+  ],
+  "g1": [
+    { "n": 11, "ask": "Which body part helps you smell a flower? Tap the picture.", "pictures": "body-parts", "labels": true, "choices": ["Mouth", "Nose", "Ear"], "answer": "Nose" },
+    { "n": 19, "ask": "Which is the same as 2 + 2 + 2 + 2? Tap the answer.", "say": "Which is the same as 2 plus 2 plus 2 plus 2? Tap the answer.", "choices": ["2 × 2", "2 × 4", "2 × 8", "4 × 4"], "answer": "2 × 4" },
+    { "n": 22, "ask": "Which comes after \"third\"? Tap the answer.", "say": "Which comes after third? Tap the answer.", "choices": ["first", "fourth", "second", "fifth"], "answer": "fourth" },
+    { "n": 4, "ask": "Which number comes just before 100? Tap the number.", "say": "Which number comes just before one hundred? Tap the number.", "choices": ["98", "99", "101"], "answer": "99" },
+    { "n": 14, "ask": "Tap the missing word: \"Can I ___ a question?\"", "say": "Tap the missing word. Can I, blank, a question?", "choices": ["ask", "fly", "eat", "walk"], "answer": "ask" }
   ],
   "g3": [
     { "n": 1, "ask": "How do you spell 19? Tap the correct spelling.", "say": "How do you spell nineteen? Tap the correct spelling.", "choices": ["ninteen", "nintean", "nineten", "nineteen"], "answer": "nineteen" },
