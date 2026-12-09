@@ -1,6 +1,6 @@
 {
   "_about": "Hand-picked quiz questions for each class, from quiz/00 - All Grades Quiz (print).docx. A class listed here gets only these questions in its quiz (in a new order each time); written as { \"auto\": 3, \"questions\": [...] } it also gets 3 automatic questions; a class not listed gets 15 automatic questions. Optional \"enabled\": [\"preschool\", ...] shows the quiz only for those classes (without it, every class has a quiz). Each question: ask = what is shown and read aloud; choices = the answers; answer = the right one (spelled exactly like one of the choices); pictures (optional) = a category id from catalog.json, so each choice shows that category's picture instead of a word; say (optional) = read aloud instead of ask (to hear a word without showing it); image or emoji (optional) = a picture shown with the question.",
-  "enabled": ["preschool", "k1", "k2", "k3", "g1", "g3", "g4"],
+  "enabled": ["preschool", "k1", "k2", "k3", "g1", "g2", "g3", "g4"],
   "preschool": [
     { "n": 1, "ask": "Tap the letter A.", "pictures": "alphabets", "choices": ["C", "B", "A"], "answer": "A" },
     { "n": 4, "ask": "Tap the colour red.", "pictures": "colors", "choices": ["Red", "Green", "Blue"], "answer": "Red" },
@@ -35,6 +35,13 @@
     { "n": 22, "ask": "Which comes after \"third\"? Tap the answer.", "say": "Which comes after third? Tap the answer.", "choices": ["first", "fourth", "second", "fifth"], "answer": "fourth" },
     { "n": 4, "ask": "Which number comes just before 100? Tap the number.", "say": "Which number comes just before one hundred? Tap the number.", "choices": ["98", "99", "101"], "answer": "99" },
     { "n": 14, "ask": "Tap the missing word: \"Can I ___ a question?\"", "say": "Tap the missing word. Can I, blank, a question?", "choices": ["ask", "fly", "eat", "walk"], "answer": "ask" }
+  ],
+  "g2": [
+    { "n": 9, "ask": "Tap the missing word: \"Please ___ your hands before eating.\"", "say": "Tap the missing word. Please, blank, your hands before eating.", "choices": ["work", "write", "wash", "wish"], "answer": "wash" },
+    { "n": 16, "ask": "Count by 3s: 3, 6, 9, __. Tap the next number.", "say": "Count by threes. 3, 6, 9, what comes next? Tap the next number.", "choices": ["11", "10", "12", "15"], "answer": "12" },
+    { "n": 2, "ask": "Which number is \"thirty-seven\"? Tap the number.", "say": "Which number is thirty-seven? Tap the number.", "choices": ["73", "47", "307", "37"], "answer": "37" },
+    { "n": 3, "ask": "Which body part do you have two of? Tap the picture.", "pictures": "body-parts", "labels": true, "choices": ["Mouth", "Eye", "Nose"], "answer": "Eye" },
+    { "n": 18, "ask": "Which comes after \"eleventh\"? Tap the answer.", "say": "Which comes after eleventh? Tap the answer.", "choices": ["twelfth", "thirteenth", "tenth", "twelve"], "answer": "twelfth" }
   ],
   "g3": [
     { "n": 1, "ask": "How do you spell 19? Tap the correct spelling.", "say": "How do you spell nineteen? Tap the correct spelling.", "choices": ["ninteen", "nintean", "nineten", "nineteen"], "answer": "nineteen" },
