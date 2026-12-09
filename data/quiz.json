@@ -31,7 +31,7 @@
   ],
   "g1": [
     { "n": 11, "ask": "Which body part helps you smell a flower? Tap the picture.", "pictures": "body-parts", "labels": true, "choices": ["Mouth", "Nose", "Ear"], "answer": "Nose" },
-    { "n": 19, "ask": "Which is the same as 2 + 2 + 2 + 2? Tap the answer.", "say": "Which is the same as 2 plus 2 plus 2 plus 2? Tap the answer.", "choices": ["2 × 2", "2 × 4", "2 × 8", "4 × 4"], "answer": "2 × 4" },
+    { "n": 19, "ask": "Which is the same as 2 + 2? Tap the answer.", "say": "Which is the same as 2 plus 2? Tap the answer.", "choices": ["2 × 1", "2 × 2", "2 × 3", "2 × 4"], "answer": "2 × 2" },
     { "n": 22, "ask": "Which comes after \"third\"? Tap the answer.", "say": "Which comes after third? Tap the answer.", "choices": ["first", "fourth", "second", "fifth"], "answer": "fourth" },
     { "n": 4, "ask": "Which number comes just before 100? Tap the number.", "say": "Which number comes just before one hundred? Tap the number.", "choices": ["98", "99", "101"], "answer": "99" },
     { "n": 14, "ask": "Tap the missing word: \"Can I ___ a question?\"", "say": "Tap the missing word. Can I, blank, a question?", "choices": ["ask", "fly", "eat", "walk"], "answer": "ask" }
