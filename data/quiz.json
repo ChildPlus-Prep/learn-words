@@ -68,7 +68,7 @@
     { "n": 5, "ask": "What is the area of a triangle with base 10 cm and perpendicular height 6 cm? Tap the answer.", "say": "What is the area of a triangle with a base of 10 centimetres and a perpendicular height of 6 centimetres? Tap the answer.", "choices": ["16 cm²", "32 cm²", "30 cm²", "60 cm²"], "answer": "30 cm²" },
     { "n": 17, "ask": "Finish the simile: \"As busy as a …\" Tap the answer.", "say": "Finish the simile. As busy as a what? Tap the answer.", "choices": ["snail", "mouse", "log", "bee"], "answer": "bee" },
     { "n": 23, "ask": "What does the skull protect? Tap the answer.", "choices": ["the lungs", "the stomach", "the brain", "the heart"], "answer": "the brain" },
-    { "n": 10, "ask": "In 133,742, what is the 7 worth? Tap the answer.", "say": "In the number 133,742, what is the 7 worth? Tap the answer.", "choices": ["7,000", "70", "700", "7"], "answer": "700" },
+    { "n": 10, "ask": "In 133,742, what is the value of 7? Tap the answer.", "say": "In the number 133,742, what is the value of 7? Tap the answer.", "choices": ["7,000", "70", "700", "7"], "answer": "700" },
     { "n": 25, "ask": "\"Out of Many, One People\" is Jamaica's … Tap the answer.", "say": "Out of Many, One People is Jamaica's what? Tap the answer.", "choices": ["motto", "pledge", "flag", "national anthem"], "answer": "motto" }
   ]
 }
