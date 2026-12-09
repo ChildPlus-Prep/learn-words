@@ -1,6 +1,6 @@
 {
   "_about": "Hand-picked quiz questions for each class, from quiz/00 - All Grades Quiz (print).docx. A class listed here gets only these questions in its quiz (in a new order each time); written as { \"auto\": 3, \"questions\": [...] } it also gets 3 automatic questions; a class not listed gets 15 automatic questions. Optional \"enabled\": [\"preschool\", ...] shows the quiz only for those classes (without it, every class has a quiz). Each question: ask = what is shown and read aloud; choices = the answers; answer = the right one (spelled exactly like one of the choices); pictures (optional) = a category id from catalog.json, so each choice shows that category's picture instead of a word; say (optional) = read aloud instead of ask (to hear a word without showing it); image or emoji (optional) = a picture shown with the question.",
-  "enabled": ["preschool", "k1", "k2", "k3", "g1", "g2", "g3", "g4", "g5"],
+  "enabled": ["preschool", "k1", "k2", "k3", "g1", "g2", "g3", "g4", "g5", "g6"],
   "preschool": [
     { "n": 1, "ask": "Tap the letter A.", "pictures": "alphabets", "choices": ["C", "B", "A"], "answer": "A" },
     { "n": 4, "ask": "Tap the colour red.", "pictures": "colors", "choices": ["Red", "Green", "Blue"], "answer": "Red" },
@@ -63,5 +63,12 @@
     { "n": 15, "ask": "Which organ pumps blood around the body? Tap the answer.", "choices": ["kidneys", "heart", "brain", "lungs"], "answer": "heart" },
     { "n": 22, "ask": "What is the capital of St. James? Tap the answer.", "say": "What is the capital of Saint James? Tap the answer.", "choices": ["Port Maria", "Montego Bay", "Lucea", "Falmouth"], "answer": "Montego Bay" },
     { "n": 24, "ask": "What is Jamaica's national fruit? Tap the answer.", "choices": ["Ackee", "Mango", "Breadfruit", "Banana"], "answer": "Ackee" }
+  ],
+  "g6": [
+    { "n": 5, "ask": "What is the area of a triangle with base 10 cm and perpendicular height 6 cm? Tap the answer.", "say": "What is the area of a triangle with a base of 10 centimetres and a perpendicular height of 6 centimetres? Tap the answer.", "choices": ["16 cm²", "32 cm²", "30 cm²", "60 cm²"], "answer": "30 cm²" },
+    { "n": 17, "ask": "Finish the simile: \"As busy as a …\" Tap the answer.", "say": "Finish the simile. As busy as a what? Tap the answer.", "choices": ["snail", "mouse", "log", "bee"], "answer": "bee" },
+    { "n": 23, "ask": "What does the skull protect? Tap the answer.", "choices": ["the lungs", "the stomach", "the brain", "the heart"], "answer": "the brain" },
+    { "n": 10, "ask": "In 133,742, what is the 7 worth? Tap the answer.", "say": "In the number 133,742, what is the 7 worth? Tap the answer.", "choices": ["7,000", "70", "700", "7"], "answer": "700" },
+    { "n": 25, "ask": "\"Out of Many, One People\" is Jamaica's … Tap the answer.", "say": "Out of Many, One People is Jamaica's what? Tap the answer.", "choices": ["motto", "pledge", "flag", "national anthem"], "answer": "motto" }
   ]
 }
