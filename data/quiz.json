@@ -23,9 +23,9 @@
     { "n": 21, "ask": "When water falls from the sky, the weather is … Tap the picture.", "say": "When water falls from the sky, the weather is. Tap the picture.", "pictures": "weather", "labels": true, "choices": ["Windy", "Rainy", "Sunny"], "answer": "Rainy" }
   ],
   "k3": [
-    { "n": 21, "ask": "Which weather is best for going to the beach? Tap the picture.", "pictures": "weather", "labels": true, "choices": ["Windy", "Sunny", "Rainy"], "answer": "Sunny" },
+    { "n": "cloudy", "ask": "Look at the sky. It is full of clouds, but there is no rain. Tap the weather.", "pictures": "weather", "labels": true, "choices": ["Rainy", "Cloudy", "Sunny"], "answer": "Cloudy" },
     { "n": 6, "ask": "Fill the gap: 67, 68, __, 70. Tap the missing number.", "say": "Fill the gap. 67, 68, blank, 70. Tap the missing number.", "pictures": "numbers", "choices": ["71", "69", "66"], "answer": "69" },
-    { "n": 13, "ask": "How many fingers or toes do you have? Tap the answer.", "choices": ["10", "20", "15"], "answer": "10" },
+    { "n": 13, "ask": "How many fingers and toes do you have altogether? Tap the answer.", "choices": ["10", "20", "15"], "answer": "20" },
     { "n": 16, "ask": "Tap the word you hear.", "say": "Tap the word you hear: can", "choices": ["cat", "can", "car"], "answer": "can" },
     { "n": "days-months", "ask": "Which one is a day of the week, not a month? Tap the answer.", "choices": ["March", "Monday", "May"], "answer": "Monday" }
   ],
