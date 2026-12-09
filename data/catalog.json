@@ -3308,7 +3308,7 @@
           "name": "Maths Facts & Formulas",
           "emoji": "📋",
           "opensCategory": "reference-cards",
-          "level": "g5",
+          "level": "g4",
           "until": "indefinite"
         }
       ]
@@ -3523,7 +3523,7 @@
       "id": "reference-cards",
       "name": "Maths Facts & Formulas",
       "emoji": "📋",
-      "level": "g5",
+      "level": "g3",
       "until": "indefinite",
       "items": [
         {
@@ -3805,6 +3805,84 @@
           "image": "media/reference-cards/place-value-mxbgj1cc.jpg",
           "view": true,
           "level": "g6",
+          "until": "indefinite"
+        },
+        {
+          "id": "time-facts",
+          "name": "Time Facts",
+          "emoji": "⏰",
+          "facts": [
+            [
+              "60 seconds",
+              "1 minute"
+            ],
+            [
+              "60 minutes",
+              "1 hour"
+            ],
+            [
+              "24 hours",
+              "1 day"
+            ],
+            [
+              "7 days",
+              "1 week"
+            ],
+            [
+              "12 months",
+              "1 year"
+            ],
+            [
+              "52 weeks",
+              "1 year"
+            ],
+            [
+              "365 days",
+              "1 year"
+            ],
+            [
+              "366 days",
+              "1 leap year"
+            ],
+            [
+              "10 years",
+              "1 decade"
+            ],
+            [
+              "100 years",
+              "1 century"
+            ]
+          ],
+          "level": "g3",
+          "until": "g4"
+        },
+        {
+          "id": "quantity-facts",
+          "name": "Quantity Facts",
+          "emoji": "🥚",
+          "facts": [
+            [
+              "1 dozen",
+              "12"
+            ],
+            [
+              "Half of a dozen",
+              "6"
+            ],
+            [
+              "A quarter of a dozen",
+              "3"
+            ],
+            [
+              "1 score",
+              "20"
+            ],
+            [
+              "1 gross",
+              "144"
+            ]
+          ],
+          "level": "g3",
           "until": "indefinite"
         }
       ],
@@ -4290,93 +4368,6 @@
       ],
       "parent": "mathematics",
       "parentFrom": "g4"
-    },
-    {
-      "id": "facts",
-      "name": "Fun Facts",
-      "emoji": "💡",
-      "level": "g3",
-      "until": "indefinite",
-      "items": [
-        {
-          "id": "time-facts",
-          "name": "Time Facts",
-          "emoji": "⏰",
-          "facts": [
-            [
-              "60 seconds",
-              "1 minute"
-            ],
-            [
-              "60 minutes",
-              "1 hour"
-            ],
-            [
-              "24 hours",
-              "1 day"
-            ],
-            [
-              "7 days",
-              "1 week"
-            ],
-            [
-              "12 months",
-              "1 year"
-            ],
-            [
-              "52 weeks",
-              "1 year"
-            ],
-            [
-              "365 days",
-              "1 year"
-            ],
-            [
-              "366 days",
-              "1 leap year"
-            ],
-            [
-              "10 years",
-              "1 decade"
-            ],
-            [
-              "100 years",
-              "1 century"
-            ]
-          ],
-          "level": "g3",
-          "until": "g4"
-        },
-        {
-          "id": "quantity-facts",
-          "name": "Quantity Facts",
-          "emoji": "🥚",
-          "facts": [
-            [
-              "1 dozen",
-              "12"
-            ],
-            [
-              "Half of a dozen",
-              "6"
-            ],
-            [
-              "A quarter of a dozen",
-              "3"
-            ],
-            [
-              "1 score",
-              "20"
-            ],
-            [
-              "1 gross",
-              "144"
-            ]
-          ],
-          "level": "g3",
-          "until": "indefinite"
-        }
-      ]
     },
     {
       "id": "parts-of-speech",
