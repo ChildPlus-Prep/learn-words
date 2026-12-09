@@ -72,10 +72,10 @@ function speakQuestion(text, onDone) {
   const words = String(text).trim().split(/\s+/).length;
   const long = words > LONG_QUESTION_WORDS;
   const rate = long ? 0.72 : 0.85;
-  // split into sentences; a long sentence with no commas also gets a breath before "and"
+  // split into sentences; a long sentence with no commas also gets a breath before "and tap"
   // ("Look at the pictures" … "and tap the grandfather.")
   let parts = String(text).split(/(?<=[.?!])\s+/).filter((p) => p.trim());
-  if (long) parts = parts.flatMap((p) => (p.split(/\s+/).length > 6 ? p.split(/\s+(?=and\s)/i) : [p]));
+  if (long) parts = parts.flatMap((p) => (p.split(/\s+/).length > 6 ? p.split(/\s+(?=and\s+tap\b)/i) : [p]));
   if (parts.length < 2 || !("speechSynthesis" in window)) return speak(text, onDone, rate);
   const token = playToken;
   let i = 0;

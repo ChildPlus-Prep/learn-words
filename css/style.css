@@ -681,6 +681,8 @@ body.on-home .class-name { font-size: min(17cqi, 44cqb, 4rem); }
   .quiz-prompt-pic:not(.quiz-prompt-sym) { height: min(225px, 48.75vw, 20vh); margin-top: 4px; }
   .quiz-choices { grid-template-columns: repeat(var(--cols, 4), minmax(0, min(200px, 17vh))); gap: 20px; }
   .quiz-choices.text-choices { grid-template-columns: repeat(var(--cols, 2), minmax(0, 300px)); }
+  /* word answers sized by screen height here, so a long answer ("Sunny with no wind") stays short */
+  .quiz-choices.text-choices .quiz-choice-text { font-size: min(clamp(1.4rem, 5.4vh, 2.5rem), calc(100cqi / (var(--len, 6) * 0.55))); }
 }
 /* short phones (iPhone SE, or any phone once Safari's bars take their room): the
    same squeeze for the quiz page, so the photo questions still fit without scrolling */
