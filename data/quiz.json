@@ -41,14 +41,34 @@
     { "n": 16, "ask": "Count by 3s: 3, 6, 9, __. Tap the next number.", "say": "Count by threes. 3, 6, 9, what comes next? Tap the next number.", "choices": ["11", "10", "12", "15"], "answer": "12" },
     { "n": 2, "ask": "Which number is \"thirty-seven\"? Tap the number.", "say": "Which number is thirty-seven? Tap the number.", "choices": ["73", "47", "307", "37"], "answer": "37" },
     { "n": 3, "ask": "Which body part do you have two of? Tap the picture.", "pictures": "body-parts", "labels": true, "choices": ["Mouth", "Eye", "Nose"], "answer": "Eye" },
-    { "n": 18, "ask": "Which comes after \"eleventh\"? Tap the answer.", "say": "Which comes after eleventh? Tap the answer.", "choices": ["twelfth", "thirteenth", "tenth", "twelve"], "answer": "twelfth" }
+    { "n": 18, "ask": "Which comes after \"eleventh\"? Tap the answer.", "say": "Which comes after eleventh? Tap the answer.", "choices": ["twelfth", "thirteenth", "tenth", "twelve"], "answer": "twelfth" },
+    { "n": "fam-body-times", "ask": "Mum, Dad and Grandma each have 2 hands. How many hands is that? Tap the answer.", "choices": ["5", "6", "3", "8"], "answer": "6" },
+    { "n": "grandma-earrings", "ask": "Grandma is wearing earrings. Where does she wear them? Tap the answer.", "image": "media/quiz/grandma-earrings.webp", "emoji": "👵", "choices": ["Nose", "Ears", "Hands"], "answer": "Ears" },
+    { "n": 20, "ask": "Look at the weather. What would you take to school today? Tap the answer.", "image": "media/weather/rainy.svg", "emoji": "🌧️", "choices": ["Beach ball", "Umbrella", "Kite"], "answer": "Umbrella" },
+    { "n": "spell-different", "ask": "Which word is spelled correctly? Tap the answer.", "choices": ["diferent", "differant", "different", "diffrent"], "answer": "different" },
+    { "n": "opp-push", "ask": "Which word is the opposite of \"push\"? Tap the answer.", "say": "Which word is the opposite of push? Tap the answer.", "choices": ["pick", "pull", "put", "use"], "answer": "pull" },
+    { "n": "weather-cloudy", "ask": "What is the weather in this picture? Tap the answer.", "image": "media/weather/cloudy.svg", "emoji": "☁️", "choices": ["Sunny", "Cloudy", "Rainy"], "answer": "Cloudy" },
+    { "n": "between-nose", "ask": "Which body part is between your eyes and your mouth? Tap the picture.", "pictures": "body-parts", "labels": true, "choices": ["Ear", "Nose", "Head"], "answer": "Nose" },
+    { "n": "oldest", "ask": "Who is the oldest? Tap the answer.", "image": "media/quiz/family-oldest.webp", "emoji": "👵", "choices": ["Sister", "Mother", "Grandma"], "answer": "Grandma" },
+    { "n": "family-look", "ask": "Who is this? Tap the answer.", "image": "media/family/father-mx4wj9wh.jpg", "emoji": "👨", "choices": ["Brother", "Grandpa", "Father"], "answer": "Father" },
+    { "n": 7, "ask": "Tap the word you hear.", "say": "Tap the word you hear. Because.", "choices": ["before", "beside", "because", "became"], "answer": "because" }
   ],
   "g3": [
     { "n": 1, "ask": "How do you spell 19? Tap the correct spelling.", "say": "How do you spell nineteen? Tap the correct spelling.", "choices": ["ninteen", "nintean", "nineten", "nineteen"], "answer": "nineteen" },
     { "n": 6, "ask": "Tap the missing word: \"The ___ played in the park.\"", "say": "Tap the missing word. The, blank, played in the park.", "choices": ["example", "children", "mountains", "country"], "answer": "children" },
-    { "n": 11, "ask": "Count by 5s: 5, 10, 15, __. Tap the next number.", "say": "Count by fives. 5, 10, 15, what comes next? Tap the next number.", "choices": ["25", "16", "20", "18"], "answer": "20" },
+    { "n": 18, "ask": "10 years is called a … Tap the answer.", "say": "10 years is called a what? Tap the answer.", "choices": ["dozen", "score", "century", "decade"], "answer": "decade" },
     { "n": 20, "ask": "How many is 1 score? Tap the answer.", "choices": ["100", "10", "20", "12"], "answer": "20" },
-    { "n": 21, "ask": "A word that names a person, place, thing or idea is a … Tap the answer.", "say": "A word that names a person, place, thing or idea is a what? Tap the answer.", "choices": ["verb", "adjective", "noun", "adverb"], "answer": "noun" }
+    { "n": 21, "ask": "A word that names a person, place, thing or idea is a … Tap the answer.", "say": "A word that names a person, place, thing or idea is a what? Tap the answer.", "choices": ["verb", "adjective", "noun", "adverb"], "answer": "noun" },
+    { "n": "half-dozen", "ask": "Mum buys a dozen eggs. She uses half of them. How many eggs did she use? Tap the answer.", "choices": ["12", "6", "3"], "answer": "6" },
+    { "n": "weeks-days", "ask": "How many days are in 3 weeks? Tap the answer.", "choices": ["10", "21", "18", "24"], "answer": "21" },
+    { "n": "toes-foot", "ask": "Your toes are on your … Tap the picture.", "say": "Your toes are on your what? Tap the picture.", "pictures": "body-parts", "labels": true, "choices": ["Hand", "Foot", "Head"], "answer": "Foot" },
+    { "n": "pronoun-grandma", "ask": "In \"Grandma smiled because she was happy.\", tap the pronoun.", "say": "In the sentence, Grandma smiled because she was happy. Tap the pronoun.", "choices": ["Grandma", "smiled", "she", "happy"], "answer": "she" },
+    { "n": "youngest", "ask": "Who is the youngest? Tap the answer.", "image": "media/quiz/family-youngest.webp", "emoji": "👦", "choices": ["Grandpa", "Dad", "Brother"], "answer": "Brother" },
+    { "n": "not-weather", "ask": "Which word is NOT a kind of weather? Tap the answer.", "say": "Which word is not a kind of weather? Tap the answer.", "choices": ["Sunny", "Happy", "Cloudy", "Rainy"], "answer": "Happy" },
+    { "n": "windy-trees", "ask": "The trees are bending and the leaves are flying everywhere. What is the weather? Tap the picture.", "pictures": "weather", "labels": true, "choices": ["Cloudy", "Sunny", "Windy"], "answer": "Windy" },
+    { "n": "grandpa-glasses", "ask": "Grandpa wears glasses. Which body part do they help? Tap the answer.", "image": "media/quiz/grandpa-glasses.webp", "emoji": "👴", "choices": ["Ears", "Eyes", "Mouth"], "answer": "Eyes" },
+    { "n": "only-one", "ask": "Which body part do you have only one of? Tap the picture.", "pictures": "body-parts", "labels": true, "choices": ["Eye", "Ear", "Nose"], "answer": "Nose" },
+    { "n": "mouth-taste", "ask": "What does your mouth help you do? Tap the answer.", "choices": ["Hear", "Taste", "See", "Walk"], "answer": "Taste" }
   ],
   "g4": [
     { "n": 1, "ask": "How do you spell 40? Tap the correct spelling.", "say": "How do you spell forty? Tap the correct spelling.", "choices": ["fourtie", "forty", "fortey", "fourty"], "answer": "forty" },
