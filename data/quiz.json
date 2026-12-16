@@ -34,7 +34,17 @@
     { "n": 19, "ask": "Which is the same as 2 + 2? Tap the answer.", "say": "Which is the same as 2 plus 2? Tap the answer.", "choices": ["2 × 1", "2 × 2", "2 × 3", "2 × 4"], "answer": "2 × 2" },
     { "n": 22, "ask": "Which comes after \"third\"? Tap the answer.", "say": "Which comes after third? Tap the answer.", "choices": ["first", "fourth", "second", "fifth"], "answer": "fourth" },
     { "n": 4, "ask": "Which number comes just before 100? Tap the number.", "say": "Which number comes just before one hundred? Tap the number.", "choices": ["98", "99", "101"], "answer": "99" },
-    { "n": 14, "ask": "Tap the missing word: \"Can I ___ a question?\"", "say": "Tap the missing word. Can I, blank, a question?", "choices": ["ask", "fly", "eat", "walk"], "answer": "ask" }
+    { "n": 14, "ask": "Tap the missing word: \"Can I ___ a question?\"", "say": "Tap the missing word. Can I, blank, a question?", "choices": ["ask", "fly", "eat", "walk"], "answer": "ask" },
+    { "n": 1, "ask": "Which letter comes after N? Tap the letter.", "choices": ["Q", "P", "O", "M"], "answer": "O" },
+    { "n": "day-w", "ask": "Which day of the week starts with the letter W? Tap the answer.", "choices": ["Thursday", "Wednesday", "Saturday"], "answer": "Wednesday" },
+    { "n": 9, "ask": "What is the third month of the year? Tap the answer.", "choices": ["March", "May", "February", "April"], "answer": "March" },
+    { "n": "abc-first", "ask": "Which word comes first in alphabet order? Tap the answer.", "choices": ["cat", "apple", "dog", "egg"], "answer": "apple" },
+    { "n": "fingers-one-hand", "ask": "How many fingers are on one hand? Tap the answer.", "choices": ["10", "5", "4"], "answer": "5" },
+    { "n": "hear-could", "ask": "Tap the word you hear.", "say": "Tap the word you hear. Could.", "choices": ["cold", "could", "count", "cloud"], "answer": "could" },
+    { "n": "oval", "ask": "Which shape is this? Tap the answer.", "image": "media/shapes/oval.svg", "emoji": "🥚", "choices": ["Circle", "Oval", "Square"], "answer": "Oval" },
+    { "n": "K1-4", "ask": "What colour is a carrot? Tap the colour.", "choices": ["Blue", "Orange", "Purple"], "answer": "Orange" },
+    { "n": "family-look", "ask": "Who is this? Tap the answer.", "image": "media/family/sister-mx4wj9wh.jpg", "emoji": "👧", "choices": ["Mother", "Brother", "Sister"], "answer": "Sister" },
+    { "n": "weather-look", "ask": "What is the weather in this picture? Tap the answer.", "image": "media/weather/windy.svg", "emoji": "🌬️", "choices": ["Sunny", "Windy", "Rainy"], "answer": "Windy" }
   ],
   "g2": [
     { "n": 9, "ask": "Tap the missing word: \"Please ___ your hands before eating.\"", "say": "Tap the missing word. Please, blank, your hands before eating.", "choices": ["work", "write", "wash", "wish"], "answer": "wash" },
