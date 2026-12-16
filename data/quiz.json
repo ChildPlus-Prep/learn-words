@@ -42,7 +42,7 @@
     { "n": "fingers-one-hand", "ask": "How many fingers are on one hand? Tap the answer.", "choices": ["10", "5", "4"], "answer": "5" },
     { "n": "hear-could", "ask": "Tap the word you hear.", "say": "Tap the word you hear. Could.", "choices": ["cold", "could", "count", "cloud"], "answer": "could" },
     { "n": "oval", "ask": "Which shape is this? Tap the answer.", "image": "media/shapes/oval.svg", "emoji": "🥚", "choices": ["Circle", "Oval", "Square"], "answer": "Oval" },
-    { "n": "K1-4", "ask": "What colour is a carrot? Tap the colour.", "choices": ["Blue", "Orange", "Purple"], "answer": "Orange" },
+    { "n": "K1-4", "ask": "What colour is a carrot? Tap the colour.", "image": "media/quiz/carrot.webp", "emoji": "🥕", "choices": ["Blue", "Orange", "Purple"], "answer": "Orange" },
     { "n": "family-look", "ask": "Who is this? Tap the answer.", "image": "media/family/sister-mx4wj9wh.jpg", "emoji": "👧", "choices": ["Mother", "Brother", "Sister"], "answer": "Sister" },
     { "n": "weather-look", "ask": "What is the weather in this picture? Tap the answer.", "image": "media/weather/windy.svg", "emoji": "🌬️", "choices": ["Sunny", "Windy", "Rainy"], "answer": "Windy" }
   ],
@@ -69,7 +69,7 @@
     { "n": 18, "ask": "10 years is called a … Tap the answer.", "say": "10 years is called a what? Tap the answer.", "choices": ["dozen", "score", "century", "decade"], "answer": "decade" },
     { "n": 20, "ask": "How many is 1 score? Tap the answer.", "choices": ["100", "10", "20", "12"], "answer": "20" },
     { "n": 21, "ask": "A word that names a person, place, thing or idea is a … Tap the answer.", "say": "A word that names a person, place, thing or idea is a what? Tap the answer.", "choices": ["verb", "adjective", "noun", "adverb"], "answer": "noun" },
-    { "n": "half-dozen", "ask": "Mum buys a dozen eggs. She uses half of them. How many eggs did she use? Tap the answer.", "choices": ["12", "6", "3"], "answer": "6" },
+    { "n": "half-dozen", "ask": "Mum buys a dozen eggs. She uses half of them. How many eggs did she use? Tap the answer.", "image": "media/quiz/dozen-eggs.webp", "emoji": "🥚", "choices": ["12", "6", "3"], "answer": "6" },
     { "n": "weeks-days", "ask": "How many days are in 3 weeks? Tap the answer.", "choices": ["10", "21", "18", "24"], "answer": "21" },
     { "n": "toes-foot", "ask": "Your toes are on your … Tap the picture.", "say": "Your toes are on your what? Tap the picture.", "pictures": "body-parts", "labels": true, "choices": ["Hand", "Foot", "Head"], "answer": "Foot" },
     { "n": "pronoun-grandma", "ask": "In \"Grandma smiled because she was happy.\", tap the pronoun.", "say": "In the sentence, Grandma smiled because she was happy. Tap the pronoun.", "choices": ["Grandma", "smiled", "she", "happy"], "answer": "she" },
