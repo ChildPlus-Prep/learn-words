@@ -85,20 +85,50 @@
     { "n": 5, "ask": "Tap the missing word: \"Can you help me ___ these heavy bags?\"", "say": "Tap the missing word. Can you help me, blank, these heavy bags?", "choices": ["draw", "laugh", "carry", "drink"], "answer": "carry" },
     { "n": 6, "ask": "7 × 8 = ? Tap the answer.", "say": "What is 7 times 8? Tap the answer.", "choices": ["48", "56", "64", "54"], "answer": "56" },
     { "n": 15, "ask": "How many minutes are in 2 hours? Tap the answer.", "choices": ["120", "60", "100", "200"], "answer": "120" },
-    { "n": 22, "ask": "In \"The tall girl sang\", tap the adjective.", "say": "In the sentence, The tall girl sang. Tap the adjective.", "choices": ["girl", "tall", "the", "sang"], "answer": "tall" }
+    { "n": 22, "ask": "In \"The tall girl sang\", tap the adjective.", "say": "In the sentence, The tall girl sang. Tap the adjective.", "choices": ["girl", "tall", "the", "sang"], "answer": "tall" },
+    { "n": "count-8s", "ask": "Count by 8s: 8, 16, 24, __. Tap the next number.", "say": "Count by eights. 8, 16, 24, what comes next? Tap the next number.", "choices": ["30", "28", "32", "40"], "answer": "32" },
+    { "n": "short-33rd", "ask": "What is the short way to write \"thirty-third\"? Tap the answer.", "say": "What is the short way to write thirty-third? Tap the answer.", "choices": ["33nd", "33th", "33st", "33rd"], "answer": "33rd" },
+    { "n": "hear-important", "ask": "Tap the word you hear.", "say": "Tap the word you hear. Important.", "choices": ["imported", "important", "impatient", "improve"], "answer": "important" },
+    { "n": "opp-clean", "ask": "Which word is the opposite of \"clean\"? Tap the answer.", "say": "Which word is the opposite of clean? Tap the answer.", "choices": ["draw", "dirty", "drink", "done"], "answer": "dirty" },
+    { "n": "def-conjunction", "ask": "A word that joins words, phrases or clauses is a … Tap the answer.", "say": "A word that joins words, phrases or clauses is a what? Tap the answer.", "choices": ["preposition", "conjunction", "interjection", "adjective"], "answer": "conjunction" },
+    { "n": "write-hand", "ask": "Which body part do you use to write? Tap the picture.", "pictures": "body-parts", "labels": true, "choices": ["Foot", "Hand", "Nose"], "answer": "Hand" },
+    { "n": "fingers-toes", "ask": "How many fingers and toes do you have altogether? Tap the answer.", "choices": ["10", "15", "20", "25"], "answer": "20" },
+    { "n": "face-head", "ask": "Your eyes, nose and mouth are all on your … Tap the answer.", "say": "Your eyes, nose and mouth are all on your what? Tap the answer.", "choices": ["Foot", "Head", "Hand", "Toes"], "answer": "Head" },
+    { "n": "plural-feet", "ask": "One foot, two … Tap the answer.", "say": "One foot, two what? Tap the answer.", "choices": ["foots", "feets", "feet", "footes"], "answer": "feet" },
+    { "n": "ear-hear", "ask": "What does your ear help you do? Tap the answer.", "choices": ["Taste", "Hear", "See", "Smell"], "answer": "Hear" }
   ],
   "g5": [
     { "n": 1, "ask": "12 × 12 = ? Tap the answer.", "say": "What is 12 times 12? Tap the answer.", "choices": ["132", "144", "124", "154"], "answer": "144" },
     { "n": 14, "ask": "What is the past participle of \"write\"? Tap the answer.", "say": "What is the past participle of the word write? Tap the answer.", "choices": ["written", "wrote", "writes", "writed"], "answer": "written" },
     { "n": 15, "ask": "Which organ pumps blood around the body? Tap the answer.", "choices": ["kidneys", "heart", "brain", "lungs"], "answer": "heart" },
     { "n": 22, "ask": "What is the capital of St. James? Tap the answer.", "say": "What is the capital of Saint James? Tap the answer.", "choices": ["Port Maria", "Montego Bay", "Lucea", "Falmouth"], "answer": "Montego Bay" },
-    { "n": 24, "ask": "What is Jamaica's national fruit? Tap the answer.", "choices": ["Ackee", "Mango", "Breadfruit", "Banana"], "answer": "Ackee" }
+    { "n": 24, "ask": "What is Jamaica's national fruit? Tap the answer.", "choices": ["Ackee", "Mango", "Breadfruit", "Banana"], "answer": "Ackee" },
+    { "n": "divide-56-7", "ask": "56 ÷ 7 = ? Tap the answer.", "say": "What is 56 divided by 7? Tap the answer.", "choices": ["7", "8", "9", "6"], "answer": "8" },
+    { "n": "half-percent", "ask": "What is 1/2 as a percentage? Tap the answer.", "say": "What is one half as a percentage? Tap the answer.", "choices": ["12%", "50%", "25%", "20%"], "answer": "50%" },
+    { "n": "acute", "ask": "An angle that is less than 90° is called … Tap the answer.", "say": "An angle that is less than 90 degrees is called what? Tap the answer.", "choices": ["reflex", "obtuse", "acute", "right"], "answer": "acute" },
+    { "n": "parishes", "ask": "How many parishes does Jamaica have? Tap the answer.", "choices": ["13", "3", "14", "12"], "answer": "14" },
+    { "n": "adverb-loudly", "ask": "In \"The children laughed loudly at the clown\", tap the adverb.", "say": "In the sentence, The children laughed loudly at the clown. Tap the adverb.", "choices": ["laughed", "children", "clown", "loudly"], "answer": "loudly" },
+    { "n": "prefix-un", "ask": "The prefix \"un-\" means … Tap the answer.", "say": "The prefix un means what? Tap the answer.", "choices": ["not", "before", "again", "wrongly"], "answer": "not" },
+    { "n": "however", "ask": "\"It was raining. ___, we still played outside.\" Tap the answer.", "say": "It was raining. Blank, we still played outside. Tap the answer.", "choices": ["Therefore", "Similarly", "Finally", "However"], "answer": "However" },
+    { "n": "gravity", "ask": "You throw a ball up and it falls back down. Which force pulls it down? Tap the answer.", "choices": ["gravity", "friction", "magnetism", "wind"], "answer": "gravity" },
+    { "n": "herbivore", "ask": "A cow eats only grass and plants. A cow is a … Tap the answer.", "say": "A cow eats only grass and plants. A cow is a what? Tap the answer.", "choices": ["carnivore", "omnivore", "herbivore", "producer"], "answer": "herbivore" },
+    { "n": "producer", "ask": "In the food chain grass → goat → lion, which is the producer? Tap the answer.", "say": "In the food chain grass, goat, lion, which one is the producer? Tap the answer.", "choices": ["grass", "goat", "lion", "sun"], "answer": "grass" }
   ],
   "g6": [
     { "n": 5, "ask": "What is the area of a triangle with base 10 cm and perpendicular height 6 cm? Tap the answer.", "say": "What is the area of a triangle with a base of 10 centimetres and a perpendicular height of 6 centimetres? Tap the answer.", "choices": ["16 cm²", "32 cm²", "30 cm²", "60 cm²"], "answer": "30 cm²" },
     { "n": 17, "ask": "Finish the simile: \"As busy as a …\" Tap the answer.", "say": "Finish the simile. As busy as a what? Tap the answer.", "choices": ["snail", "mouse", "log", "bee"], "answer": "bee" },
     { "n": 23, "ask": "What does the skull protect? Tap the answer.", "choices": ["the lungs", "the stomach", "the brain", "the heart"], "answer": "the brain" },
     { "n": 10, "ask": "In 133,742, what is the value of 7? Tap the answer.", "say": "In the number 133,742, what is the value of 7? Tap the answer.", "choices": ["7,000", "70", "700", "7"], "answer": "700" },
-    { "n": 25, "ask": "\"Out of Many, One People\" is Jamaica's … Tap the answer.", "say": "Out of Many, One People is Jamaica's what? Tap the answer.", "choices": ["motto", "pledge", "flag", "national anthem"], "answer": "motto" }
+    { "n": 25, "ask": "\"Out of Many, One People\" is Jamaica's … Tap the answer.", "say": "Out of Many, One People is Jamaica's what? Tap the answer.", "choices": ["motto", "pledge", "flag", "national anthem"], "answer": "motto" },
+    { "n": "24h-3pm", "ask": "What is 3:00 p.m. in 24‑hour time? Tap the answer.", "say": "What is 3 p.m. in 24-hour time? Tap the answer.", "choices": ["03:00", "13:00", "18:00", "15:00"], "answer": "15:00" },
+    { "n": "two-fifths", "ask": "What is 2/5 as a decimal? Tap the answer.", "say": "What is two fifths as a decimal? Tap the answer.", "choices": ["0.52", "0.4", "0.25", "2.5"], "answer": "0.4" },
+    { "n": "metaphor", "ask": "\"The classroom was a zoo.\" This is … Tap the answer.", "say": "The classroom was a zoo. This is what? Tap the answer.", "choices": ["hyperbole", "a simile", "a metaphor", "a pun"], "answer": "a metaphor" },
+    { "n": "analogy-pack", "ask": "Sheep is to flock as wolf is to … Tap the answer.", "say": "Sheep is to flock as wolf is to what? Tap the answer.", "choices": ["herd", "pack", "nest", "hive"], "answer": "pack" },
+    { "n": "antonym-generous", "ask": "Which word is an antonym of \"generous\"? Tap the answer.", "say": "Which word is an antonym of generous? Tap the answer.", "choices": ["kind", "giving", "selfish", "eager"], "answer": "selfish" },
+    { "n": "condensation", "ask": "Water vapour cools and turns into tiny drops that make clouds. This is called … Tap the answer.", "say": "Water vapour cools and turns into tiny drops that make clouds. This is called what? Tap the answer.", "choices": ["evaporation", "collection", "condensation", "precipitation"], "answer": "condensation" },
+    { "n": "oesophagus", "ask": "The oesophagus is a tube that pushes food down to the … Tap the answer.", "say": "The oesophagus is a tube that pushes food down to the what? Tap the answer.", "choices": ["pancreas", "stomach", "appendix", "lungs"], "answer": "stomach" },
+    { "n": "femur", "ask": "Which bone is the thigh bone? Tap the answer.", "choices": ["skull", "tibia", "femur", "pelvis"], "answer": "femur" },
+    { "n": "longest-river", "ask": "What is the longest river in Jamaica? Tap the answer.", "choices": ["Black River", "Rio Cobre", "Rio Minho", "Martha Brae"], "answer": "Rio Minho" },
+    { "n": "county-stelizabeth", "ask": "Which county is St. Elizabeth in? Tap the answer.", "say": "Which county is Saint Elizabeth in? Tap the answer.", "choices": ["Surrey", "Middlesex", "Cornwall"], "answer": "Cornwall" }
   ]
 }
